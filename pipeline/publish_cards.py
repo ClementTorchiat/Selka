@@ -2,8 +2,8 @@
 """Selka — Card Image Publisher (GDD Section 8.1 & 9.3).
 
 Converts raw images in assets/<image_key>.<ext> into portrait-cropped 2:3 WebP
-photocards (500x750) + thumbnails (250x375), ready for local serving in
-web/public/cards/ (and Cloudflare R2 in production).
+photocards (500x750) + thumbnails (250x375), using concurrent workers for fast
+V1 bulk publishing.
 
 Usage:
     pipeline/.venv/bin/python3 pipeline/publish_cards.py
@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 from PIL import Image, ImageOps
@@ -43,12 +44,10 @@ def portrait_crop_2_3(img: Image.Image, top_anchor: float = 0.16) -> Image.Image
         return img
 
     if current_ratio > TARGET_RATIO:
-        # Too wide -> crop left & right symmetrically
         new_w = int(round(h * TARGET_RATIO))
         left = max(0, (w - new_w) // 2)
         return img.crop((left, 0, left + new_w, h))
 
-    # Too tall -> crop vertically anchored toward top for portraits
     new_h = int(round(w / TARGET_RATIO))
     excess = max(0, h - new_h)
     top = int(round(excess * top_anchor))
@@ -80,6 +79,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--assets-dir", type=Path, default=DEFAULT_ASSETS_DIR)
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_PUBLIC_CARDS_DIR)
     parser.add_argument("--quality", type=int, default=84)
+    parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--force", action="store_true")
     return parser.parse_args()
 
 
@@ -99,32 +100,63 @@ def main() -> int:
     published: list[str] = []
     total_full_bytes = 0
     total_thumb_bytes = 0
+    skipped = 0
+    errors = 0
 
+    tasks: list[tuple[str, Path, Path, Path]] = []
     for src in raw_files:
         rel = src.relative_to(args.assets_dir)
         image_key = str(rel.with_suffix("")).replace("\\", "/")
         dest_full = args.out_dir / f"{image_key}.webp"
         dest_thumb = args.out_dir / f"{image_key}_thumb.webp"
+        if not args.force and dest_full.is_file() and dest_thumb.is_file():
+            published.append(image_key)
+            total_full_bytes += dest_full.stat().st_size
+            total_thumb_bytes += dest_thumb.stat().st_size
+            skipped += 1
+            continue
+        tasks.append((image_key, src, dest_full, dest_thumb))
 
-        full_b, thumb_b = publish_image(src, dest_full, dest_thumb, quality=args.quality)
-        total_full_bytes += full_b
-        total_thumb_bytes += thumb_b
-        published.append(image_key)
-        print(
-            f"[OK] {image_key:<42} -> {full_b / 1024:5.1f} Ko (full) | {thumb_b / 1024:4.1f} Ko (thumb)"
-        )
+    print(
+        f"Selka WebP Publisher — {len(tasks)} à convertir, {skipped} déjà à jour ({args.workers} workers)"
+    )
 
-    # Write index so the frontend knows available keys or for auditing
+    def _job(item: tuple[str, Path, Path, Path]) -> tuple[str, int, int, str | None]:
+        key, src, full_p, thumb_p = item
+        try:
+            fb, tb = publish_image(src, full_p, thumb_p, quality=args.quality)
+            return key, fb, tb, None
+        except Exception as exc:
+            return key, 0, 0, str(exc)
+
+    done = 0
+    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+        futures = [pool.submit(_job, t) for t in tasks]
+        for fut in as_completed(futures):
+            key, fb, tb, err = fut.result()
+            done += 1
+            if err:
+                errors += 1
+                print(f"[ERR] {key}: {err}")
+            else:
+                published.append(key)
+                total_full_bytes += fb
+                total_thumb_bytes += tb
+                if done % 40 == 0 or done == len(tasks):
+                    print(f"[{done:03d}/{len(tasks):03d}] OK {key} ({fb / 1024:.1f} Ko)")
+
+    published.sort()
+    args.out_dir.mkdir(parents=True, exist_ok=True)
     index_path = args.out_dir / "_published.json"
     index_path.write_text(
         json.dumps({"count": len(published), "keys": published}, indent=2),
         encoding="utf-8",
     )
 
-    avg_kb = (total_full_bytes / len(published)) / 1024
+    avg_kb = (total_full_bytes / max(1, len(published))) / 1024
     print(
         f"\nPublié : {len(published)} cartes WebP 500x750 "
-        f"(moyenne {avg_kb:.1f} Ko/carte, total {(total_full_bytes + total_thumb_bytes) / 1024:.1f} Ko)"
+        f"(moyenne {avg_kb:.1f} Ko/carte, total {(total_full_bytes + total_thumb_bytes) / (1024 * 1024):.1f} Mo, erreurs={errors})"
     )
     return 0
 

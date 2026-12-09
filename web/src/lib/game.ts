@@ -1,7 +1,9 @@
 import type { Rarity, ScoreSnapshot } from "@/db/schema";
 
+// Calibrated V1 economy (pipeline/data/output/economy_v1.json — N=490 standard cards):
+// 3 cards/booster, 5 max charges, 180 min regen -> 60% Renaissance in ~32 days with trades (~38 days solo)
 export const MAX_BOOSTER_CHARGES = 5;
-export const CHARGE_REGEN_MINUTES = 30;
+export const CHARGE_REGEN_MINUTES = 180;
 export const CHARGE_REGEN_MS = CHARGE_REGEN_MINUTES * 60 * 1000;
 export const CARDS_PER_BOOSTER = 3;
 export const RENAISSANCE_THRESHOLD_PCT = 60;
@@ -46,7 +48,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     label: "Mythique",
     shortLabel: "MYTHIQUE",
     order: 5,
-    baseDropWeight: 2.0,
+    baseDropWeight: 1.6,
     badgeClass:
       "bg-gradient-to-r from-rose-500 via-fuchsia-500 to-amber-400 text-white font-semibold",
     frameClass: "card-rarity-mythic",
@@ -58,7 +60,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     label: "Légendaire",
     shortLabel: "LÉGENDAIRE",
     order: 4,
-    baseDropWeight: 7.0,
+    baseDropWeight: 6.5,
     badgeClass: "bg-amber-400/20 text-amber-300 ring-1 ring-amber-400/50",
     frameClass: "card-rarity-legendary",
     glowColor: "rgba(251, 191, 36, 0.45)",
@@ -69,7 +71,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     label: "Épique",
     shortLabel: "ÉPIQUE",
     order: 3,
-    baseDropWeight: 13.0,
+    baseDropWeight: 13.5,
     badgeClass: "bg-violet-400/20 text-violet-200 ring-1 ring-violet-400/50",
     frameClass: "card-rarity-epic",
     glowColor: "rgba(167, 139, 250, 0.4)",
@@ -91,7 +93,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     label: "Peu commune",
     shortLabel: "PEU COMM.",
     order: 1,
-    baseDropWeight: 27.0,
+    baseDropWeight: 28.0,
     badgeClass: "bg-emerald-400/15 text-emerald-200 ring-1 ring-emerald-400/35",
     frameClass: "card-rarity-uncommon",
     glowColor: "rgba(52, 211, 153, 0.25)",
@@ -102,7 +104,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     label: "Commune",
     shortLabel: "COMMUNE",
     order: 0,
-    baseDropWeight: 29.6,
+    baseDropWeight: 29.0,
     badgeClass: "bg-zinc-700/70 text-zinc-200 ring-1 ring-zinc-500/40",
     frameClass: "card-rarity-common",
     glowColor: "rgba(161, 161, 170, 0.2)",

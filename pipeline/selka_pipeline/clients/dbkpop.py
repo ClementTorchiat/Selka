@@ -68,6 +68,27 @@ def _member_aliases(stage_name: str) -> list[list[str]]:
     joined = "".join(base)
     if len(base) > 1:
         aliases.append([joined])
+        # For Korean two-word names (e.g. "Kim Jiwoong", "Sung Hanbin", "Na Goeun"),
+        # dbkpop filenames frequently use only the given name token.
+        if base[0] in {
+            "kim",
+            "park",
+            "lee",
+            "choi",
+            "jung",
+            "sung",
+            "seok",
+            "han",
+            "na",
+            "moon",
+            "huh",
+            "hong",
+            "zhang",
+        } and len(base[1]) >= 3:
+            aliases.append([base[1]])
+        if base[-1] in {"moon"} and len(base[0]) >= 4:
+            aliases.append([base[0]])
+
     # Common K-pop stage-name romanizations used on dbkpop
     specials: dict[str, list[list[str]]] = {
         "j hope": [["j", "hope"], ["jhope"]],
@@ -76,8 +97,23 @@ def _member_aliases(stage_name: str) -> list[list[str]]:
         "yunjin": [["yunjin"], ["huh", "yunjin"]],
         "eunchae": [["eunchae"], ["hong", "eunchae"]],
         "rose": [["rose"]],
-        "v": [["v"]],
-        "j": [["j"]],
+        "s coups": [["s", "coups"], ["scoups"]],
+        "d o": [["d", "o"], ["do"]],
+        "i n": [["i", "n"], ["in"]],
+        "i m": [["i", "m"], ["im"]],
+        "e u": [["e", "u"], ["eu"]],
+        "j seph": [["j", "seph"], ["jseph"]],
+        "ni ki": [["ni", "ki"], ["niki"]],
+        "huening kai": [["huening", "kai"], ["hueningkai"], ["kai"]],
+        "huening bahiyyih": [["huening", "bahiyyih"], ["bahiyyih"]],
+        "bang chan": [["bang", "chan"], ["bangchan"], ["chan"]],
+        "lee know": [["lee", "know"], ["leeknow"]],
+        "moon sua": [["moon", "sua"], ["moonsua"], ["sua"]],
+        "chanelle moon": [["chanelle", "moon"], ["chanelle"]],
+        "the8": [["the8"], ["minghao"]],
+        "dk": [["dk"], ["dokyeom"]],
+        "joohoney": [["joohoney"], ["jooheon"]],
+        "yubin": [["yubin"], ["binnie"]],
     }
     key = " ".join(base)
     if key in specials:

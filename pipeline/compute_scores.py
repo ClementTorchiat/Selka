@@ -110,6 +110,11 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Enregistre les 5 seuils calculés par percentiles dans un fichier JSON",
     )
+    parser.add_argument(
+        "--use-percentiles",
+        action="store_true",
+        help="Applique les 5 seuils de percentiles calculés sur ce lot V1 à chaque carte exportée (GDD §3.2)",
+    )
     return parser.parse_args()
 
 
@@ -309,10 +314,17 @@ def run_pipeline(args: argparse.Namespace) -> list[CardScoreResult]:
         [r.score_total for r in results]
     )
 
+    if args.use_percentiles:
+        for r in results:
+            frozen_rarity = assign_rarity(r.score_total, percentile_thresholds)
+            r.rarity = frozen_rarity
+            r.score_snapshot["rarity"] = frozen_rarity
+            r.score_snapshot["thresholds_frozen"] = percentile_thresholds.to_dict()
+
     print_results_table(results, percentile_thresholds=percentile_thresholds)
     print_distribution_summary(results, "Seuils indicatifs GDD", thresholds)
     print_distribution_summary(
-        results, "Seuils percentiles sur ce lot", percentile_thresholds
+        results, "Seuils percentiles figés V1", percentile_thresholds
     )
 
     if args.export_json:

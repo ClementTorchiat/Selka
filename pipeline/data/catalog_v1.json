@@ -1,0 +1,3738 @@
+{
+  "description": "Selka Catalogue V1 — 33 groupes, 82 comebacks, 490 cartes standards (100% vérifiées dbkpop.com)",
+  "reference_date": "2026-12-09",
+  "groups": [
+    {
+      "slug": "blackpink",
+      "name": "BLACKPINK",
+      "accent_color": "#f472b6",
+      "wiki_en_slug": "Blackpink",
+      "wiki_ko_slug": "블랙핑크",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Born Pink / Shut Down",
+          "release_date": "2022-09-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "Born Pink / Shut Down",
+          "fallback_mv_views": 750000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48641
+          ],
+          "dbkpop_post_slug": "blackpink-born-pink-shut-down-teaser-photos-hd-hq",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "Pink Venom",
+          "release_date": "2022-08-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "Pink Venom",
+          "fallback_mv_views": 637500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48382
+          ],
+          "dbkpop_post_slug": "blackpink-pink-venom-teaser-posters-2-hd-hq",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "x PUGB Mobile",
+          "release_date": "2020-09-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "x PUGB Mobile",
+          "fallback_mv_views": 862499999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            31360
+          ],
+          "dbkpop_post_slug": "blackpink-x-pugb-mobile-teaser-photos-hq-hd",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Lisa",
+          "wikidata_id": "Q26707663",
+          "wiki_en_slug": "Lisa_(rapper)",
+          "wiki_ko_slug": "리사_(태국의_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jennie",
+          "wikidata_id": "Q26262599",
+          "wiki_en_slug": "Jennie_(singer)",
+          "wiki_ko_slug": "제니_(1996년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Rosé",
+          "wikidata_id": "Q27655344",
+          "wiki_en_slug": "Rosé_(singer)",
+          "wiki_ko_slug": "로제_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jisoo",
+          "wikidata_id": "Q27655361",
+          "wiki_en_slug": "Jisoo",
+          "wiki_ko_slug": "지수_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "bts",
+      "name": "BTS",
+      "accent_color": "#a78bfa",
+      "wiki_en_slug": "BTS",
+      "wiki_ko_slug": "방탄소년단",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Proof",
+          "release_date": "2022-06-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Proof",
+          "fallback_mv_views": 950000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46336
+          ],
+          "dbkpop_post_slug": "bts-proof-teaser-concept-photos-door-ver-3-hd-hq",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Permission To Dance",
+          "release_date": "2021-07-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Permission To Dance",
+          "fallback_mv_views": 807500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            39202
+          ],
+          "dbkpop_post_slug": "bts-permission-to-dance-concept-photos-hd-hq",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Butter Single Album",
+          "release_date": "2021-06-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Butter Single Album",
+          "fallback_mv_views": 1092500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            38948
+          ],
+          "dbkpop_post_slug": "bts-butter-single-album-teaser-concept-photos-3-hd-hq",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Jungkook",
+          "wikidata_id": "Q22338877",
+          "wiki_en_slug": "Jung_Kook",
+          "wiki_ko_slug": "정국_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "V",
+          "wikidata_id": "Q18388296",
+          "wiki_en_slug": "V_(singer)",
+          "wiki_ko_slug": "뷔",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jimin",
+          "wikidata_id": "Q20947093",
+          "wiki_en_slug": "Jimin",
+          "wiki_ko_slug": "지민_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Suga",
+          "wikidata_id": "Q21075020",
+          "wiki_en_slug": "Suga",
+          "wiki_ko_slug": "슈가_(래퍼)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jin",
+          "wikidata_id": "Q24276424",
+          "wiki_en_slug": "Jin_(singer)",
+          "wiki_ko_slug": "진_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "RM",
+          "wikidata_id": "Q20514446",
+          "wiki_en_slug": "RM_(musician)",
+          "wiki_ko_slug": "RM_(래퍼)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "J-Hope",
+          "wikidata_id": "Q16236223",
+          "wiki_en_slug": "J-Hope",
+          "wiki_ko_slug": "제이홉",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "twice",
+      "name": "TWICE",
+      "accent_color": "#fb7185",
+      "wiki_en_slug": "Twice",
+      "wiki_ko_slug": "트와이스",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "This is For",
+          "release_date": "2025-07-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "This is For",
+          "fallback_mv_views": 240000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55944
+          ],
+          "dbkpop_post_slug": "twice-this-is-for-teaser-concept-photos-2-regardless-ver-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Strategy",
+          "release_date": "2024-12-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Strategy",
+          "fallback_mv_views": 204000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55753
+          ],
+          "dbkpop_post_slug": "twice-strategy-concept-photos-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "With YOU-th",
+          "release_date": "2024-02-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "With YOU-th",
+          "fallback_mv_views": 276000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54933
+          ],
+          "dbkpop_post_slug": "twice-with-you-th-teaser-concept-photos-3-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Nayeon",
+          "wikidata_id": "Q22804243",
+          "wiki_en_slug": "Nayeon",
+          "wiki_ko_slug": "나연",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jeongyeon",
+          "wikidata_id": "Q25374501",
+          "wiki_en_slug": "Jeongyeon",
+          "wiki_ko_slug": "정연_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Momo",
+          "wikidata_id": "Q23779926",
+          "wiki_en_slug": "Momo_(singer)",
+          "wiki_ko_slug": "모모_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sana",
+          "wikidata_id": "Q23012025",
+          "wiki_en_slug": "Sana_(singer)",
+          "wiki_ko_slug": "사나_(일본의_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jihyo",
+          "wikidata_id": "Q22774055",
+          "wiki_en_slug": "Jihyo",
+          "wiki_ko_slug": "지효",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Mina",
+          "wikidata_id": "Q20688186",
+          "wiki_en_slug": "Mina_(Japanese_singer)",
+          "wiki_ko_slug": "미나_(일본의_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Dahyun",
+          "wikidata_id": "Q22773838",
+          "wiki_en_slug": "Dahyun",
+          "wiki_ko_slug": "다현",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chaeyoung",
+          "wikidata_id": "Q24043625",
+          "wiki_en_slug": "Chaeyoung",
+          "wiki_ko_slug": "채영_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Tzuyu",
+          "wikidata_id": "Q20688219",
+          "wiki_en_slug": "Tzuyu",
+          "wiki_ko_slug": "쯔위",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "seventeen",
+      "name": "SEVENTEEN",
+      "accent_color": "#93c5fd",
+      "wiki_en_slug": "Seventeen_(South_Korean_band)",
+      "wiki_ko_slug": "세븐틴_(음악_그룹)",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Sector 17",
+          "release_date": "2022-07-08",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Sector 17",
+          "fallback_mv_views": 130000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            47711
+          ],
+          "dbkpop_post_slug": "seventeen-sector-17-teaser-photos-new-heights-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Face The Sun",
+          "release_date": "2022-05-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Face The Sun",
+          "fallback_mv_views": 110500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46140
+          ],
+          "dbkpop_post_slug": "seventeen-face-the-sun-teaser-photos-1-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "S.Coups",
+          "wikidata_id": "Q21824968",
+          "wiki_en_slug": "S.Coups",
+          "wiki_ko_slug": "에스쿱스",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jeonghan",
+          "wikidata_id": "Q24566664",
+          "wiki_en_slug": "Jeonghan",
+          "wiki_ko_slug": "정한_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Joshua",
+          "wikidata_id": "Q21825065",
+          "wiki_en_slug": "Joshua_(American_singer)",
+          "wiki_ko_slug": "조슈아_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jun",
+          "wikidata_id": "Q20972211",
+          "wiki_en_slug": "Jun_(Chinese_entertainer)",
+          "wiki_ko_slug": "준_(1996년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hoshi",
+          "wikidata_id": "Q21825470",
+          "wiki_en_slug": "Hoshi_(South_Korean_singer)",
+          "wiki_ko_slug": "호시",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Wonwoo",
+          "wikidata_id": "Q21623339",
+          "wiki_en_slug": "Wonwoo",
+          "wiki_ko_slug": "원우_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Woozi",
+          "wikidata_id": "Q21824990",
+          "wiki_en_slug": "Woozi",
+          "wiki_ko_slug": "우지_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "DK",
+          "wikidata_id": "Q21824862",
+          "wiki_en_slug": "DK_(singer)",
+          "wiki_ko_slug": "도겸_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Mingyu",
+          "wikidata_id": "Q21824887",
+          "wiki_en_slug": "Mingyu",
+          "wiki_ko_slug": "민규",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "The8",
+          "wikidata_id": "Q21824868",
+          "wiki_en_slug": "The8",
+          "wiki_ko_slug": "디에잇",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seungkwan",
+          "wikidata_id": "Q21824947",
+          "wiki_en_slug": "Seungkwan",
+          "wiki_ko_slug": "승관_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Vernon",
+          "wikidata_id": "Q21824912",
+          "wiki_en_slug": "Vernon_(rapper)",
+          "wiki_ko_slug": "버논_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Dino",
+          "wikidata_id": "Q20779386",
+          "wiki_en_slug": "Dino_(South_Korean_singer)",
+          "wiki_ko_slug": "디노_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "red-velvet",
+      "name": "Red Velvet",
+      "accent_color": "#f43f5e",
+      "wiki_en_slug": "Red_Velvet_(group)",
+      "wiki_ko_slug": "레드벨벳_(음악_그룹)",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Feel My Rhythm",
+          "release_date": "2022-03-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Feel My Rhythm",
+          "fallback_mv_views": 140000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44710
+          ],
+          "dbkpop_post_slug": "red-velvet-feel-my-rhythm-mv-teaser-photos-hd-hq-hr",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "Queendom",
+          "release_date": "2021-08-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Queendom",
+          "fallback_mv_views": 119000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40648
+          ],
+          "dbkpop_post_slug": "red-velvet-queendom-teaser-photos-2-welcome-to-the-queendom-hd-hq",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Irene",
+          "wikidata_id": "Q12605358",
+          "wiki_en_slug": "Irene_(singer)",
+          "wiki_ko_slug": "아이린_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seulgi",
+          "wikidata_id": "Q15934116",
+          "wiki_en_slug": "Seulgi",
+          "wiki_ko_slug": "슬기",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Wendy",
+          "wikidata_id": "Q17478642",
+          "wiki_en_slug": "Wendy_(singer)",
+          "wiki_ko_slug": "웬디_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Joy",
+          "wikidata_id": "Q17484113",
+          "wiki_en_slug": "Joy_(singer)",
+          "wiki_ko_slug": "조이_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yeri",
+          "wikidata_id": "Q19940498",
+          "wiki_en_slug": "Yeri_(singer)",
+          "wiki_ko_slug": "예리_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "exo",
+      "name": "EXO",
+      "accent_color": "#cbd5e1",
+      "wiki_en_slug": "Exo",
+      "wiki_ko_slug": "EXO",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "EXIST / Let Me In",
+          "release_date": "2023-06-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EXO",
+          "lastfm_track": "EXIST / Let Me In",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53998
+          ],
+          "dbkpop_post_slug": "exo-exist-let-me-in-mv-and-teaser-photos-hd-hq-hr",
+          "active_members": [
+            "Suho",
+            "Xiumin",
+            "Baekhyun",
+            "Chen",
+            "Chanyeol",
+            "D.O.",
+            "Kai",
+            "Sehun"
+          ]
+        },
+        {
+          "title": "Dont Fight The Feeling Chanyeol Sehun",
+          "release_date": "2021-05-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EXO",
+          "lastfm_track": "Dont Fight The Feeling Chanyeol Sehun",
+          "fallback_mv_views": 178500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            38070
+          ],
+          "dbkpop_post_slug": "exo-dont-fight-the-feeling-chanyeol-sehun-teaser-photos-member-teaser-photos-2-hd-hq",
+          "active_members": [
+            "Xiumin",
+            "Baekhyun",
+            "Chanyeol",
+            "D.O.",
+            "Kai",
+            "Sehun"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Suho",
+          "wikidata_id": "Q10822003",
+          "wiki_en_slug": "Suho",
+          "wiki_ko_slug": "수호_(1991년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Xiumin",
+          "wikidata_id": "Q10834841",
+          "wiki_en_slug": "Xiumin",
+          "wiki_ko_slug": "시우민",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Baekhyun",
+          "wikidata_id": "Q4688701",
+          "wiki_en_slug": "Baekhyun",
+          "wiki_ko_slug": "백현_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chen",
+          "wikidata_id": "Q16098027",
+          "wiki_en_slug": "Chen_(singer)",
+          "wiki_ko_slug": "첸_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chanyeol",
+          "wikidata_id": "Q7137681",
+          "wiki_en_slug": "Chanyeol",
+          "wiki_ko_slug": "찬열",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "D.O.",
+          "wikidata_id": "Q15111667",
+          "wiki_en_slug": "Doh_Kyung-soo",
+          "wiki_ko_slug": "도경수",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kai",
+          "wikidata_id": "Q10775090",
+          "wiki_en_slug": "Kai_(entertainer,_born_1994)",
+          "wiki_ko_slug": "카이_(1994년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sehun",
+          "wikidata_id": "Q10802388",
+          "wiki_en_slug": "Sehun",
+          "wiki_ko_slug": "세훈",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "mamamoo",
+      "name": "MAMAMOO",
+      "accent_color": "#facc15",
+      "wiki_en_slug": "Mamamoo",
+      "wiki_ko_slug": "마마무",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "WAW",
+          "release_date": "2021-06-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "WAW",
+          "fallback_mv_views": 95000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            38265
+          ],
+          "dbkpop_post_slug": "mamamoo-waw-concept-photos-hd-hq",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
+          "title": "Travel / Aya",
+          "release_date": "2020-11-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "Travel / Aya",
+          "fallback_mv_views": 80750000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33598
+          ],
+          "dbkpop_post_slug": "mamamoo-travel-aya-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
+          "title": "Blue;S HD",
+          "release_date": "2018-11-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "Blue;S HD",
+          "fallback_mv_views": 109249999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            14288
+          ],
+          "dbkpop_post_slug": "mamamoo-blues-hd-concept-photos",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Solar",
+          "wikidata_id": "Q19483969",
+          "wiki_en_slug": "Solar_(singer)",
+          "wiki_ko_slug": "솔라_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Moonbyul",
+          "wikidata_id": "Q19483782",
+          "wiki_en_slug": "Moonbyul",
+          "wiki_ko_slug": "문별",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Wheein",
+          "wikidata_id": "Q19603930",
+          "wiki_en_slug": "Wheein",
+          "wiki_ko_slug": "휘인",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hwasa",
+          "wikidata_id": "Q19603912",
+          "wiki_en_slug": "Hwasa",
+          "wiki_ko_slug": "화사",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "stray-kids",
+      "name": "Stray Kids",
+      "accent_color": "#ef4444",
+      "wiki_en_slug": "Stray_Kids",
+      "wiki_ko_slug": "스트레이_키즈",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Rock-Star",
+          "release_date": "2023-11-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Rock-Star",
+          "fallback_mv_views": 230000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54559
+          ],
+          "dbkpop_post_slug": "stray-kids-rock-star-concept-photos-hd-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "5-Star",
+          "release_date": "2023-05-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "5-Star",
+          "fallback_mv_views": 195500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53029
+          ],
+          "dbkpop_post_slug": "stray-kids-5-star-concept-photos-uhd-hr-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Maxident",
+          "release_date": "2022-10-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Maxident",
+          "fallback_mv_views": 264499999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48777
+          ],
+          "dbkpop_post_slug": "stray-kids-maxident-concept-photos-hd-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Bang Chan",
+          "wikidata_id": "Q59670293",
+          "wiki_en_slug": "Bang_Chan",
+          "wiki_ko_slug": "방찬",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Lee Know",
+          "wikidata_id": "Q59260597",
+          "wiki_en_slug": "Lee_Know",
+          "wiki_ko_slug": "리노_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Changbin",
+          "wikidata_id": "Q61100669",
+          "wiki_en_slug": "Changbin",
+          "wiki_ko_slug": "창빈_(래퍼)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hyunjin",
+          "wikidata_id": "Q57601775",
+          "wiki_en_slug": "Hyunjin_(Stray_Kids_singer)",
+          "wiki_ko_slug": "현진_(2000년_3월)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Han",
+          "wikidata_id": "Q60994278",
+          "wiki_en_slug": "Han_(musician)",
+          "wiki_ko_slug": "한_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Felix",
+          "wikidata_id": "Q61100678",
+          "wiki_en_slug": "Felix_(rapper)",
+          "wiki_ko_slug": "필릭스",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seungmin",
+          "wikidata_id": "Q60467634",
+          "wiki_en_slug": "Seungmin",
+          "wiki_ko_slug": "승민_(2000년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "I.N",
+          "wikidata_id": "Q59831589",
+          "wiki_en_slug": "I.N",
+          "wiki_ko_slug": "아이엔_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "aespa",
+      "name": "aespa",
+      "accent_color": "#818cf8",
+      "wiki_en_slug": "Aespa",
+      "wiki_ko_slug": "에스파",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Whiplash",
+          "release_date": "2024-10-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Whiplash",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55660
+          ],
+          "dbkpop_post_slug": "aespa-whiplash-mv-teaser-photos-uhd-hq-hr",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Drama",
+          "release_date": "2023-10-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Drama",
+          "fallback_mv_views": 178500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54478
+          ],
+          "dbkpop_post_slug": "here-are-all-the-aespa-drama-teaser-photos-the-giant-ver-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "My World",
+          "release_date": "2023-04-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "My World",
+          "fallback_mv_views": 241499999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            52513
+          ],
+          "dbkpop_post_slug": "all-aespa-my-world-teaser-photos-a-strange-phenomenon-ver-35-photos-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Karina",
+          "wikidata_id": "Q101161002",
+          "wiki_en_slug": "Karina_(South_Korean_singer)",
+          "wiki_ko_slug": "카리나_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Winter",
+          "wikidata_id": "Q101161289",
+          "wiki_en_slug": "Winter_(singer)",
+          "wiki_ko_slug": "윈터_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Ningning",
+          "wikidata_id": "Q101161499",
+          "wiki_en_slug": "Ningning",
+          "wiki_ko_slug": "닝닝",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Giselle",
+          "wikidata_id": "Q101161168",
+          "wiki_en_slug": "Giselle_(singer)",
+          "wiki_ko_slug": "지젤_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "le-sserafim",
+      "name": "LE SSERAFIM",
+      "accent_color": "#38bdf8",
+      "wiki_en_slug": "Le_Sserafim",
+      "wiki_ko_slug": "르세라핌",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Crazy",
+          "release_date": "2024-08-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "Crazy",
+          "fallback_mv_views": 220000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55576
+          ],
+          "dbkpop_post_slug": "le-sserafim-crazy-teaser-concept-photos-compact-ver-hd-hq",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "Perfect Night",
+          "release_date": "2023-10-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "Perfect Night",
+          "fallback_mv_views": 187000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54379
+          ],
+          "dbkpop_post_slug": "le-sserafim-perfect-night-teaser-concept-photos-25-photos-uhd-uhr-uhq",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "UNFORGIVEN",
+          "release_date": "2023-04-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "UNFORGIVEN",
+          "fallback_mv_views": 252999999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            52143
+          ],
+          "dbkpop_post_slug": "le-sserafim-unforgiven-teaser-concept-photos-dusty-amber-ver-uhd-hq-hr",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Sakura",
+          "wikidata_id": "Q869966",
+          "wiki_en_slug": "Sakura_Miyawaki",
+          "wiki_ko_slug": "사쿠라_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chaewon",
+          "wikidata_id": "Q56660174",
+          "wiki_en_slug": "Kim_Chaewon",
+          "wiki_ko_slug": "김채원_(2000년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yunjin",
+          "wikidata_id": "Q111537648",
+          "wiki_en_slug": "Huh_Yunjin",
+          "wiki_ko_slug": "허윤진",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kazuha",
+          "wikidata_id": "Q111544446",
+          "wiki_en_slug": "Kazuha_(singer)",
+          "wiki_ko_slug": "카즈하_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Eunchae",
+          "wikidata_id": "Q111544444",
+          "wiki_en_slug": "Hong_Eunchae",
+          "wiki_ko_slug": "홍은채",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "newjeans",
+      "name": "NewJeans",
+      "accent_color": "#60a5fa",
+      "wiki_en_slug": "NewJeans",
+      "wiki_ko_slug": "뉴진스",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "OMG",
+          "release_date": "2023-04-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NewJeans",
+          "lastfm_track": "OMG",
+          "fallback_mv_views": 220000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            51912
+          ],
+          "dbkpop_post_slug": "newjeans-omg-teaser-concept-photos-hd-hq",
+          "active_members": [
+            "Minji",
+            "Hanni",
+            "Danielle",
+            "Haerin",
+            "Hyein"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Minji",
+          "wikidata_id": "Q113561403",
+          "wiki_en_slug": "Minji_(singer)",
+          "wiki_ko_slug": "민지_(2004년생_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hanni",
+          "wikidata_id": "Q113455973",
+          "wiki_en_slug": "Hanni_(singer)",
+          "wiki_ko_slug": "하니_(2004년생_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Danielle",
+          "wikidata_id": "Q113455624",
+          "wiki_en_slug": "Danielle_(singer)",
+          "wiki_ko_slug": "다니엘_(2005년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Haerin",
+          "wikidata_id": "Q113508917",
+          "wiki_en_slug": "Haerin",
+          "wiki_ko_slug": "해린_(2006년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hyein",
+          "wikidata_id": "Q113561413",
+          "wiki_en_slug": "Hyein",
+          "wiki_ko_slug": "혜인_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "ive",
+      "name": "IVE",
+      "accent_color": "#e879f9",
+      "wiki_en_slug": "Ive_(group)",
+      "wiki_ko_slug": "아이브_(음악_그룹)",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Switch",
+          "release_date": "2024-04-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "Switch",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55123
+          ],
+          "dbkpop_post_slug": "ive-switch-concept-photos-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        },
+        {
+          "title": "IVE MINE",
+          "release_date": "2023-10-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "IVE MINE",
+          "fallback_mv_views": 178500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54411
+          ],
+          "dbkpop_post_slug": "ive-ive-mine-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        },
+        {
+          "title": "Ive IVE",
+          "release_date": "2023-04-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "Ive IVE",
+          "fallback_mv_views": 241499999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            51555
+          ],
+          "dbkpop_post_slug": "all-ive-ive-ive-teaser-photos-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Yujin",
+          "wikidata_id": "Q55694622",
+          "wiki_en_slug": "An_Yu-jin",
+          "wiki_ko_slug": "안유진",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Gaeul",
+          "wikidata_id": "Q109420011",
+          "wiki_en_slug": "Gaeul_(singer)",
+          "wiki_ko_slug": "가을_(2002년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Rei",
+          "wikidata_id": "Q109571132",
+          "wiki_en_slug": "Rei_(singer)",
+          "wiki_ko_slug": "레이_(2004년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Wonyoung",
+          "wikidata_id": "Q56476186",
+          "wiki_en_slug": "Jang_Won-young",
+          "wiki_ko_slug": "장원영",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Liz",
+          "wikidata_id": "Q109420139",
+          "wiki_en_slug": "Liz_(South_Korean_singer)",
+          "wiki_ko_slug": "리즈_(2004년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Leeseo",
+          "wikidata_id": "Q109572155",
+          "wiki_en_slug": "Leeseo",
+          "wiki_ko_slug": "이서_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "itzy",
+      "name": "ITZY",
+      "accent_color": "#ec4899",
+      "wiki_en_slug": "Itzy",
+      "wiki_ko_slug": "ITZY",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Kill My Doubt",
+          "release_date": "2023-07-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Kill My Doubt",
+          "fallback_mv_views": 180000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54113
+          ],
+          "dbkpop_post_slug": "itzy-kill-my-doubt-teaser-concept-photos-1-hd-hq",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Cheshire",
+          "release_date": "2022-11-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Cheshire",
+          "fallback_mv_views": 153000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            49380
+          ],
+          "dbkpop_post_slug": "itzy-cheshire-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Checkmate Sneakers",
+          "release_date": "2022-07-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Checkmate Sneakers",
+          "fallback_mv_views": 206999999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            47247
+          ],
+          "dbkpop_post_slug": "itzy-checkmate-sneakers-teaser-photos-hd-hq",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Yeji",
+          "wikidata_id": "Q60870268",
+          "wiki_en_slug": "Yeji_(singer)",
+          "wiki_ko_slug": "예지_(2000년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Lia",
+          "wikidata_id": "Q60870266",
+          "wiki_en_slug": "Lia_(South_Korean_singer)",
+          "wiki_ko_slug": "리아_(2000년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Ryujin",
+          "wikidata_id": "Q60870265",
+          "wiki_en_slug": "Ryujin_(rapper)",
+          "wiki_ko_slug": "류진_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chaeryeong",
+          "wikidata_id": "Q60829936",
+          "wiki_en_slug": "Chaeryeong",
+          "wiki_ko_slug": "채령_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yuna",
+          "wikidata_id": "Q60870263",
+          "wiki_en_slug": "Yuna_(singer,_born_2003)",
+          "wiki_ko_slug": "유나_(2003년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "gi-dle",
+      "name": "(G)I-DLE",
+      "accent_color": "#c026d3",
+      "wiki_en_slug": "(G)I-dle",
+      "wiki_ko_slug": "(여자)아이들",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "I Sway / Klaxon",
+          "release_date": "2024-07-08",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "I Sway / Klaxon",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55433
+          ],
+          "dbkpop_post_slug": "gi-dle-i-sway-klaxon-concept-photos-hd-hq",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "2 (2nd Full Album)",
+          "release_date": "2024-01-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "2 (2nd Full Album)",
+          "fallback_mv_views": 178500000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54872
+          ],
+          "dbkpop_post_slug": "gi-dle-2-2nd-full-album-teaser-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "I Feel",
+          "release_date": "2023-05-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "I Feel",
+          "fallback_mv_views": 241499999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53172
+          ],
+          "dbkpop_post_slug": "gi-dle-i-feel-concept-photos-uhd-hr-hq",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Miyeon",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Minnie",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Soyeon",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yuqi",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Shuhua",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "txt",
+      "name": "TXT",
+      "accent_color": "#38bdf8",
+      "wiki_en_slug": "Tomorrow_X_Together",
+      "wiki_ko_slug": "투모로우바이투게더",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "The Name Chapter: TEMPTATION Lullaby",
+          "release_date": "2023-01-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "The Name Chapter: TEMPTATION Lullaby",
+          "fallback_mv_views": 140000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            49735
+          ],
+          "dbkpop_post_slug": "txt-the-name-chapter-temptation-lullaby-teaser-concept-photos-40-photos-uhd-hq-hr",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "The Chaos Chapter: FIGHT OR ESCAPE",
+          "release_date": "2021-08-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "The Chaos Chapter: FIGHT OR ESCAPE",
+          "fallback_mv_views": 119000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40443
+          ],
+          "dbkpop_post_slug": "txt-the-chaos-chapter-fight-or-escape-teaser-concept-photos-escape-ver-hr-hd-hq",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Way Home",
+          "release_date": "2021-02-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Way Home",
+          "fallback_mv_views": 161000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            34726
+          ],
+          "dbkpop_post_slug": "txt-way-home-teaser-posters-hd-hq",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Soobin",
+          "wikidata_id": "Q62396828",
+          "wiki_en_slug": "Soobin_(singer)",
+          "wiki_ko_slug": "수빈_(2000년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yeonjun",
+          "wikidata_id": "Q62396954",
+          "wiki_en_slug": "Yeonjun",
+          "wiki_ko_slug": "연준_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Beomgyu",
+          "wikidata_id": "Q62396696",
+          "wiki_en_slug": "Beomgyu",
+          "wiki_ko_slug": "범규",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Taehyun",
+          "wikidata_id": "Q61715235",
+          "wiki_en_slug": "Taehyun_(singer)",
+          "wiki_ko_slug": "태현_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Huening Kai",
+          "wikidata_id": "Q61715236",
+          "wiki_en_slug": "Hueningkai",
+          "wiki_ko_slug": "휴닝카이",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "enhypen",
+      "name": "ENHYPEN",
+      "accent_color": "#fb923c",
+      "wiki_en_slug": "Enhypen",
+      "wiki_ko_slug": "엔하이픈",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Dark Blood",
+          "release_date": "2023-05-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Dark Blood",
+          "fallback_mv_views": 120000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53004
+          ],
+          "dbkpop_post_slug": "enhypen-dark-blood-concept-teaser-photos-new-ver-uhd-hq-hr",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "MANIFESTO: DAY 1",
+          "release_date": "2022-06-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "MANIFESTO: DAY 1",
+          "fallback_mv_views": 102000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46905
+          ],
+          "dbkpop_post_slug": "enhypen-manifesto-day-1-teaser-concept-photos-m-ver-hd-hq",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "DIMENSION : ANSWER",
+          "release_date": "2021-12-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "DIMENSION : ANSWER",
+          "fallback_mv_views": 138000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            43270
+          ],
+          "dbkpop_post_slug": "enhypen-dimension-answer-teaser-concept-photos-no-ver-hd-hq",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Jungwon",
+          "wikidata_id": "Q105717977",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "정원_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Heeseung",
+          "wikidata_id": "Q105717901",
+          "wiki_en_slug": "Evan_(singer)",
+          "wiki_ko_slug": "희승_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jay",
+          "wikidata_id": "Q105717862",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jake",
+          "wikidata_id": "Q105718037",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sunghoon",
+          "wikidata_id": "Q17198771",
+          "wiki_en_slug": "Sunghoon_(singer,_born_2002)",
+          "wiki_ko_slug": "성훈_(2002년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sunoo",
+          "wikidata_id": "Q105718407",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "선우_(2003년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Ni-ki",
+          "wikidata_id": "Q108043218",
+          "wiki_en_slug": "Ni-Ki",
+          "wiki_ko_slug": "니키_(2005년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "ateez",
+      "name": "ATEEZ",
+      "accent_color": "#f97316",
+      "wiki_en_slug": "Ateez",
+      "wiki_ko_slug": "에이티즈",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "THE WORLD EP.2 OUTLAW",
+          "release_date": "2023-05-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "THE WORLD EP.2 OUTLAW",
+          "fallback_mv_views": 95000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53228
+          ],
+          "dbkpop_post_slug": "ateez-the-world-ep-2-outlaw-teaser-1-character-posters-hd-hq",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "ZERO: Fever Part 3 Deja Vu",
+          "release_date": "2021-09-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "ZERO: Fever Part 3 Deja Vu",
+          "fallback_mv_views": 80750000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            41041
+          ],
+          "dbkpop_post_slug": "ateez-zero-fever-part-3-deja-vu-concept-photos-hd-hq",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Hongjoong",
+          "wikidata_id": "Q85864418",
+          "wiki_en_slug": "Hongjoong",
+          "wiki_ko_slug": "홍중",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seonghwa",
+          "wikidata_id": "Q85880867",
+          "wiki_en_slug": "Seonghwa",
+          "wiki_ko_slug": "성화_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yunho",
+          "wikidata_id": "Q85873722",
+          "wiki_en_slug": "Jeong_Yun-ho",
+          "wiki_ko_slug": "윤호_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yeosang",
+          "wikidata_id": "Q85878532",
+          "wiki_en_slug": "Yeosang",
+          "wiki_ko_slug": "여상_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "San",
+          "wikidata_id": "Q85879242",
+          "wiki_en_slug": "San_(singer)",
+          "wiki_ko_slug": "산_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Mingi",
+          "wikidata_id": "Q85878823",
+          "wiki_en_slug": "Mingi_(rapper)",
+          "wiki_ko_slug": "민기_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Wooyoung",
+          "wikidata_id": "Q65054015",
+          "wiki_en_slug": "Jung_Wooyoung",
+          "wiki_ko_slug": "우영_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jongho",
+          "wikidata_id": "Q85884933",
+          "wiki_en_slug": "Jongho",
+          "wiki_ko_slug": "종호",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "nmixx",
+      "name": "NMIXX",
+      "accent_color": "#2dd4bf",
+      "wiki_en_slug": "Nmixx",
+      "wiki_ko_slug": "엔믹스",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Fe3O4: BREAK",
+          "release_date": "2024-01-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Fe3O4: BREAK",
+          "fallback_mv_views": 80000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54725
+          ],
+          "dbkpop_post_slug": "nmixx-fe3o4-break-teaser-photos-dash-ver-hq",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "Young, Dumb, Stupid",
+          "release_date": "2023-03-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Young, Dumb, Stupid",
+          "fallback_mv_views": 68000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            50986
+          ],
+          "dbkpop_post_slug": "nmixx-young-dumb-stupid-teaser-concept-photos-hd-hq",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "expergo",
+          "release_date": "2023-03-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "expergo",
+          "fallback_mv_views": 92000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            50691
+          ],
+          "dbkpop_post_slug": "nmixx-expergo-teaser-photos-audentia-ver-hd-hq",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Lily",
+          "wikidata_id": "Q26196972",
+          "wiki_en_slug": "Lily_(singer,_born_2002)",
+          "wiki_ko_slug": "릴리_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Haewon",
+          "wikidata_id": "Q109567033",
+          "wiki_en_slug": "Haewon_(singer)",
+          "wiki_ko_slug": "해원_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sullyoon",
+          "wikidata_id": "Q109307956",
+          "wiki_en_slug": "Sullyoon",
+          "wiki_ko_slug": "설윤",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Bae",
+          "wikidata_id": "Q109308055",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "배이",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jiwoo",
+          "wikidata_id": "Q109308189",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kyujin",
+          "wikidata_id": "Q109308262",
+          "wiki_en_slug": "Kyujin_(singer)",
+          "wiki_ko_slug": "규진_(2006년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "kiss-of-life",
+      "name": "KISS OF LIFE",
+      "accent_color": "#fb7185",
+      "wiki_en_slug": "Kiss_of_Life_(group)",
+      "wiki_ko_slug": "키스오브라이프",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Sticky",
+          "release_date": "2024-06-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Sticky",
+          "fallback_mv_views": 60000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55249
+          ],
+          "dbkpop_post_slug": "kiss-of-life-sticky-concept-photos-hd-hq",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        },
+        {
+          "title": "Born to Be XX",
+          "release_date": "2023-11-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Born to Be XX",
+          "fallback_mv_views": 51000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54515
+          ],
+          "dbkpop_post_slug": "kiss-of-life-born-to-be-xx-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Natty",
+          "wikidata_id": "Q93481484",
+          "wiki_en_slug": "Natty_(Thai_singer)",
+          "wiki_ko_slug": "나띠",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Belle",
+          "wikidata_id": "Q120960067",
+          "wiki_en_slug": "Belle_(singer)",
+          "wiki_ko_slug": "벨_(2004년생_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Julie",
+          "wikidata_id": "Q120960066",
+          "wiki_en_slug": "Julie_(rapper)",
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Haneul",
+          "wikidata_id": "Q120960068",
+          "wiki_en_slug": "Haneul_(singer)",
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "stayc",
+      "name": "STAYC",
+      "accent_color": "#fbbf24",
+      "wiki_en_slug": "STAYC",
+      "wiki_ko_slug": "스테이씨",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Metamorphic",
+          "release_date": "2024-07-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "Metamorphic",
+          "fallback_mv_views": 68000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55330
+          ],
+          "dbkpop_post_slug": "stayc-metamorphic-concept-photos-uhd-hq-hr-78-photos-cheeky-ice-thang-teaser",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "Teenfresh",
+          "release_date": "2023-08-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "Teenfresh",
+          "fallback_mv_views": 57800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54227
+          ],
+          "dbkpop_post_slug": "stayc-teenfresh-teaser-photos-65-photos-hd-hq",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "Teddy Bear",
+          "release_date": "2023-02-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "Teddy Bear",
+          "fallback_mv_views": 78200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            50171
+          ],
+          "dbkpop_post_slug": "stayc-teddy-bear-teaser-photos-36-photos-uhd-hr-hq",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Sumin",
+          "wikidata_id": "Q106518333",
+          "wiki_en_slug": "Bae_Su-min",
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sieun",
+          "wikidata_id": "Q16180796",
+          "wiki_en_slug": "Park_Si-eun_(entertainer)",
+          "wiki_ko_slug": "시은_(2001년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Isa",
+          "wikidata_id": "Q106518536",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seeun",
+          "wikidata_id": "Q106518627",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yoon",
+          "wikidata_id": "Q106518626",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "J",
+          "wikidata_id": "Q106518625",
+          "wiki_en_slug": "J_(singer,_born_2004)",
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "kep1er",
+      "name": "Kep1er",
+      "accent_color": "#c084fc",
+      "wiki_en_slug": "Kep1er",
+      "wiki_ko_slug": "케플러_(음악_그룹)",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Lovestruck",
+          "release_date": "2023-03-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "Lovestruck",
+          "fallback_mv_views": 62000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            51367
+          ],
+          "dbkpop_post_slug": "kep1er-lovestruck-teaser-photos-love-strike-ver-members-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        },
+        {
+          "title": "Doublast",
+          "release_date": "2022-06-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "Doublast",
+          "fallback_mv_views": 52700000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46648
+          ],
+          "dbkpop_post_slug": "kep1er-doublast-concept-photos-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Yujin",
+          "wikidata_id": "Q28698283",
+          "wiki_en_slug": "Choi_Yu-jin",
+          "wiki_ko_slug": "최유진_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Xiaoting",
+          "wikidata_id": "Q109108495",
+          "wiki_en_slug": "Shen_Xiaoting",
+          "wiki_ko_slug": "샤오팅_(1999년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chaehyun",
+          "wikidata_id": "Q109108660",
+          "wiki_en_slug": "Kim_Chae-hyun",
+          "wiki_ko_slug": "김채현",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Dayeon",
+          "wikidata_id": "Q109120276",
+          "wiki_en_slug": "Kim_Da-yeon",
+          "wiki_ko_slug": "김다연",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hikaru",
+          "wikidata_id": "Q109108909",
+          "wiki_en_slug": "Hikaru_Ezaki",
+          "wiki_ko_slug": "히카루_(2004년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Huening Bahiyyih",
+          "wikidata_id": "Q109109100",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "휴닝바히에",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Youngeun",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Mashiro",
+          "wikidata_id": "Q109108584",
+          "wiki_en_slug": "Sakamoto_Mashiro",
+          "wiki_ko_slug": "마시로_(1999년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yeseo",
+          "wikidata_id": "Q12582984",
+          "wiki_en_slug": "Kang_Ye-seo",
+          "wiki_ko_slug": "강예서",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "zerobaseone",
+      "name": "ZEROBASEONE",
+      "accent_color": "#60a5fa",
+      "wiki_en_slug": "Zerobaseone",
+      "wiki_ko_slug": "제로베이스원",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Youth in the Shade",
+          "release_date": "2023-06-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ZEROBASEONE",
+          "lastfm_track": "Youth in the Shade",
+          "fallback_mv_views": 52000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54038
+          ],
+          "dbkpop_post_slug": "zerobaseone-youth-in-the-shade-teaser-concept-photo-youth-hd-hq",
+          "active_members": [
+            "Sung Hanbin",
+            "Kim Jiwoong",
+            "Zhang Hao",
+            "Seok Matthew",
+            "Kim Taerae",
+            "Ricky",
+            "Kim Gyuvin",
+            "Park Gunwook",
+            "Han Yujin"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Sung Hanbin",
+          "wikidata_id": "Q117746200",
+          "wiki_en_slug": "Sung_Han-bin",
+          "wiki_ko_slug": "성한빈",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kim Jiwoong",
+          "wikidata_id": "Q115933814",
+          "wiki_en_slug": "Kim_Ji-woong",
+          "wiki_ko_slug": "김지웅_(1998년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Zhang Hao",
+          "wikidata_id": "Q117832250",
+          "wiki_en_slug": "Zhang_Hao_(singer)",
+          "wiki_ko_slug": "장하오_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seok Matthew",
+          "wikidata_id": "Q117818045",
+          "wiki_en_slug": "Seok_Matthew",
+          "wiki_ko_slug": "석매튜",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kim Taerae",
+          "wikidata_id": "Q117817675",
+          "wiki_en_slug": "Kim_Tae-rae",
+          "wiki_ko_slug": "김태래",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Ricky",
+          "wikidata_id": "Q117817567",
+          "wiki_en_slug": "Ricky_Shen",
+          "wiki_ko_slug": "리키_(2004년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kim Gyuvin",
+          "wikidata_id": "Q117818049",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "김규빈",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Park Gunwook",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Han Yujin",
+          "wikidata_id": "Q117818067",
+          "wiki_en_slug": "Han_Yu-jin",
+          "wiki_ko_slug": "한유진_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "dreamcatcher",
+      "name": "Dreamcatcher",
+      "accent_color": "#b91c1c",
+      "wiki_en_slug": "Dreamcatcher_(group)",
+      "wiki_ko_slug": "드림캐쳐",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Raid of Dream",
+          "release_date": "2019-09-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Raid of Dream",
+          "fallback_mv_views": 38000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            21171
+          ],
+          "dbkpop_post_slug": "dreamcatcher-raid-of-dream-teaser-photos-hd",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "JiU",
+          "wikidata_id": "Q59313184",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "SuA",
+          "wikidata_id": "Q59313270",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Siyeon",
+          "wikidata_id": "Q59313326",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "시연_(1995년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Handong",
+          "wikidata_id": "Q59313384",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yoohyeon",
+          "wikidata_id": "Q59313479",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Dami",
+          "wikidata_id": "Q59313527",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Gahyeon",
+          "wikidata_id": "Q59313606",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "fromis-9",
+      "name": "fromis_9",
+      "accent_color": "#f472b6",
+      "wiki_en_slug": "Fromis_9",
+      "wiki_ko_slug": "프로미스나인",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Supersonic",
+          "release_date": "2024-08-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Supersonic",
+          "fallback_mv_views": 34000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55556
+          ],
+          "dbkpop_post_slug": "fromis_9-supersonic-teaser-photos-cool-ver-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "Unlock My World",
+          "release_date": "2023-05-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Unlock My World",
+          "fallback_mv_views": 28900000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53354
+          ],
+          "dbkpop_post_slug": "fromis_9-unlock-my-world-teaser-photos-reality-ver-34-photos-uhd-hq-hr",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "from our Memento Box",
+          "release_date": "2022-06-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "from our Memento Box",
+          "fallback_mv_views": 39100000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46523
+          ],
+          "dbkpop_post_slug": "fromis_9-from-our-memento-box-teaser-photos-wish-ver-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Saerom",
+          "wikidata_id": "Q54598370",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "이새롬",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hayoung",
+          "wikidata_id": "Q58816368",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "송하영",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jiwon",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jisun",
+          "wikidata_id": "Q58816684",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "노지선",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seoyeon",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chaeyoung",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Nagyung",
+          "wikidata_id": "Q56660245",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "이나경_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jiheon",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "oh-my-girl",
+      "name": "Oh My Girl",
+      "accent_color": "#fda4af",
+      "wiki_en_slug": "Oh_My_Girl",
+      "wiki_ko_slug": "오마이걸",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Dreamy Resonance",
+          "release_date": "2024-08-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Dreamy Resonance",
+          "fallback_mv_views": 45000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55563
+          ],
+          "dbkpop_post_slug": "oh-my-girl-dreamy-resonance-concept-photos-hd-hq",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "Golden Hourglass",
+          "release_date": "2023-07-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Golden Hourglass",
+          "fallback_mv_views": 38250000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            54199
+          ],
+          "dbkpop_post_slug": "oh-my-girl-golden-hourglass-concept-photos-uhd-hq-hr",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "Real Love",
+          "release_date": "2022-03-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Real Love",
+          "fallback_mv_views": 51749999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            45126
+          ],
+          "dbkpop_post_slug": "oh-my-girl-real-love-concept-photos-hr-hd-hq",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Hyojung",
+          "wikidata_id": "Q22975425",
+          "wiki_en_slug": "Hyojung",
+          "wiki_ko_slug": "효정",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Mimi",
+          "wikidata_id": "Q29876869",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "미미_(1995년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "YooA",
+          "wikidata_id": "Q21710217",
+          "wiki_en_slug": "YooA",
+          "wiki_ko_slug": "유아_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Seunghee",
+          "wikidata_id": "Q21709893",
+          "wiki_en_slug": "Seunghee",
+          "wiki_ko_slug": "승희",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yubin",
+          "wikidata_id": "Q21577062",
+          "wiki_en_slug": "Binnie_(singer)",
+          "wiki_ko_slug": "유빈_(1997년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Arin",
+          "wikidata_id": "Q29876894",
+          "wiki_en_slug": "Arin_(singer)",
+          "wiki_ko_slug": "아린",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "everglow",
+      "name": "EVERGLOW",
+      "accent_color": "#a855f7",
+      "wiki_en_slug": "Everglow",
+      "wiki_ko_slug": "에버글로우",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Zombie",
+          "release_date": "2024-06-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "Zombie",
+          "fallback_mv_views": 88000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55196
+          ],
+          "dbkpop_post_slug": "everglow-zombie-concept-photos-hd-hq",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha",
+            "Yiren"
+          ]
+        },
+        {
+          "title": "Return of the Girl / Pirate",
+          "release_date": "2021-12-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "Return of the Girl / Pirate",
+          "fallback_mv_views": 74800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            43037
+          ],
+          "dbkpop_post_slug": "everglow-return-of-the-girl-pirate-concept-photos-hd-hq-hr",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha",
+            "Yiren"
+          ]
+        },
+        {
+          "title": "Last Melody",
+          "release_date": "2021-05-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "Last Melody",
+          "fallback_mv_views": 101199999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            37398
+          ],
+          "dbkpop_post_slug": "everglow-last-melody-teaser-photos-2-hd-hq",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha",
+            "Yiren"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "E:U",
+          "wikidata_id": "Q62920133",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sihyeon",
+          "wikidata_id": "Q62919296",
+          "wiki_en_slug": "Kim_Si-hyeon",
+          "wiki_ko_slug": "시현_(1999년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Mia",
+          "wikidata_id": "Q62920418",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Onda",
+          "wikidata_id": "Q62920711",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Aisha",
+          "wikidata_id": "Q62920953",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yiren",
+          "wikidata_id": "Q62613278",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "이런",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "viviz",
+      "name": "VIVIZ",
+      "accent_color": "#818cf8",
+      "wiki_en_slug": "Viviz",
+      "wiki_ko_slug": "비비지",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Voyage",
+          "release_date": "2024-10-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "VIVIZ",
+          "lastfm_track": "Voyage",
+          "fallback_mv_views": 26000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            55697
+          ],
+          "dbkpop_post_slug": "viviz-voyage-teaser-photos-2-hd-hq-5th-mini-album",
+          "active_members": [
+            "Eunha",
+            "SinB",
+            "Umji"
+          ]
+        },
+        {
+          "title": "VarioUS",
+          "release_date": "2023-01-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "VIVIZ",
+          "lastfm_track": "VarioUS",
+          "fallback_mv_views": 22100000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            49868
+          ],
+          "dbkpop_post_slug": "viviz-various-teaser-photos-offon-ver-hd-hq",
+          "active_members": [
+            "Eunha",
+            "SinB",
+            "Umji"
+          ]
+        },
+        {
+          "title": "Summer Vibe",
+          "release_date": "2022-06-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "VIVIZ",
+          "lastfm_track": "Summer Vibe",
+          "fallback_mv_views": 29899999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            47123
+          ],
+          "dbkpop_post_slug": "viviz-summer-vibe-teaser-photos-flying-point-ver-hd-hq",
+          "active_members": [
+            "Eunha",
+            "SinB",
+            "Umji"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Eunha",
+          "wikidata_id": "Q21710247",
+          "wiki_en_slug": "Eunha_(singer)",
+          "wiki_ko_slug": "은하_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "SinB",
+          "wikidata_id": "Q21709909",
+          "wiki_en_slug": "SinB",
+          "wiki_ko_slug": "신비_(1998년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Umji",
+          "wikidata_id": "Q24572927",
+          "wiki_en_slug": "Umji",
+          "wiki_ko_slug": "엄지_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "purple-kiss",
+      "name": "Purple Kiss",
+      "accent_color": "#9333ea",
+      "wiki_en_slug": "Purple_Kiss",
+      "wiki_ko_slug": "퍼플키스",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Geekyland Member",
+          "release_date": "2022-07-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "Geekyland Member",
+          "fallback_mv_views": 18000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48053
+          ],
+          "dbkpop_post_slug": "purple-kiss-geekyland-member-teaser-photos-1-hd-hq",
+          "active_members": [
+            "Na Goeun",
+            "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        },
+        {
+          "title": "memeM",
+          "release_date": "2022-03-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "memeM",
+          "fallback_mv_views": 15300000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44775
+          ],
+          "dbkpop_post_slug": "purple-kiss-memem-teaser-photos-hd-hq",
+          "active_members": [
+            "Na Goeun",
+            "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        },
+        {
+          "title": "Hide & Seek / Zombie",
+          "release_date": "2021-09-08",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "Hide & Seek / Zombie",
+          "fallback_mv_views": 20700000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40888
+          ],
+          "dbkpop_post_slug": "purple-kiss-hide-seek-zombie-concept-photos-hd-hq",
+          "active_members": [
+            "Na Goeun",
+            "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Na Goeun",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Dosie",
+          "wikidata_id": "Q107559919",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Ireh",
+          "wikidata_id": "Q107559920",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yuki",
+          "wikidata_id": "Q107559923",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chaein",
+          "wikidata_id": "Q107559921",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Swan",
+          "wikidata_id": "Q107559922",
+          "wiki_en_slug": "Swan_(singer)",
+          "wiki_ko_slug": "수안_(2003년생_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "billlie",
+      "name": "Billlie",
+      "accent_color": "#6366f1",
+      "wiki_en_slug": "Billlie",
+      "wiki_ko_slug": "빌리_(음악_그룹)",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "The Collective Soul and Unconcious Chapter One",
+          "release_date": "2022-03-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "The Collective Soul and Unconcious Chapter One",
+          "fallback_mv_views": 16000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44311
+          ],
+          "dbkpop_post_slug": "billlie-the-collective-soul-and-unconcious-chapter-one-concept-photos-hd-hq",
+          "active_members": [
+            "Moon Sua",
+            "Suhyeon",
+            "Haram",
+            "Tsuki",
+            "Sheon",
+            "Siyoon",
+            "Haruna"
+          ]
+        },
+        {
+          "title": "The Billage of Perception Chapter One",
+          "release_date": "2021-11-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "The Billage of Perception Chapter One",
+          "fallback_mv_views": 13600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42294
+          ],
+          "dbkpop_post_slug": "billlie-the-billage-of-perception-chapter-one-concept-photos-hd-hq",
+          "active_members": [
+            "Moon Sua",
+            "Suhyeon",
+            "Haram",
+            "Tsuki",
+            "Siyoon",
+            "Haruna"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Moon Sua",
+          "wikidata_id": "Q22773742",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "문수아",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Suhyeon",
+          "wikidata_id": "Q59594164",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "수현_(2000년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Haram",
+          "wikidata_id": "Q117805493",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Tsuki",
+          "wikidata_id": "Q111113517",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "츠키",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Sheon",
+          "wikidata_id": "Q117747301",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "션_(여자_가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Siyoon",
+          "wikidata_id": "Q117805511",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Haruna",
+          "wikidata_id": "Q117805516",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "h1-key",
+      "name": "H1-KEY",
+      "accent_color": "#fb7185",
+      "wiki_en_slug": "H1-Key",
+      "wiki_ko_slug": "하이키",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Unbelievable",
+          "release_date": "2026-11-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "H1-KEY",
+          "lastfm_track": "Unbelievable",
+          "fallback_mv_views": 14000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            57461
+          ],
+          "dbkpop_post_slug": "h1-key-unbelievable-teaser-photos-hd-hq",
+          "active_members": [
+            "Seoi",
+            "Riina",
+            "Hwiseo",
+            "Yel"
+          ]
+        },
+        {
+          "title": "Run",
+          "release_date": "2022-06-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "H1-KEY",
+          "lastfm_track": "Run",
+          "fallback_mv_views": 11900000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46571
+          ],
+          "dbkpop_post_slug": "h1-key-run-teaser-photos-hd-hq",
+          "active_members": [
+            "Seoi",
+            "Riina",
+            "Hwiseo",
+            "Yel"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Seoi",
+          "wikidata_id": "Q127424599",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Riina",
+          "wikidata_id": "Q127424600",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hwiseo",
+          "wikidata_id": "Q123157276",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "휘서",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yel",
+          "wikidata_id": "Q127424601",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "kard",
+      "name": "KARD",
+      "accent_color": "#f59e0b",
+      "wiki_en_slug": "Kard_(group)",
+      "wiki_ko_slug": "KARD",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Re",
+          "release_date": "2022-06-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Re",
+          "fallback_mv_views": 38000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46833
+          ],
+          "dbkpop_post_slug": "kard-re-concept-photos-uhd-hq-hr",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
+          "title": "Way With Words / Gunshot",
+          "release_date": "2020-08-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Way With Words / Gunshot",
+          "fallback_mv_views": 32300000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            30585
+          ],
+          "dbkpop_post_slug": "kard-way-with-words-gunshot-concept-photos-hd-hq-hr",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
+          "title": "Bomb Bomb",
+          "release_date": "2019-03-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Bomb Bomb",
+          "fallback_mv_views": 43700000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            16043
+          ],
+          "dbkpop_post_slug": "kard-bomb-bomb-teaser-concept-photos",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "BM",
+          "wikidata_id": "Q28826153",
+          "wiki_en_slug": "BM_(rapper)",
+          "wiki_ko_slug": "BM_(래퍼)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "J.Seph",
+          "wikidata_id": "Q28824304",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "제이셉",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Somin",
+          "wikidata_id": "Q21058681",
+          "wiki_en_slug": "Somin_(singer)",
+          "wiki_ko_slug": "전소민_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Jiwoo",
+          "wikidata_id": "Q28669460",
+          "wiki_en_slug": "Jeon_Ji-woo",
+          "wiki_ko_slug": "전지우",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "monsta-x",
+      "name": "MONSTA X",
+      "accent_color": "#dc2626",
+      "wiki_en_slug": "Monsta_X",
+      "wiki_ko_slug": "몬스타엑스",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Shape of Love",
+          "release_date": "2022-04-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Shape of Love",
+          "fallback_mv_views": 52000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            45823
+          ],
+          "dbkpop_post_slug": "monsta-x-shape-of-love-concept-photos-hr-hd-hq",
+          "active_members": [
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "No Limit / Rush Hour",
+          "release_date": "2021-11-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "No Limit / Rush Hour",
+          "fallback_mv_views": 44200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42755
+          ],
+          "dbkpop_post_slug": "monsta-x-no-limit-rush-hour-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Minhyuk",
+          "wikidata_id": "Q28746303",
+          "wiki_en_slug": "Lee_Min-hyuk_(singer,_born_1993)",
+          "wiki_ko_slug": "민혁_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Kihyun",
+          "wikidata_id": "Q27951584",
+          "wiki_en_slug": "Kihyun",
+          "wiki_ko_slug": "기현",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hyungwon",
+          "wikidata_id": "Q28549791",
+          "wiki_en_slug": "Hyungwon",
+          "wiki_ko_slug": "형원",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Joohoney",
+          "wikidata_id": "Q23008017",
+          "wiki_en_slug": "Joohoney",
+          "wiki_ko_slug": "주헌",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "I.M",
+          "wikidata_id": "Q28549782",
+          "wiki_en_slug": "I.M",
+          "wiki_ko_slug": "아이엠_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "shinee",
+      "name": "SHINee",
+      "accent_color": "#2dd4bf",
+      "wiki_en_slug": "Shinee",
+      "wiki_ko_slug": "샤이니",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Atlantis",
+          "release_date": "2021-04-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "Atlantis",
+          "fallback_mv_views": 64000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            36423
+          ],
+          "dbkpop_post_slug": "shinee-atlantis-teaser-concept-photos-hd-hr",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho",
+            "Taemin"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Onew",
+          "wikidata_id": "Q494692",
+          "wiki_en_slug": "Onew",
+          "wiki_ko_slug": "온유",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Key",
+          "wikidata_id": "Q483980",
+          "wiki_en_slug": "Key_(entertainer)",
+          "wiki_ko_slug": "Key_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Minho",
+          "wikidata_id": "Q134575",
+          "wiki_en_slug": "Choi_Min-ho",
+          "wiki_ko_slug": "민호",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Taemin",
+          "wikidata_id": "Q153597",
+          "wiki_en_slug": "Taemin",
+          "wiki_ko_slug": "태민",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    }
+  ]
+}

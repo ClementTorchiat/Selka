@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -118,8 +119,18 @@ class WikimediaClient:
                 "Accept": "application/json",
             },
         )
-        with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-            payload: dict[str, Any] = json.loads(resp.read().decode("utf-8"))
+        payload: dict[str, Any] = {}
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+                    payload = json.loads(resp.read().decode("utf-8"))
+                time.sleep(0.18)
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code == 429 and attempt < 2:
+                    time.sleep(1.5 * (attempt + 1))
+                    continue
+                raise
 
         query = payload.get("query", {})
         redirects = query.get("redirects", [])
@@ -189,14 +200,21 @@ class WikimediaClient:
                 "Accept": "application/json",
             },
         )
-        try:
-            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
-                data: dict[str, Any] = json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as exc:
-            if exc.code == 404:
-                self.cache.set(cache_key, {})
-                return {}, canonical
-            raise
+        data: dict[str, Any] = {}
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                time.sleep(0.18)
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code == 404:
+                    self.cache.set(cache_key, {})
+                    return {}, canonical
+                if exc.code == 429 and attempt < 2:
+                    time.sleep(1.5 * (attempt + 1))
+                    continue
+                raise
 
         monthly: dict[str, int] = {}
         for item in data.get("items", []):

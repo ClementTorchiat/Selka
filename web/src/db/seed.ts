@@ -12,10 +12,11 @@ import {
   type ScoreSnapshot,
 } from "./schema";
 
-interface SampleGroupFile {
+interface CatalogGroupFile {
   groups: Array<{
     slug: string;
     name: string;
+    accent_color?: string;
     wiki_en_slug: string | null;
     wiki_ko_slug: string | null;
     comebacks: Array<{
@@ -25,13 +26,14 @@ interface SampleGroupFile {
     }>;
     idols: Array<{
       stage_name: string;
+      wikidata_id?: string | null;
       wiki_en_slug: string | null;
       wiki_ko_slug: string | null;
     }>;
   }>;
 }
 
-interface SampleScoresFile {
+interface ScoresFile {
   cards: Array<{
     group_slug: string;
     group_name: string;
@@ -46,33 +48,58 @@ interface SampleScoresFile {
 const GROUP_ACCENTS: Record<string, string> = {
   blackpink: "#f472b6",
   bts: "#a78bfa",
-  "le-sserafim": "#38bdf8",
+  twice: "#fb7185",
+  seventeen: "#93c5fd",
+  "red-velvet": "#f43f5e",
+  exo: "#cbd5e1",
+  mamamoo: "#facc15",
+  "stray-kids": "#ef4444",
   aespa: "#818cf8",
+  "le-sserafim": "#38bdf8",
+  newjeans: "#60a5fa",
+  ive: "#e879f9",
+  itzy: "#ec4899",
+  "gi-dle": "#c026d3",
+  txt: "#38bdf8",
+  enhypen: "#fb923c",
+  ateez: "#f97316",
+  nmixx: "#2dd4bf",
   "kiss-of-life": "#fb7185",
   stayc: "#fbbf24",
+  kep1er: "#c084fc",
+  zerobaseone: "#60a5fa",
+  dreamcatcher: "#b91c1c",
+  "fromis-9": "#f472b6",
+  "oh-my-girl": "#fda4af",
+  everglow: "#a855f7",
+  viviz: "#818cf8",
+  "purple-kiss": "#9333ea",
+  billlie: "#6366f1",
+  "h1-key": "#fb7185",
+  kard: "#f59e0b",
+  "monsta-x": "#dc2626",
+  shinee: "#2dd4bf",
   wooah: "#34d399",
   rescene: "#c084fc",
 };
 
 const EVEIL_SEED_CARDS = [
-  {
-    groupSlug: "blackpink",
-    stageName: "Lisa",
-    eveilTitle: "Coachella Encore — Signed Polaroid",
-    imageKey: "eveil/blackpink-lisa-encore",
-  },
-  {
-    groupSlug: "bts",
-    stageName: "Jungkook",
-    eveilTitle: "MAMA Daesang — Hall of Fame",
-    imageKey: "eveil/bts-jungkook-daesang",
-  },
-  {
-    groupSlug: "aespa",
-    stageName: "Karina",
-    eveilTitle: "MMA Daesang — Supernova Encore",
-    imageKey: "eveil/aespa-karina-daesang",
-  },
+  { groupSlug: "blackpink", stageName: "Lisa", eveilTitle: "Lalisa Encore — Signed Polaroid", imageKey: "eveil/blackpink-lisa-encore" },
+  { groupSlug: "blackpink", stageName: "Jennie", eveilTitle: "Hall of Fame — Editorial Edition", imageKey: "eveil/blackpink-jennie-solo" },
+  { groupSlug: "bts", stageName: "Jungkook", eveilTitle: "MAMA Daesang — Seven Encore", imageKey: "eveil/bts-jungkook-daesang" },
+  { groupSlug: "bts", stageName: "V", eveilTitle: "Layover — Signed Polaroid", imageKey: "eveil/bts-v-encore" },
+  { groupSlug: "twice", stageName: "Nayeon", eveilTitle: "Ready To Be — Stadium Encore", imageKey: "eveil/twice-nayeon-encore" },
+  { groupSlug: "twice", stageName: "Sana", eveilTitle: "Hall of Fame — Masterpiece", imageKey: "eveil/twice-sana-daesang" },
+  { groupSlug: "stray-kids", stageName: "Felix", eveilTitle: "Dome Tour — Encore Edition", imageKey: "eveil/stray-kids-felix-encore" },
+  { groupSlug: "stray-kids", stageName: "Hyunjin", eveilTitle: "MAMA Stage — Hall of Fame", imageKey: "eveil/stray-kids-hyunjin-daesang" },
+  { groupSlug: "aespa", stageName: "Karina", eveilTitle: "MMA Daesang — Supernova Encore", imageKey: "eveil/aespa-karina-daesang" },
+  { groupSlug: "le-sserafim", stageName: "Chaewon", eveilTitle: "Coachella — Signed Polaroid", imageKey: "eveil/le-sserafim-chaewon-encore" },
+  { groupSlug: "newjeans", stageName: "Hanni", eveilTitle: "MMA Daesang — Hall of Fame", imageKey: "eveil/newjeans-hanni-daesang" },
+  { groupSlug: "ive", stageName: "Wonyoung", eveilTitle: "MAMA Daesang — Encore Edition", imageKey: "eveil/ive-wonyoung-daesang" },
+  { groupSlug: "itzy", stageName: "Yeji", eveilTitle: "World Tour — Encore Polaroid", imageKey: "eveil/itzy-yeji-encore" },
+  { groupSlug: "gi-dle", stageName: "Soyeon", eveilTitle: "MMA Daesang — Producer Hall of Fame", imageKey: "eveil/gi-dle-soyeon-daesang" },
+  { groupSlug: "red-velvet", stageName: "Seulgi", eveilTitle: "28 Reasons — Encore Edition", imageKey: "eveil/red-velvet-seulgi-encore" },
+  { groupSlug: "shinee", stageName: "Taemin", eveilTitle: "Legend — Hall of Fame", imageKey: "eveil/shinee-taemin-hall-of-fame" },
 ];
 
 function slugify(value: string): string {
@@ -89,30 +116,46 @@ async function seed() {
   const db = getDb();
 
   const repoRoot = path.resolve(process.cwd(), "..");
-  const groupsPath = path.join(repoRoot, "pipeline/data/sample_groups.json");
-  const scoresPath = path.join(
+  const v1GroupsPath = path.join(repoRoot, "pipeline/data/catalog_v1.json");
+  const v1ScoresPath = path.join(
+    repoRoot,
+    "pipeline/data/output/catalog_v1_scores.json"
+  );
+  const sampleGroupsPath = path.join(
+    repoRoot,
+    "pipeline/data/sample_groups.json"
+  );
+  const sampleScoresPath = path.join(
     repoRoot,
     "pipeline/data/output/sample_scores.json"
   );
 
+  const useV1 = fs.existsSync(v1GroupsPath) && fs.existsSync(v1ScoresPath);
+  const groupsPath = useV1 ? v1GroupsPath : sampleGroupsPath;
+  const scoresPath = useV1 ? v1ScoresPath : sampleScoresPath;
+
   if (!fs.existsSync(groupsPath) || !fs.existsSync(scoresPath)) {
     throw new Error(
-      `Fichiers pipeline introuvables. Exécutez d'abord compute_scores.py (--export-json pipeline/data/output/sample_scores.json).`
+      "Fichiers catalogue/scores introuvables. Exécutez d'abord compute_scores.py."
     );
   }
 
-  const sampleGroups = JSON.parse(
+  console.log(
+    `[Selka Seed] Source : ${useV1 ? "Catalogue V1 complet" : "Sample prototype"}`
+  );
+
+  const catalogData = JSON.parse(
     fs.readFileSync(groupsPath, "utf-8")
-  ) as SampleGroupFile;
-  const sampleScores = JSON.parse(
+  ) as CatalogGroupFile;
+  const scoresData = JSON.parse(
     fs.readFileSync(scoresPath, "utf-8")
-  ) as SampleScoresFile;
+  ) as ScoresFile;
 
   const groupIdBySlug = new Map<string, number>();
   const idolIdByKey = new Map<string, number>();
   const comebackIdByKey = new Map<string, number>();
 
-  for (const g of sampleGroups.groups) {
+  for (const g of catalogData.groups) {
     const [existingGroup] = await db
       .select()
       .from(groups)
@@ -130,7 +173,7 @@ async function seed() {
           name: g.name,
           wikiEnSlug: g.wiki_en_slug,
           wikiKoSlug: g.wiki_ko_slug,
-          accentColor: GROUP_ACCENTS[g.slug] ?? "#f43f5e",
+          accentColor: g.accent_color ?? GROUP_ACCENTS[g.slug] ?? "#f43f5e",
         })
         .returning({ id: groups.id });
       groupId = inserted.id;
@@ -155,6 +198,7 @@ async function seed() {
           .values({
             groupId,
             stageName: idol.stage_name,
+            wikidataId: idol.wikidata_id ?? null,
             wikiEnSlug: idol.wiki_en_slug,
             wikiKoSlug: idol.wiki_ko_slug,
           })
@@ -195,7 +239,7 @@ async function seed() {
 
   let seededStandard = 0;
   const activeStandardCardIds: number[] = [];
-  for (const c of sampleScores.cards) {
+  for (const c of scoresData.cards) {
     const idolId = idolIdByKey.get(`${c.group_slug}::${c.stage_name}`);
     const comebackId = comebackIdByKey.get(
       `${c.group_slug}::${c.comeback_title}`
@@ -242,7 +286,6 @@ async function seed() {
     seededStandard += 1;
   }
 
-  // Deactivate stale standard cards removed from sample_scores.json
   if (activeStandardCardIds.length > 0) {
     await db
       .update(cards)
@@ -272,7 +315,16 @@ async function seed() {
       )
       .limit(1);
 
-    if (!existing) {
+    if (existing) {
+      await db
+        .update(cards)
+        .set({
+          imageKey: ev.imageKey,
+          eveilTitle: ev.eveilTitle,
+          isActive: true,
+        })
+        .where(eq(cards.id, existing.id));
+    } else {
       await db.insert(cards).values({
         idolId,
         comebackId: null,
@@ -288,7 +340,7 @@ async function seed() {
   }
 
   console.log(
-    `[Selka Seed] OK — ${sampleGroups.groups.length} groupes, ${seededStandard} cartes standards + ${seededEveil} cartes Éveil.`
+    `[Selka Seed] OK — ${catalogData.groups.length} groupes, ${seededStandard} cartes standards + ${seededEveil} cartes Éveil.`
   );
 }
 
