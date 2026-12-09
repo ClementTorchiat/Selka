@@ -25,25 +25,6 @@ import {
 import { CardDetailDialog } from "./CardDetailDialog";
 import { Photocard } from "./Photocard";
 
-interface PullResult {
-  card: {
-    id: number;
-    stageName: string;
-    groupName: string;
-    groupSlug: string;
-    groupAccent: string;
-    comebackTitle: string | null;
-    releaseDate: string | null;
-    rarity: Rarity;
-    scoreTotal: number;
-    scoreSnapshot: CatalogCardDTO["scoreSnapshot"];
-    imageKey: string;
-    eveilTitle: string | null;
-  };
-  isNew: boolean;
-  newQuantity: number;
-}
-
 interface BoostersViewProps {
   initialData: PlayerDashboardData;
   isDevAuthEnabled: boolean;
@@ -68,13 +49,8 @@ export function BoostersView({
   const [selectedPackId, setSelectedPackId] = useState<string>(
     BOOSTER_PACKS[0].id
   );
-  const [opening, setOpening] = useState(false);
-  const [lastPulls, setLastPulls] = useState<{
-    packName: string;
-    pulls: PullResult[];
-  } | null>(null);
+  const [launchingPack, setLaunchingPack] = useState(false);
   const [selectedCard, setSelectedCard] = useState<CatalogCardDTO | null>(null);
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [nowMs, setNowMs] = useState<number>(() => Date.now());
 
   useEffect(() => {
@@ -153,36 +129,19 @@ export function BoostersView({
     }
   };
 
-  const handleOpenBooster = async (packId: string = selectedPack.id) => {
-    if (!data.user) {
-      if (isDevAuthEnabled) {
+  const handleEnterPackArena = async (packId: string = selectedPack.id) => {
+    if (launchingPack) return;
+    if (!data.user && isDevAuthEnabled) {
+      setLaunchingPack(true);
+      try {
         await handleQuickDevLogin();
+        router.push(`/open/${packId}`);
+      } finally {
+        setLaunchingPack(false);
       }
       return;
     }
-    setErrorMsg(null);
-    setOpening(true);
-    try {
-      const res = await fetch("/api/boosters/open", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ packId }),
-      });
-      const payload = (await res.json()) as {
-        pulls?: PullResult[];
-        error?: string;
-      };
-      if (!res.ok || !payload.pulls) {
-        setErrorMsg(payload.error || "Impossible d'ouvrir ce booster.");
-      } else {
-        const chosen =
-          BOOSTER_PACKS.find((p) => p.id === packId) ?? selectedPack;
-        setLastPulls({ packName: chosen.name, pulls: payload.pulls });
-        await refreshAll();
-      }
-    } finally {
-      setOpening(false);
-    }
+    router.push(`/open/${packId}`);
   };
 
   const handleDevRefill = async () => {
@@ -243,16 +202,13 @@ export function BoostersView({
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <button
                 type="button"
-                disabled={
-                  opening ||
-                  (Boolean(data.user) && data.user!.boosterCharges <= 0)
-                }
-                onClick={() => handleOpenBooster("all-kill")}
+                disabled={launchingPack}
+                onClick={() => handleEnterPackArena("all-kill")}
                 className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-[#ff3d8b] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-[#ff3d8b]/30 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-45"
               >
                 <span>
-                  {opening
-                    ? "Ouverture..."
+                  {launchingPack
+                    ? "Préparation..."
                     : data.user
                       ? "Ouvrir un booster gratuit"
                       : "Jouer en dev (Minji)"}
@@ -368,83 +324,7 @@ export function BoostersView({
         )}
       </section>
 
-      {errorMsg && (
-        <div
-          role="alert"
-          className="mt-4 rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-xs font-medium text-rose-200"
-        >
-          {errorMsg}
-        </div>
-      )}
-
-      {/* 3. Live Pull Reveal Stage (appears right after opening a booster!) */}
-      {lastPulls && (
-        <section className="mt-6 rounded-2xl border border-[#ff3d8b]/35 bg-gradient-to-b from-[#1a1226] to-[#12101a] p-6">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="text-[11px] font-bold tracking-widest text-[#ff3d8b] uppercase">
-                TIRAGE RÉVÉLÉ · {lastPulls.packName}
-              </p>
-              <h2 className="mt-0.5 text-xl font-black text-white">
-                Tes 3 nouvelles photocards
-              </h2>
-            </div>
-
-            <div className="flex items-center gap-2">
-              {data.user && data.user.boosterCharges > 0 && (
-                <button
-                  type="button"
-                  disabled={opening}
-                  onClick={() => handleOpenBooster(selectedPack.id)}
-                  className="cursor-pointer rounded-full bg-[#ff3d8b] px-4 py-2 text-xs font-bold text-white shadow transition hover:brightness-110 disabled:opacity-45"
-                >
-                  Ouvrir encore ({data.user.boosterCharges})
-                </button>
-              )}
-              <button
-                type="button"
-                onClick={() => setLastPulls(null)}
-                className="cursor-pointer rounded-full border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-medium text-zinc-300 hover:bg-white/10"
-              >
-                Fermer
-              </button>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-6 grid max-w-3xl grid-cols-1 gap-5 sm:grid-cols-3">
-            {lastPulls.pulls.map((pull, idx) => {
-              const fullCard =
-                data.cards.find((c) => c.id === pull.card.id) ?? {
-                  ...pull.card,
-                  idolId: 0,
-                  groupId: 0,
-                  comebackId: null,
-                  quantity: pull.newQuantity,
-                  wishlisted: false,
-                };
-              return (
-                <div
-                  key={`${pull.card.id}-${idx}`}
-                  className="card-reveal-enter"
-                  style={{ animationDelay: `${idx * 110}ms` }}
-                >
-                  <Photocard
-                    card={fullCard}
-                    totalCatalogCount={data.cards.length}
-                    isNew={pull.isNew}
-                    size="full"
-                    onSelect={setSelectedCard}
-                    onToggleWishlist={handleToggleWishlist}
-                    canWishlist={Boolean(data.user)}
-                  />
-                </div>
-              );
-            })}
-          </div>
-        </section>
-      )}
-
-      {/* 4. "Choisis ton booster" 2-Column Showcase */}
+      {/* 3. "Choisis ton booster" 2-Column Showcase */}
       <section className="mt-10">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
@@ -471,6 +351,7 @@ export function BoostersView({
                   <button
                     type="button"
                     onClick={() => setSelectedPackId(pack.id)}
+                    onDoubleClick={() => handleEnterPackArena(pack.id)}
                     className={`selka-foil-pack flex cursor-pointer flex-col items-center justify-between px-4 py-6 text-center ${pack.foilClass} ${
                       isSelected
                         ? "ring-2 ring-white ring-offset-2 ring-offset-[#0b0a10]"
@@ -628,15 +509,12 @@ export function BoostersView({
             {/* Primary Open CTA */}
             <button
               type="button"
-              disabled={
-                opening ||
-                (Boolean(data.user) && data.user!.boosterCharges <= 0)
-              }
-              onClick={() => handleOpenBooster(selectedPack.id)}
+              disabled={launchingPack}
+              onClick={() => handleEnterPackArena(selectedPack.id)}
               className="mt-5 flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#ff3d8b] py-3 text-sm font-black text-white shadow-lg shadow-[#ff3d8b]/30 transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-45"
             >
-              {opening ? (
-                "Ouverture..."
+              {launchingPack ? (
+                "Préparation..."
               ) : data.user ? (
                 <>
                   <Zap className="h-4 w-4 fill-current" />

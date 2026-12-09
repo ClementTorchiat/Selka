@@ -532,12 +532,507 @@ dialog.selka-dialog::backdrop {
   .photocard,
   .selka-foil-pack,
   .holo-sheen,
-  .toploader-frame::after {
+  .toploader-frame::after,
+  .flip-card-inner {
     transition: none;
   }
   .eveil-sheen,
   .card-reveal-enter,
-  .toploader-holo-stars::after {
+  .toploader-holo-stars::after,
+  .pack-tear-top-active,
+  .pack-tear-body-active,
+  .pack-tear-flash-active,
+  .walkout-beam,
+  .walkout-slam,
+  .walkout-step-in,
+  .walkout-rarity-stamp,
+  .walkout-shimmer-sweep::after,
+  .walkout-curtain-wipe,
+  .walkout-subtitle-fade,
+  .walkout-caret,
+  .walkout-impact-flash,
+  .walkout-shockwave-ring,
+  .walkout-sunburst-aura,
+  .walkout-spark,
+  .walkout-camera-shake {
     animation: none;
   }
 }
+
+/* ==========================================================================
+   Full-Screen Pack Opening Arena: Tear, 3D Flip, Card Back & FIFA Walkout
+   ========================================================================== */
+
+.opening-arena {
+  position: relative;
+  min-block-size: 100dvb;
+  overflow: clip;
+  background:
+    radial-gradient(ellipse 55% 45% at 50% 45%, var(--arena-glow, rgba(255, 61, 139, 0.16)), transparent 68%),
+    #07060b;
+}
+
+/* Foil Pack Tear Animation */
+.pack-tear-wrapper {
+  position: relative;
+  inline-size: min(74vw, 270px);
+  aspect-ratio: 2 / 3;
+}
+
+.pack-tear-top {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 17%;
+  z-index: 20;
+  overflow: clip;
+  border-top-left-radius: 0.9rem;
+  border-top-right-radius: 0.9rem;
+  transform-origin: left bottom;
+}
+
+.pack-tear-body {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  clip-path: inset(16.5% 0 0 0 round 0 0 0.9rem 0.9rem);
+}
+
+.pack-tear-top-active {
+  animation: foilTearStrip 680ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.pack-tear-body-active {
+  animation: foilBodyDrop 720ms cubic-bezier(0.32, 0, 0.2, 1) 140ms forwards;
+}
+
+.pack-tear-flash {
+  pointer-events: none;
+  position: absolute;
+  inset-inline: -25%;
+  top: 12%;
+  height: 18px;
+  z-index: 30;
+  border-radius: 999px;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, #fff, #ff3d8b, #67e8f9, #fff, transparent);
+  filter: blur(5px);
+}
+
+.pack-tear-flash-active {
+  animation: foilFlashBurst 580ms ease-out forwards;
+}
+
+@keyframes foilTearStrip {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    opacity: 1;
+  }
+  38% {
+    transform: translate3d(18px, -22px, 0) rotate(-9deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(120px, -95px, 0) rotate(-26deg);
+    opacity: 0;
+  }
+}
+
+@keyframes foilBodyDrop {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 110px, 0) scale(0.92);
+    opacity: 0;
+  }
+}
+
+@keyframes foilFlashBurst {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.15);
+  }
+  35% {
+    opacity: 1;
+    transform: scaleX(1.15);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(1.5) scaleY(3);
+  }
+}
+
+.pack-tear-wrapper .selka-foil-pack:hover {
+  transform: none;
+}
+
+/* Signature Selka Card Back (Velvet Obsidian + Prism Pattern + Hangul Medallion) */
+.selka-card-back {
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: 1rem;
+  overflow: clip;
+  border: 2px solid rgba(255, 61, 139, 0.55);
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 61, 139, 0.06) 0px,
+      rgba(255, 61, 139, 0.06) 1px,
+      transparent 1px,
+      transparent 12px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(168, 85, 247, 0.06) 0px,
+      rgba(168, 85, 247, 0.06) 1px,
+      transparent 1px,
+      transparent 12px
+    ),
+    radial-gradient(circle at 50% 42%, rgba(255, 61, 139, 0.25), transparent 58%),
+    linear-gradient(160deg, #1b1529 0%, #0d0b16 55%, #191226 100%);
+  box-shadow:
+    0 24px 60px -15px rgba(0, 0, 0, 0.85),
+    inset 0 0 0 8px rgba(255, 255, 255, 0.03);
+}
+
+.stack-ghost-card {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* 3D Flip Container */
+.flip-scene {
+  perspective: 1300px;
+}
+
+.flip-card-inner {
+  position: relative;
+  inline-size: 100%;
+  block-size: 100%;
+  transform-style: preserve-3d;
+  transition: transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flip-card-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-card-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-card-front {
+  transform: rotateY(180deg);
+  pointer-events: none;
+}
+
+/* FIFA-Style Walkout Animations (Legendary / Mythic / Éveil) */
+.walkout-beam {
+  animation: walkoutPulse 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes walkoutPulse {
+  0% {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 0.9;
+    transform: scale(1.08);
+  }
+}
+
+.walkout-step-in {
+  animation: walkoutSlideRight 680ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes walkoutSlideRight {
+  0% {
+    opacity: 0;
+    transform: translateX(-34px) scale(0.96);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.walkout-caret {
+  display: inline-block;
+  inline-size: 0.14em;
+  block-size: 0.92em;
+  margin-inline-start: 0.12em;
+  vertical-align: -0.08em;
+  border-radius: 1px;
+  background-color: currentColor;
+  animation: walkoutCaretBlink 620ms steps(2, start) infinite;
+}
+
+@keyframes walkoutCaretBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* Slot 1 (Rarity): Cinematic Metallic Stamp + Diagonal Light Sweep */
+.walkout-rarity-stamp {
+  animation: walkoutRarityStamp 880ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes walkoutRarityStamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.42) translateX(-18px);
+    letter-spacing: 0.42em;
+    filter: blur(8px) brightness(2.2);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(0.96) translateX(2px);
+    filter: blur(0) brightness(1.3);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+    letter-spacing: 0.08em;
+    filter: blur(0) brightness(1);
+  }
+}
+
+.walkout-shimmer-sweep {
+  position: relative;
+  overflow: clip;
+}
+
+.walkout-shimmer-sweep::after {
+  content: "";
+  position: absolute;
+  inset-block: -20%;
+  inset-inline-start: -55%;
+  inline-size: 48%;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  animation: walkoutLightSweep 1.25s cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+}
+
+@keyframes walkoutLightSweep {
+  0% {
+    transform: translateX(0) skewX(-18deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(360%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.walkout-subtitle-fade {
+  animation: walkoutSubFade 650ms cubic-bezier(0.22, 1, 0.36, 1) 620ms both;
+}
+
+@keyframes walkoutSubFade {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Slot 2 (Group & Era): K-pop Stage Curtain Wipe (left-to-right clip reveal) */
+.walkout-curtain-wipe {
+  animation: walkoutCurtainWipe 950ms cubic-bezier(0.19, 1, 0.22, 1) both;
+}
+
+.walkout-curtain-wipe-delayed {
+  animation: walkoutCurtainWipe 950ms cubic-bezier(0.19, 1, 0.22, 1) 460ms both;
+}
+
+@keyframes walkoutCurtainWipe {
+  0% {
+    clip-path: inset(0 100% 0 0);
+    transform: translateX(-12px);
+    opacity: 0.4;
+  }
+  100% {
+    clip-path: inset(0 0% 0 0);
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   Grand Reveal Impact FX (Flash, Shockwave Rings, Sunburst Aura, Sparks, Shake)
+   ========================================================================== */
+
+.walkout-camera-shake {
+  animation: walkoutCameraShake 560ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes walkoutCameraShake {
+  0% { transform: translate3d(0, 0, 0); }
+  12% { transform: translate3d(-7px, 5px, 0); }
+  26% { transform: translate3d(7px, -6px, 0); }
+  40% { transform: translate3d(-5px, -3px, 0); }
+  55% { transform: translate3d(5px, 4px, 0); }
+  72% { transform: translate3d(-2px, 2px, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+.walkout-impact-flash {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  animation: walkoutFlashBang 920ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes walkoutFlashBang {
+  0% {
+    opacity: 0.92;
+  }
+  28% {
+    opacity: 0.48;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.walkout-shockwave-ring {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  inline-size: 260px;
+  block-size: 260px;
+  border-radius: 999px;
+  pointer-events: none;
+  border: 3px solid var(--walkout-ring-color, #ff3d8b);
+  box-shadow:
+    0 0 38px var(--walkout-ring-color, #ff3d8b),
+    inset 0 0 28px var(--walkout-ring-color, #ff3d8b);
+  animation: walkoutShockwave 980ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.walkout-shockwave-ring-delayed {
+  animation-delay: 140ms;
+  border-width: 2px;
+}
+
+@keyframes walkoutShockwave {
+  0% {
+    opacity: 0.95;
+    transform: scale(0.45);
+  }
+  55% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.9);
+  }
+}
+
+.walkout-sunburst-aura {
+  position: absolute;
+  inset: -42%;
+  pointer-events: none;
+  border-radius: 999px;
+  filter: blur(26px);
+  opacity: 0.65;
+  animation: walkoutSunburstSpin 14s linear infinite;
+}
+
+@keyframes walkoutSunburstSpin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.08);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+.walkout-spark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 999px;
+  pointer-events: none;
+  background: var(--spark-color, #fff);
+  box-shadow: 0 0 14px 2px var(--spark-color, #ff3d8b);
+  animation: walkoutSparkBurst 1050ms cubic-bezier(0.16, 1, 0.3, 1) var(--spark-delay, 0ms) forwards;
+}
+
+@keyframes walkoutSparkBurst {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+  15% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.35);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(0.15);
+  }
+}
+
+.walkout-slam {
+  animation: walkoutSlam 820ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes walkoutSlam {
+  0% {
+    opacity: 0;
+    transform: scale(1.64) translateY(-28px) rotate(-4deg);
+    filter: blur(18px) brightness(3.1) saturate(1.8);
+  }
+  26% {
+    opacity: 1;
+    transform: scale(1.16) translateY(-6px) rotate(-1deg);
+    filter: blur(8px) brightness(1.85) saturate(1.4);
+  }
+  44% {
+    opacity: 1;
+    transform: scale(0.94) translateY(6px) rotate(1.2deg);
+    filter: blur(2.5px) brightness(1.4) saturate(1.2);
+  }
+  68% {
+    transform: scale(1.04) translateY(-3px) rotate(-0.4deg);
+    filter: blur(0px) brightness(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0) rotate(0deg);
+    filter: blur(0px) brightness(1) saturate(1);
+  }
+}
+
