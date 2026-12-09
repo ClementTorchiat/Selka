@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import {
   Award,
+  BookOpen,
   CheckCircle2,
   Grid2x2,
   Heart,
@@ -14,8 +15,10 @@ import {
 } from "lucide-react";
 import type { Rarity } from "@/db/schema";
 import { authClient } from "@/lib/auth-client";
+import type { BinderDataDTO } from "@/lib/binder-config";
 import type { PlayerDashboardData } from "@/lib/catalog";
 import { RARITY_META, RARITY_ORDER, type CatalogCardDTO } from "@/lib/game";
+import { BinderEditor } from "./BinderEditor";
 import { CardDetailDialog } from "./CardDetailDialog";
 import { Photocard } from "./Photocard";
 
@@ -40,11 +43,12 @@ interface PullResult {
 
 interface SelkaWorkspaceProps {
   initialData: PlayerDashboardData;
+  initialBinder: BinderDataDTO | null;
   isDiscordConfigured: boolean;
   isDevAuthEnabled: boolean;
 }
 
-type TabKey = "boosters" | "collection" | "families";
+type TabKey = "boosters" | "collection" | "binder" | "families";
 type OwnershipFilter = "all" | "owned" | "missing" | "wishlist";
 
 function formatCountdown(isoTarget: string | null, nowMs: number): string | null {
@@ -58,10 +62,12 @@ function formatCountdown(isoTarget: string | null, nowMs: number): string | null
 
 export function SelkaWorkspace({
   initialData,
+  initialBinder,
   isDiscordConfigured,
   isDevAuthEnabled,
 }: SelkaWorkspaceProps) {
   const [data, setData] = useState<PlayerDashboardData>(initialData);
+  const [binder, setBinder] = useState<BinderDataDTO | null>(initialBinder);
   const [activeTab, setActiveTab] = useState<TabKey>("boosters");
   const [ownershipFilter, setOwnershipFilter] = useState<OwnershipFilter>("all");
   const [groupFilter, setGroupFilter] = useState<string>("all");
@@ -84,6 +90,15 @@ export function SelkaWorkspace({
     if (res.ok) {
       const next = (await res.json()) as PlayerDashboardData;
       setData(next);
+      if (next.user) {
+        const bRes = await fetch("/api/binder", { cache: "no-store" });
+        if (bRes.ok) {
+          const bJson = (await bRes.json()) as { binder: BinderDataDTO | null };
+          setBinder(bJson.binder);
+        }
+      } else {
+        setBinder(null);
+      }
     }
   };
 
@@ -190,12 +205,25 @@ export function SelkaWorkspace({
   };
 
   const uniqueGroups = useMemo(() => {
-    const map = new Map<string, string>();
+    const map = new Map<string, { id: number; slug: string; name: string }>();
     for (const c of data.cards) {
-      map.set(c.groupSlug, c.groupName);
+      if (!map.has(c.groupSlug)) {
+        map.set(c.groupSlug, {
+          id: c.groupId,
+          slug: c.groupSlug,
+          name: c.groupName,
+        });
+      }
     }
-    return Array.from(map.entries()).sort((a, b) => a[1].localeCompare(b[1]));
+    return Array.from(map.values()).sort((a, b) =>
+      a.name.localeCompare(b.name)
+    );
   }, [data.cards]);
+
+  const ownedCards = useMemo(
+    () => data.cards.filter((c) => c.quantity > 0),
+    [data.cards]
+  );
 
   const filteredCards = useMemo(() => {
     return data.cards.filter((c) => {
@@ -349,6 +377,12 @@ export function SelkaWorkspace({
           onClick={() => setActiveTab("collection")}
           icon={<Grid2x2 className="h-4 w-4" />}
           label={`Collection (${data.cards.length})`}
+        />
+        <TabButton
+          active={activeTab === "binder"}
+          onClick={() => setActiveTab("binder")}
+          icon={<BookOpen className="h-4 w-4" />}
+          label={`Mon Binder 3×3${binder ? ` (${binder.slots.length})` : ""}`}
         />
         <TabButton
           active={activeTab === "families"}
@@ -566,13 +600,13 @@ export function SelkaWorkspace({
               >
                 Tous les groupes
               </FilterPill>
-              {uniqueGroups.map(([slug, name]) => (
+              {uniqueGroups.map((g) => (
                 <FilterPill
-                  key={slug}
-                  active={groupFilter === slug}
-                  onClick={() => setGroupFilter(slug)}
+                  key={g.slug}
+                  active={groupFilter === g.slug}
+                  onClick={() => setGroupFilter(g.slug)}
                 >
-                  {name}
+                  {g.name}
                 </FilterPill>
               ))}
             </div>
@@ -605,7 +639,20 @@ export function SelkaWorkspace({
         </main>
       )}
 
-      {/* TAB 3: FAMILLES (ERAS) & MAÎTRISE DE GROUPE */}
+      {/* TAB 3: MON BINDER 3x3 */}
+      {activeTab === "binder" && (
+        <BinderEditor
+          binder={binder}
+          ownedCards={ownedCards}
+          groups={uniqueGroups}
+          onBinderChange={setBinder}
+          onLoginPrompt={
+            isDevAuthEnabled ? () => handleDevLogin("minji") : undefined
+          }
+        />
+      )}
+
+      {/* TAB 4: FAMILLES (ERAS) & MAÎTRISE DE GROUPE */}
       {activeTab === "families" && (
         <main className="mt-6 grid gap-6 lg:grid-cols-2">
           {/* Level 1: Familles = Comebacks */}
