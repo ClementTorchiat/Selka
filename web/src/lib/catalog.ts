@@ -142,7 +142,11 @@ export async function getDashboardData(
       if (a.rarity === "eveil" && b.rarity !== "eveil") return -1;
       if (b.rarity === "eveil" && a.rarity !== "eveil") return 1;
       return b.scoreTotal - a.scoreTotal;
-    });
+    })
+    .map((card, index) => ({
+      ...card,
+      catalogNumber: index + 1,
+    }));
 
   // Compute Familles (Comebacks / Eras) and Group Mastery (standard cards)
   const familyMap = new Map<number, FamilyProgressDTO>();

@@ -12,9 +12,11 @@ export interface RarityMeta {
   key: Rarity;
   label: string;
   shortLabel: string;
+  letter: string;
   order: number;
   baseDropWeight: number;
   badgeClass: string;
+  circleClass: string;
   frameClass: string;
   glowColor: string;
   isHolo: boolean;
@@ -35,10 +37,13 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     key: "eveil",
     label: "Éveil",
     shortLabel: "ÉVEIL",
+    letter: "★",
     order: 6,
     baseDropWeight: 0.4,
     badgeClass:
       "bg-gradient-to-r from-amber-300 via-fuchsia-400 to-cyan-300 text-zinc-950 font-bold",
+    circleClass:
+      "bg-gradient-to-br from-amber-300 via-pink-400 to-cyan-300 text-zinc-950 shadow-md shadow-pink-500/40",
     frameClass: "card-rarity-eveil",
     glowColor: "rgba(244, 114, 182, 0.65)",
     isHolo: true,
@@ -47,32 +52,39 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     key: "mythic",
     label: "Mythique",
     shortLabel: "MYTHIQUE",
+    letter: "M",
     order: 5,
     baseDropWeight: 1.6,
     badgeClass:
-      "bg-gradient-to-r from-rose-500 via-fuchsia-500 to-amber-400 text-white font-semibold",
+      "bg-gradient-to-r from-[#ff3d8b] via-rose-500 to-amber-400 text-white font-semibold",
+    circleClass:
+      "bg-gradient-to-br from-[#ff3d8b] to-orange-400 text-white shadow-md shadow-pink-600/40",
     frameClass: "card-rarity-mythic",
-    glowColor: "rgba(244, 63, 94, 0.55)",
+    glowColor: "rgba(255, 61, 139, 0.6)",
     isHolo: true,
   },
   legendary: {
     key: "legendary",
     label: "Légendaire",
     shortLabel: "LÉGENDAIRE",
+    letter: "L",
     order: 4,
     baseDropWeight: 6.5,
     badgeClass: "bg-amber-400/20 text-amber-300 ring-1 ring-amber-400/50",
+    circleClass: "bg-amber-400 text-zinc-950 shadow-sm shadow-amber-500/40",
     frameClass: "card-rarity-legendary",
-    glowColor: "rgba(251, 191, 36, 0.45)",
+    glowColor: "rgba(251, 191, 36, 0.48)",
     isHolo: true,
   },
   epic: {
     key: "epic",
     label: "Épique",
     shortLabel: "ÉPIQUE",
+    letter: "E",
     order: 3,
     baseDropWeight: 13.5,
     badgeClass: "bg-violet-400/20 text-violet-200 ring-1 ring-violet-400/50",
+    circleClass: "bg-violet-500 text-white",
     frameClass: "card-rarity-epic",
     glowColor: "rgba(167, 139, 250, 0.4)",
     isHolo: false,
@@ -81,9 +93,11 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     key: "rare",
     label: "Rare",
     shortLabel: "RARE",
+    letter: "R",
     order: 2,
     baseDropWeight: 21.0,
     badgeClass: "bg-sky-400/20 text-sky-200 ring-1 ring-sky-400/40",
+    circleClass: "bg-sky-400 text-zinc-950",
     frameClass: "card-rarity-rare",
     glowColor: "rgba(56, 189, 248, 0.35)",
     isHolo: false,
@@ -92,20 +106,24 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
     key: "uncommon",
     label: "Peu commune",
     shortLabel: "PEU COMM.",
+    letter: "U",
     order: 1,
     baseDropWeight: 28.0,
     badgeClass: "bg-emerald-400/15 text-emerald-200 ring-1 ring-emerald-400/35",
+    circleClass: "bg-emerald-400 text-zinc-950",
     frameClass: "card-rarity-uncommon",
-    glowColor: "rgba(52, 211, 153, 0.25)",
+    glowColor: "rgba(52, 211, 153, 0.28)",
     isHolo: false,
   },
   common: {
     key: "common",
     label: "Commune",
     shortLabel: "COMMUNE",
+    letter: "C",
     order: 0,
     baseDropWeight: 29.0,
     badgeClass: "bg-zinc-700/70 text-zinc-200 ring-1 ring-zinc-500/40",
+    circleClass: "bg-zinc-600 text-zinc-100",
     frameClass: "card-rarity-common",
     glowColor: "rgba(161, 161, 170, 0.2)",
     isHolo: false,
@@ -185,6 +203,7 @@ export interface CatalogCardDTO {
   eveilTitle: string | null;
   quantity: number;
   wishlisted: boolean;
+  catalogNumber?: number;
 }
 
 export interface FamilyProgressDTO {

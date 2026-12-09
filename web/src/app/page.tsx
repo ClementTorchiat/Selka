@@ -1,8 +1,7 @@
 import { headers } from "next/headers";
-import { SelkaWorkspace } from "@/components/SelkaWorkspace";
-import { checkIsAdminUserId } from "@/lib/admin";
-import { auth, isDevAuthEnabled, isDiscordConfigured } from "@/lib/auth";
-import { getOrCreateUserBinder } from "@/lib/binder";
+import { AppShell } from "@/components/AppShell";
+import { BoostersView } from "@/components/BoostersView";
+import { auth, isDevAuthEnabled } from "@/lib/auth";
 import { getDashboardData } from "@/lib/catalog";
 
 export const dynamic = "force-dynamic";
@@ -10,20 +9,14 @@ export const dynamic = "force-dynamic";
 export default async function HomePage() {
   const hdrs = await headers();
   const session = await auth.api.getSession({ headers: hdrs });
-  const userId = session?.user?.id ?? null;
-  const [initialData, initialBinder, isAdmin] = await Promise.all([
-    getDashboardData(userId),
-    userId ? getOrCreateUserBinder(userId) : Promise.resolve(null),
-    checkIsAdminUserId(userId),
-  ]);
+  const initialData = await getDashboardData(session?.user?.id ?? null);
 
   return (
-    <SelkaWorkspace
-      initialData={initialData}
-      initialBinder={initialBinder}
-      isAdmin={isAdmin}
-      isDiscordConfigured={isDiscordConfigured}
-      isDevAuthEnabled={isDevAuthEnabled}
-    />
+    <AppShell>
+      <BoostersView
+        initialData={initialData}
+        isDevAuthEnabled={isDevAuthEnabled}
+      />
+    </AppShell>
   );
 }

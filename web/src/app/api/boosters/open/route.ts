@@ -10,6 +10,7 @@ import {
   computeBoosterCharges,
   drawWeightedCards,
 } from "@/lib/game";
+import { filterCardsForPack, getBoosterPack } from "@/lib/packs";
 
 export async function POST(request: Request) {
   await ensureSchemaInitialized();
@@ -23,7 +24,9 @@ export async function POST(request: Request) {
 
   const body = (await request.json().catch(() => ({}))) as {
     devRefill?: boolean;
+    packId?: string;
   };
+  const chosenPack = getBoosterPack(body.packId);
   const db = getDb();
   const userId = session.user.id;
 
@@ -84,11 +87,13 @@ export async function POST(request: Request) {
   const flatPool = activePool.map((row) => ({
     id: row.card.id,
     rarity: row.card.rarity,
+    groupSlug: row.group.slug,
     row,
   }));
+  const packPool = filterCardsForPack(flatPool, chosenPack);
 
   const drawn = drawWeightedCards(
-    flatPool,
+    packPool,
     CARDS_PER_BOOSTER,
     userRow.renaissanceLevel
   );
@@ -185,6 +190,7 @@ export async function POST(request: Request) {
   );
 
   return NextResponse.json({
+    packId: chosenPack.id,
     pulls,
     boosterCharges: updatedChargeInfo.charges,
     maxBoosterCharges: MAX_BOOSTER_CHARGES,
