@@ -1,0 +1,222 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #09080f;
+  --bg-surface: #12101c;
+  --bg-elevated: #1a1729;
+  --ink-primary: #f6f4fb;
+  --ink-muted: #a6a0bc;
+  --accent-pink: #f472b6;
+  --accent-violet: #a78bfa;
+}
+
+html {
+  scrollbar-gutter: stable;
+  background-color: var(--bg-obsidian);
+  color: var(--ink-primary);
+}
+
+body {
+  min-block-size: 100dvb;
+  margin: 0;
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  background:
+    radial-gradient(circle at 15% -10%, rgba(244, 114, 182, 0.16), transparent 42%),
+    radial-gradient(circle at 85% 0%, rgba(129, 140, 248, 0.14), transparent 38%),
+    var(--bg-obsidian);
+}
+
+/* Native <dialog> accessibility & scroll containment (Modern Web Guidance) */
+dialog.selka-dialog {
+  margin: auto;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1.25rem;
+  background: #131120;
+  color: var(--ink-primary);
+  max-inline-size: min(92vw, 48rem);
+  max-block-size: 90dvb;
+  overflow: auto;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.72);
+}
+
+dialog.selka-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.selka-dialog::backdrop {
+  background: rgba(5, 4, 10, 0.78);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Filter pill row with progressive balanced wrapping */
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  flex-wrap: balance;
+  gap: 0.5rem;
+}
+
+/* Responsive catalog grid */
+.card-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 1.125rem;
+}
+
+/* 2:3 Photocard frame + pure-CSS holographic effects */
+.photocard {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  inline-size: 100%;
+  border-radius: 0.95rem;
+  overflow: clip;
+  isolation: isolate;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms ease;
+}
+
+.photocard:hover {
+  transform: translateY(-4px) scale(1.015);
+}
+
+.card-rarity-common {
+  border: 1px solid rgba(161, 161, 170, 0.3);
+}
+
+.card-rarity-uncommon {
+  border: 1.5px solid rgba(52, 211, 153, 0.48);
+}
+
+.card-rarity-rare {
+  border: 1.5px solid rgba(56, 189, 248, 0.6);
+  box-shadow: 0 8px 24px -12px rgba(56, 189, 248, 0.45);
+}
+
+.card-rarity-epic {
+  border: 1.5px solid rgba(167, 139, 250, 0.7);
+  box-shadow: 0 10px 28px -12px rgba(167, 139, 250, 0.55);
+}
+
+.card-rarity-legendary {
+  border: 2px solid rgba(251, 191, 36, 0.85);
+  box-shadow: 0 12px 34px -10px rgba(251, 191, 36, 0.55);
+}
+
+.card-rarity-mythic {
+  border: 2px solid rgba(244, 63, 94, 0.9);
+  box-shadow:
+    0 0 0 1px rgba(251, 191, 36, 0.35),
+    0 14px 40px -10px rgba(244, 63, 94, 0.65);
+}
+
+.card-rarity-eveil {
+  border: 2px solid rgba(244, 114, 182, 0.95);
+  box-shadow:
+    0 0 0 1px rgba(103, 232, 249, 0.55),
+    0 16px 44px -8px rgba(232, 121, 249, 0.7);
+}
+
+/* Pure-CSS holographic sheen overlay */
+.holo-sheen {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.28;
+  mix-blend-mode: color-dodge;
+  background: linear-gradient(
+    115deg,
+    transparent 18%,
+    rgba(255, 119, 198, 0.55) 36%,
+    rgba(255, 232, 133, 0.6) 48%,
+    rgba(103, 232, 249, 0.6) 60%,
+    rgba(192, 132, 252, 0.5) 72%,
+    transparent 86%
+  );
+  background-size: 240% 240%;
+  background-position: var(--holo-x, 50%) var(--holo-y, 50%);
+  transition: opacity 200ms ease;
+}
+
+.photocard:hover .holo-sheen {
+  opacity: 0.65;
+}
+
+.eveil-sheen {
+  opacity: 0.45;
+  animation: eveilShimmer 5s linear infinite;
+}
+
+@keyframes eveilShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Booster pack & reveal animations */
+.booster-pack {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  inline-size: min(100%, 220px);
+  border-radius: 1.25rem;
+  overflow: clip;
+  border: 1.5px solid rgba(244, 114, 182, 0.55);
+  background:
+    radial-gradient(circle at 25% 20%, rgba(244, 114, 182, 0.45), transparent 55%),
+    radial-gradient(circle at 80% 85%, rgba(99, 102, 241, 0.48), transparent 55%),
+    linear-gradient(155deg, #1f1633 0%, #110d1f 55%, #1d1229 100%);
+  box-shadow:
+    0 20px 60px -15px rgba(244, 114, 182, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms ease;
+}
+
+.booster-pack:hover:not(:disabled) {
+  transform: translateY(-6px) rotate(-1.2deg) scale(1.02);
+  box-shadow:
+    0 28px 70px -12px rgba(244, 114, 182, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.card-reveal-enter {
+  animation: cardRevealPop 460ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cardRevealPop {
+  0% {
+    opacity: 0;
+    transform: translateY(22px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photocard,
+  .booster-pack,
+  .holo-sheen {
+    transition: none;
+  }
+  .eveil-sheen,
+  .card-reveal-enter {
+    animation: none;
+  }
+}

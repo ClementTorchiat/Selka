@@ -23,6 +23,8 @@ dist/
 pipeline/data/cache/*.json
 pipeline/data/output/
 assets/
+web/.pglite-data/
+.pglite-data/
 
 # OS & IDE
 .DS_Store
