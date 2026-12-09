@@ -1,6 +1,6 @@
 "use client";
 
-import type { MouseEvent } from "react";
+import { useState, type MouseEvent } from "react";
 import { Heart, Sparkles } from "lucide-react";
 import { RARITY_META, type CatalogCardDTO } from "@/lib/game";
 
@@ -8,6 +8,7 @@ interface PhotocardProps {
   card: CatalogCardDTO;
   locked?: boolean;
   isNew?: boolean;
+  size?: "thumb" | "full";
   onSelect?: (card: CatalogCardDTO) => void;
   onToggleWishlist?: (cardId: number) => void;
   canWishlist?: boolean;
@@ -17,10 +18,12 @@ export function Photocard({
   card,
   locked = false,
   isNew = false,
+  size = "thumb",
   onSelect,
   onToggleWishlist,
   canWishlist = false,
 }: PhotocardProps) {
+  const [imgFailed, setImgFailed] = useState(false);
   const meta = RARITY_META[card.rarity];
 
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
@@ -33,12 +36,16 @@ export function Photocard({
   };
 
   const initials = card.stageName.slice(0, 2).toUpperCase();
+  const imageSrc =
+    size === "full"
+      ? `/cards/${card.imageKey}.webp`
+      : `/cards/${card.imageKey}_thumb.webp`;
 
   return (
     <div
       onMouseMove={handleMouseMove}
       className={`photocard group flex flex-col justify-between text-left ${meta.frameClass} ${
-        locked ? "opacity-60 saturate-50" : ""
+        locked ? "opacity-65 saturate-40" : ""
       }`}
       style={{
         background: locked
@@ -54,22 +61,35 @@ export function Photocard({
         aria-label={`Inspecter ${card.stageName} — ${card.groupName} (${meta.label})`}
       />
 
-      {/* Stylized concept-photo backdrop until real WebP assets are uploaded */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 flex items-center justify-center"
-      >
+      {/* Real WebP 2:3 photocard artwork with clean monogram fallback */}
+      {!imgFailed ? (
+        <img
+          src={imageSrc}
+          alt={`${card.stageName} (${card.groupName})`}
+          loading="lazy"
+          decoding="async"
+          onError={() => setImgFailed(true)}
+          className={`pointer-events-none absolute inset-0 block h-full w-full object-cover object-top ${
+            locked ? "brightness-75 contrast-90" : ""
+          }`}
+        />
+      ) : (
         <div
-          className="flex h-24 w-24 items-center justify-center rounded-full border border-white/15 text-3xl font-black tracking-tight text-white/85 shadow-inner backdrop-blur-xs"
-          style={{
-            background: locked
-              ? "rgba(255,255,255,0.04)"
-              : `linear-gradient(135deg, ${card.groupAccent}55, rgba(255,255,255,0.08))`,
-          }}
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 flex items-center justify-center"
         >
-          {initials}
+          <div
+            className="flex h-24 w-24 items-center justify-center rounded-full border border-white/15 text-3xl font-black tracking-tight text-white/85 shadow-inner backdrop-blur-xs"
+            style={{
+              background: locked
+                ? "rgba(255,255,255,0.04)"
+                : `linear-gradient(135deg, ${card.groupAccent}55, rgba(255,255,255,0.08))`,
+            }}
+          >
+            {initials}
+          </div>
         </div>
-      </div>
+      )}
 
       {/* Pure-CSS holographic sheen for Legendary / Mythic / Éveil */}
       {meta.isHolo && !locked && (

@@ -1,5 +1,5 @@
 {
-  "description": "Échantillon de calibration Étape 1 (8 groupes, 40 cartes : Titans mondiaux -> Rookies/Nugus)",
+  "description": "Échantillon de calibration Étape 1+ multi-eras (8 groupes, 12 comebacks, 58 cartes standards)",
   "reference_date": "2026-12-09",
   "groups": [
     {
@@ -126,7 +126,7 @@
     {
       "slug": "le-sserafim",
       "name": "LE SSERAFIM",
-      "tier_hint": "4e gén · Top tier établi",
+      "tier_hint": "4e gén · Top tier établi (test multi-eras : 3 comebacks)",
       "wiki_en_slug": "Le_Sserafim",
       "wiki_ko_slug": "르세라핌",
       "fallback_group_wiki_views": 2400000,
@@ -138,6 +138,26 @@
           "lastfm_artist": "LE SSERAFIM",
           "lastfm_track": "CRAZY",
           "fallback_mv_views": 244000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Sakura", "Chaewon", "Yunjin", "Kazuha", "Eunchae"]
+        },
+        {
+          "title": "UNFORGIVEN",
+          "release_date": "2023-05-01",
+          "youtube_mv_id": "UBURTj20HXI",
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "UNFORGIVEN",
+          "fallback_mv_views": 205000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Sakura", "Chaewon", "Yunjin", "Kazuha", "Eunchae"]
+        },
+        {
+          "title": "ANTIFRAGILE",
+          "release_date": "2022-10-17",
+          "youtube_mv_id": "pyf8cbqyfPs",
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "ANTIFRAGILE",
+          "fallback_mv_views": 270000000,
           "fallback_lastfm_listeners": null,
           "active_members": ["Sakura", "Chaewon", "Yunjin", "Kazuha", "Eunchae"]
         }
@@ -183,18 +203,39 @@
     {
       "slug": "aespa",
       "name": "aespa",
-      "tier_hint": "4e gén · Top tier",
+      "tier_hint": "4e gén · Top tier (test multi-eras : 3 comebacks)",
       "wiki_en_slug": "Aespa",
       "wiki_ko_slug": "에스파",
       "fallback_group_wiki_views": 3100000,
       "comebacks": [
         {
-          "title": "Supernova",
-          "release_date": "2024-05-13",
-          "youtube_mv_id": "phuiiNCxRMg",
+          "title": "Whiplash",
+          "release_date": "2024-10-21",
+          "youtube_mv_id": "jWQx2f-CErU",
           "lastfm_artist": "aespa",
-          "lastfm_track": "Supernova",
-          "fallback_mv_views": 215000000,
+          "lastfm_track": "Whiplash",
+          "fallback_mv_views": 185000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Karina", "Winter", "Ningning", "Giselle"]
+        },
+        {
+          "title": "Drama",
+          "release_date": "2023-11-10",
+          "youtube_mv_id": "D8VEhcPeSlc",
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Drama",
+          "fallback_mv_views": 245000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Karina", "Winter", "Ningning", "Giselle"]
+        },
+        {
+          "title": "Spicy",
+          "dbkpop_album_hint": "MY WORLD",
+          "release_date": "2023-05-08",
+          "youtube_mv_id": "Os_heh8vPfs",
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Spicy",
+          "fallback_mv_views": 195000000,
           "fallback_lastfm_listeners": null,
           "active_members": ["Karina", "Winter", "Ningning", "Giselle"]
         }
@@ -290,6 +331,7 @@
       "comebacks": [
         {
           "title": "ASAP",
+          "dbkpop_album_hint": "STAYDOM",
           "release_date": "2021-04-08",
           "youtube_mv_id": "NsY-9MCOIAQ",
           "lastfm_artist": "STAYC",

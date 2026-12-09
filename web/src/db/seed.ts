@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { and, eq, isNull } from "drizzle-orm";
+import { and, eq, isNull, ne, notInArray } from "drizzle-orm";
 import { ensureSchemaInitialized } from "./bootstrap";
 import { closeDb, getDb } from "./index";
 import {
@@ -74,6 +74,15 @@ const EVEIL_SEED_CARDS = [
     imageKey: "eveil/aespa-karina-daesang",
   },
 ];
+
+function slugify(value: string): string {
+  return value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
 
 async function seed() {
   await ensureSchemaInitialized();
@@ -185,6 +194,7 @@ async function seed() {
   }
 
   let seededStandard = 0;
+  const activeStandardCardIds: number[] = [];
   for (const c of sampleScores.cards) {
     const idolId = idolIdByKey.get(`${c.group_slug}::${c.stage_name}`);
     const comebackId = comebackIdByKey.get(
@@ -192,10 +202,8 @@ async function seed() {
     );
     if (!idolId || !comebackId) continue;
 
-    const slugifiedIdol = c.stage_name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-    const slugifiedCb = c.comeback_title
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-");
+    const slugifiedIdol = slugify(c.stage_name);
+    const slugifiedCb = slugify(c.comeback_title);
     const imageKey = `${c.group_slug}/${slugifiedCb}/${slugifiedIdol}`;
 
     const [existingCard] = await db
@@ -215,18 +223,36 @@ async function seed() {
           isActive: true,
         })
         .where(eq(cards.id, existingCard.id));
+      activeStandardCardIds.push(existingCard.id);
     } else {
-      await db.insert(cards).values({
-        idolId,
-        comebackId,
-        rarity: c.rarity,
-        scoreTotal: c.score_total,
-        scoreSnapshot: c.score_snapshot,
-        imageKey,
-        isActive: true,
-      });
+      const [inserted] = await db
+        .insert(cards)
+        .values({
+          idolId,
+          comebackId,
+          rarity: c.rarity,
+          scoreTotal: c.score_total,
+          scoreSnapshot: c.score_snapshot,
+          imageKey,
+          isActive: true,
+        })
+        .returning({ id: cards.id });
+      activeStandardCardIds.push(inserted.id);
     }
     seededStandard += 1;
+  }
+
+  // Deactivate stale standard cards removed from sample_scores.json
+  if (activeStandardCardIds.length > 0) {
+    await db
+      .update(cards)
+      .set({ isActive: false })
+      .where(
+        and(
+          ne(cards.rarity, "eveil"),
+          notInArray(cards.id, activeStandardCardIds)
+        )
+      );
   }
 
   let seededEveil = 0;

@@ -23,6 +23,7 @@ dist/
 pipeline/data/cache/*.json
 pipeline/data/output/
 assets/
+web/public/cards/
 web/.pglite-data/
 .pglite-data/
 

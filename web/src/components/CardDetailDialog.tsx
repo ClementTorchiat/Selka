@@ -120,7 +120,7 @@ export function CardDetailDialog({
 
           <div className="mt-5 grid gap-6 sm:grid-cols-[210px_1fr]">
             <div className="mx-auto w-full max-w-[210px]">
-              <Photocard card={card} locked={card.quantity === 0} />
+              <Photocard card={card} locked={card.quantity === 0} size="full" />
               <div className="mt-3 flex items-center justify-between text-xs text-zinc-300">
                 <span>
                   Possédée :{" "}

@@ -489,6 +489,7 @@ export function SelkaWorkspace({
                       <Photocard
                         card={fullCard}
                         isNew={pull.isNew}
+                        size="full"
                         onSelect={setSelectedCard}
                         onToggleWishlist={handleToggleWishlist}
                         canWishlist={Boolean(data.user)}
