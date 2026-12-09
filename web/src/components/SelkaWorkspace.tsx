@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import {
   ArrowLeftRight,
   Award,
@@ -12,6 +13,7 @@ import {
   LogOut,
   RefreshCw,
   RotateCcw,
+  ShieldCheck,
   Sparkles,
   Zap,
 } from "lucide-react";
@@ -53,6 +55,7 @@ interface PullResult {
 interface SelkaWorkspaceProps {
   initialData: PlayerDashboardData;
   initialBinder: BinderDataDTO | null;
+  isAdmin: boolean;
   isDiscordConfigured: boolean;
   isDevAuthEnabled: boolean;
 }
@@ -72,6 +75,7 @@ function formatCountdown(isoTarget: string | null, nowMs: number): string | null
 export function SelkaWorkspace({
   initialData,
   initialBinder,
+  isAdmin,
   isDiscordConfigured,
   isDevAuthEnabled,
 }: SelkaWorkspaceProps) {
@@ -326,6 +330,16 @@ export function SelkaWorkspace({
                   Éveil ×{data.user.eveilMultiplier}
                 </span>
               </div>
+
+              {(isAdmin || isDevAuthEnabled) && (
+                <Link
+                  href="/admin"
+                  className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/15 px-3 py-1.5 text-xs font-semibold text-amber-200 ring-1 ring-amber-400/35 transition hover:bg-amber-400/25"
+                >
+                  <ShieldCheck className="h-3.5 w-3.5" />
+                  Admin
+                </Link>
+              )}
 
               <div className="flex items-center gap-2 rounded-full bg-pink-500/15 px-3 py-1.5 text-xs font-medium text-pink-100 ring-1 ring-pink-400/30">
                 <span>{data.user.name}</span>
