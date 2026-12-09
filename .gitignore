@@ -1,0 +1,31 @@
+# Dependencies & environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Next.js / Web
+.next/
+out/
+build/
+dist/
+.turbo/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Pipeline local cache & generated outputs
+pipeline/data/cache/*.json
+pipeline/data/output/
+assets/
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+*.log

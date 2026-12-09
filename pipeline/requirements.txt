@@ -1,0 +1,6 @@
+# Core scoring prototype (compute_scores.py) runs on Python 3.9+ stdlib with zero external dependencies.
+# Uncomment / install below when reaching Step 2 (image WebP processing, PostgreSQL push, R2 upload):
+#
+# Pillow>=10.4.0
+# psycopg[binary]>=3.2.0
+# boto3>=1.35.0

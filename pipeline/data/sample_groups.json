@@ -1,0 +1,462 @@
+{
+  "description": "Échantillon de calibration Étape 1 (8 groupes, 40 cartes : Titans mondiaux -> Rookies/Nugus)",
+  "reference_date": "2026-12-09",
+  "groups": [
+    {
+      "slug": "blackpink",
+      "name": "BLACKPINK",
+      "tier_hint": "3e gén · Titan mondial",
+      "wiki_en_slug": "Blackpink",
+      "wiki_ko_slug": "블랙핑크",
+      "fallback_group_wiki_views": 9500000,
+      "comebacks": [
+        {
+          "title": "Pink Venom",
+          "release_date": "2022-08-19",
+          "youtube_mv_id": "gQlMMD8auMs",
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "Pink Venom",
+          "fallback_mv_views": 1050000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Lisa", "Jennie", "Rosé", "Jisoo"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Lisa",
+          "wiki_en_slug": "Lisa_(rapper)",
+          "wiki_ko_slug": "리사_(가수)",
+          "fallback_wiki_views": 6500000,
+          "kprofiles_votes": 32
+        },
+        {
+          "stage_name": "Jennie",
+          "wiki_en_slug": "Jennie_(singer)",
+          "wiki_ko_slug": "제니_(가수)",
+          "fallback_wiki_views": 5500000,
+          "kprofiles_votes": 26
+        },
+        {
+          "stage_name": "Rosé",
+          "wiki_en_slug": "Rosé_(singer)",
+          "wiki_ko_slug": "로제_(가수)",
+          "fallback_wiki_views": 4800000,
+          "kprofiles_votes": 22
+        },
+        {
+          "stage_name": "Jisoo",
+          "wiki_en_slug": "Jisoo",
+          "wiki_ko_slug": "지수_(가수)",
+          "fallback_wiki_views": 3200000,
+          "kprofiles_votes": 20
+        }
+      ]
+    },
+    {
+      "slug": "bts",
+      "name": "BTS",
+      "tier_hint": "3e gén · Titan mondial",
+      "wiki_en_slug": "BTS",
+      "wiki_ko_slug": "방탄소년단",
+      "fallback_group_wiki_views": 12000000,
+      "comebacks": [
+        {
+          "title": "Dynamite",
+          "release_date": "2020-08-21",
+          "youtube_mv_id": "gdZLi9oWNZg",
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Dynamite",
+          "fallback_mv_views": 1950000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Jungkook", "V", "Jimin", "Suga", "Jin", "RM", "J-Hope"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Jungkook",
+          "wiki_en_slug": "Jungkook",
+          "wiki_ko_slug": "정국_(가수)",
+          "fallback_wiki_views": 6200000,
+          "kprofiles_votes": 23
+        },
+        {
+          "stage_name": "V",
+          "wiki_en_slug": "V_(singer)",
+          "wiki_ko_slug": "뷔",
+          "fallback_wiki_views": 5400000,
+          "kprofiles_votes": 21
+        },
+        {
+          "stage_name": "Jimin",
+          "wiki_en_slug": "Jimin",
+          "wiki_ko_slug": "지민_(1995년)",
+          "fallback_wiki_views": 3900000,
+          "kprofiles_votes": 16
+        },
+        {
+          "stage_name": "Suga",
+          "wiki_en_slug": "Suga_(rapper)",
+          "wiki_ko_slug": "슈가_(래퍼)",
+          "fallback_wiki_views": 2600000,
+          "kprofiles_votes": 13
+        },
+        {
+          "stage_name": "Jin",
+          "wiki_en_slug": "Jin_(singer)",
+          "wiki_ko_slug": "진_(가수)",
+          "fallback_wiki_views": 2400000,
+          "kprofiles_votes": 10
+        },
+        {
+          "stage_name": "RM",
+          "wiki_en_slug": "RM_(rapper)",
+          "wiki_ko_slug": "RM_(래퍼)",
+          "fallback_wiki_views": 2100000,
+          "kprofiles_votes": 9
+        },
+        {
+          "stage_name": "J-Hope",
+          "wiki_en_slug": "J-Hope",
+          "wiki_ko_slug": "제이홉",
+          "fallback_wiki_views": 1900000,
+          "kprofiles_votes": 8
+        }
+      ]
+    },
+    {
+      "slug": "le-sserafim",
+      "name": "LE SSERAFIM",
+      "tier_hint": "4e gén · Top tier établi",
+      "wiki_en_slug": "Le_Sserafim",
+      "wiki_ko_slug": "르세라핌",
+      "fallback_group_wiki_views": 2400000,
+      "comebacks": [
+        {
+          "title": "CRAZY",
+          "release_date": "2024-08-30",
+          "youtube_mv_id": "n6B5gQXlB-0",
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "CRAZY",
+          "fallback_mv_views": 244000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Sakura", "Chaewon", "Yunjin", "Kazuha", "Eunchae"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Sakura",
+          "wiki_en_slug": "Sakura_Miyawaki",
+          "wiki_ko_slug": "미야와키_사쿠라",
+          "fallback_wiki_views": 1400000,
+          "kprofiles_votes": 392547
+        },
+        {
+          "stage_name": "Chaewon",
+          "wiki_en_slug": "Kim_Chae-won_(singer,_born_2000)",
+          "wiki_ko_slug": "김채원_(2000년)",
+          "fallback_wiki_views": 1200000,
+          "kprofiles_votes": 321350
+        },
+        {
+          "stage_name": "Yunjin",
+          "wiki_en_slug": "Huh_Yunjin",
+          "wiki_ko_slug": "허윤진",
+          "fallback_wiki_views": 950000,
+          "kprofiles_votes": 343963
+        },
+        {
+          "stage_name": "Kazuha",
+          "wiki_en_slug": "Kazuha_(singer)",
+          "wiki_ko_slug": "카즈하",
+          "fallback_wiki_views": 650000,
+          "kprofiles_votes": 291078
+        },
+        {
+          "stage_name": "Eunchae",
+          "wiki_en_slug": "Hong_Eun-chae",
+          "wiki_ko_slug": "홍은채",
+          "fallback_wiki_views": 480000,
+          "kprofiles_votes": 405977
+        }
+      ]
+    },
+    {
+      "slug": "aespa",
+      "name": "aespa",
+      "tier_hint": "4e gén · Top tier",
+      "wiki_en_slug": "Aespa",
+      "wiki_ko_slug": "에스파",
+      "fallback_group_wiki_views": 3100000,
+      "comebacks": [
+        {
+          "title": "Supernova",
+          "release_date": "2024-05-13",
+          "youtube_mv_id": "phuiiNCxRMg",
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Supernova",
+          "fallback_mv_views": 215000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Karina", "Winter", "Ningning", "Giselle"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Karina",
+          "wiki_en_slug": "Karina_(South_Korean_singer)",
+          "wiki_ko_slug": "카리나_(가수)",
+          "fallback_wiki_views": 2100000,
+          "kprofiles_votes": 34
+        },
+        {
+          "stage_name": "Winter",
+          "wiki_en_slug": "Winter_(singer)",
+          "wiki_ko_slug": "윈터_(가수)",
+          "fallback_wiki_views": 1600000,
+          "kprofiles_votes": 28
+        },
+        {
+          "stage_name": "Ningning",
+          "wiki_en_slug": "Ningning",
+          "wiki_ko_slug": "닝닝",
+          "fallback_wiki_views": 880000,
+          "kprofiles_votes": 21
+        },
+        {
+          "stage_name": "Giselle",
+          "wiki_en_slug": "Giselle_(singer)",
+          "wiki_ko_slug": "지젤_(가수)",
+          "fallback_wiki_views": 740000,
+          "kprofiles_votes": 17
+        }
+      ]
+    },
+    {
+      "slug": "kiss-of-life",
+      "name": "KISS OF LIFE",
+      "tier_hint": "5e gén · Groupe récent en essor",
+      "wiki_en_slug": "Kiss_of_Life_(group)",
+      "wiki_ko_slug": "키스오브라이프",
+      "fallback_group_wiki_views": 700000,
+      "comebacks": [
+        {
+          "title": "Sticky",
+          "release_date": "2024-07-01",
+          "youtube_mv_id": "IajeQM00yfE",
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Sticky",
+          "fallback_mv_views": 68000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Natty", "Belle", "Julie", "Haneul"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Natty",
+          "wiki_en_slug": "Natty_(singer)",
+          "wiki_ko_slug": "나띠",
+          "fallback_wiki_views": 450000,
+          "kprofiles_votes": 32
+        },
+        {
+          "stage_name": "Belle",
+          "wiki_en_slug": "Belle_(singer)",
+          "wiki_ko_slug": "벨_(가수)",
+          "fallback_wiki_views": 220000,
+          "kprofiles_votes": 24
+        },
+        {
+          "stage_name": "Julie",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 26
+        },
+        {
+          "stage_name": "Haneul",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 18
+        }
+      ]
+    },
+    {
+      "slug": "stayc",
+      "name": "STAYC",
+      "tier_hint": "4e gén · Mid-tier solide",
+      "wiki_en_slug": "STAYC",
+      "wiki_ko_slug": "스테이씨",
+      "fallback_group_wiki_views": 520000,
+      "comebacks": [
+        {
+          "title": "ASAP",
+          "release_date": "2021-04-08",
+          "youtube_mv_id": "NsY-9MCOIAQ",
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "ASAP",
+          "fallback_mv_views": 96000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Sieun", "Isa", "Yoon", "Seeun", "Sumin", "J"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Sieun",
+          "wiki_en_slug": "Park_Si-eun_(entertainer)",
+          "wiki_ko_slug": "박시은_(2001년)",
+          "fallback_wiki_views": 260000,
+          "kprofiles_votes": 19
+        },
+        {
+          "stage_name": "Isa",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "아이사",
+          "fallback_wiki_views": 135000,
+          "kprofiles_votes": 21
+        },
+        {
+          "stage_name": "Yoon",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "윤_(2004년)",
+          "fallback_wiki_views": 115000,
+          "kprofiles_votes": 17
+        },
+        {
+          "stage_name": "Seeun",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "세은_(가수)",
+          "fallback_wiki_views": 90000,
+          "kprofiles_votes": 14
+        },
+        {
+          "stage_name": "Sumin",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "수민_(2001년)",
+          "fallback_wiki_views": 85000,
+          "kprofiles_votes": 13
+        },
+        {
+          "stage_name": "J",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "재이_(2004년)",
+          "fallback_wiki_views": 95000,
+          "kprofiles_votes": 16
+        }
+      ]
+    },
+    {
+      "slug": "wooah",
+      "name": "WOOAH",
+      "tier_hint": "4e gén · Mid-low / petite agence",
+      "wiki_en_slug": "Wooah",
+      "wiki_ko_slug": "우아_(음악_그룹)",
+      "fallback_group_wiki_views": 160000,
+      "comebacks": [
+        {
+          "title": "BLUSH",
+          "release_date": "2024-04-08",
+          "youtube_mv_id": "564-h6jF9P0",
+          "lastfm_artist": "WOOAH",
+          "lastfm_track": "BLUSH",
+          "fallback_mv_views": 14000000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Nana", "Wooyeon", "Sora", "Lucy", "Minseo"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Nana",
+          "wiki_en_slug": "Nana_(singer,_born_2001)",
+          "wiki_ko_slug": "나나_(2001년)",
+          "fallback_wiki_views": 140000,
+          "kprofiles_votes": 34
+        },
+        {
+          "stage_name": "Wooyeon",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": "우연_(가수)",
+          "fallback_wiki_views": 65000,
+          "kprofiles_votes": 22
+        },
+        {
+          "stage_name": "Sora",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 16
+        },
+        {
+          "stage_name": "Lucy",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 15
+        },
+        {
+          "stage_name": "Minseo",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 13
+        }
+      ]
+    },
+    {
+      "slug": "rescene",
+      "name": "RESCENE",
+      "tier_hint": "5e gén · Rookie / Nugu",
+      "wiki_en_slug": "Rescene",
+      "wiki_ko_slug": "리센느",
+      "fallback_group_wiki_views": 85000,
+      "comebacks": [
+        {
+          "title": "UhUh",
+          "release_date": "2024-03-26",
+          "youtube_mv_id": "c4e821Q3P18",
+          "lastfm_artist": "RESCENE",
+          "lastfm_track": "UhUh",
+          "fallback_mv_views": 4200000,
+          "fallback_lastfm_listeners": null,
+          "active_members": ["Woni", "Liv", "Minami", "May", "Zena"]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Woni",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 24
+        },
+        {
+          "stage_name": "Liv",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 20
+        },
+        {
+          "stage_name": "Minami",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 22
+        },
+        {
+          "stage_name": "May",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 18
+        },
+        {
+          "stage_name": "Zena",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 16
+        }
+      ]
+    }
+  ]
+}
