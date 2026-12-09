@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import {
+  ArrowLeftRight,
   Award,
   BookOpen,
   CheckCircle2,
@@ -10,6 +11,7 @@ import {
   Layers,
   LogOut,
   RefreshCw,
+  RotateCcw,
   Sparkles,
   Zap,
 } from "lucide-react";
@@ -17,10 +19,17 @@ import type { Rarity } from "@/db/schema";
 import { authClient } from "@/lib/auth-client";
 import type { BinderDataDTO } from "@/lib/binder-config";
 import type { PlayerDashboardData } from "@/lib/catalog";
-import { RARITY_META, RARITY_ORDER, type CatalogCardDTO } from "@/lib/game";
+import {
+  getEveilMultiplier,
+  RARITY_META,
+  RARITY_ORDER,
+  type CatalogCardDTO,
+} from "@/lib/game";
 import { BinderEditor } from "./BinderEditor";
 import { CardDetailDialog } from "./CardDetailDialog";
 import { Photocard } from "./Photocard";
+import { RenaissanceDialog } from "./RenaissanceDialog";
+import { TradesPanel } from "./TradesPanel";
 
 interface PullResult {
   card: {
@@ -48,7 +57,7 @@ interface SelkaWorkspaceProps {
   isDevAuthEnabled: boolean;
 }
 
-type TabKey = "boosters" | "collection" | "binder" | "families";
+type TabKey = "boosters" | "collection" | "binder" | "trades" | "families";
 type OwnershipFilter = "all" | "owned" | "missing" | "wishlist";
 
 function formatCountdown(isoTarget: string | null, nowMs: number): string | null {
@@ -78,6 +87,12 @@ export function SelkaWorkspace({
   const [authLoading, setAuthLoading] = useState(false);
   const [lastPulls, setLastPulls] = useState<PullResult[] | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [renaissanceOpen, setRenaissanceOpen] = useState(false);
+  const [renaissanceDevBypass, setRenaissanceDevBypass] = useState(false);
+  const [renaissanceSubmitting, setRenaissanceSubmitting] = useState(false);
+  const [renaissanceSuccess, setRenaissanceSuccess] = useState<string | null>(
+    null
+  );
   const [nowMs, setNowMs] = useState<number>(() => Date.now());
 
   useEffect(() => {
@@ -181,6 +196,36 @@ export function SelkaWorkspace({
     });
     if (res.ok) {
       await refreshData();
+    }
+  };
+
+  const handleConfirmRenaissance = async () => {
+    setErrorMsg(null);
+    setRenaissanceSubmitting(true);
+    try {
+      const res = await fetch("/api/renaissance", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ devForce: renaissanceDevBypass }),
+      });
+      const payload = (await res.json()) as {
+        error?: string;
+        renaissanceLevel?: number;
+        eveilMultiplier?: number;
+        preservedEveilUnique?: number;
+      };
+      if (!res.ok) {
+        setErrorMsg(payload.error || "Renaissance impossible.");
+      } else {
+        setRenaissanceOpen(false);
+        setLastPulls(null);
+        setRenaissanceSuccess(
+          `Renaissance niveau ${payload.renaissanceLevel} débloquée ! Multiplicateur Éveil ×${payload.eveilMultiplier} (${payload.preservedEveilUnique ?? 0} carte(s) Éveil conservée(s)) + 5 boosters offerts.`
+        );
+        await refreshData();
+      }
+    } finally {
+      setRenaissanceSubmitting(false);
     }
   };
 
@@ -383,6 +428,12 @@ export function SelkaWorkspace({
           onClick={() => setActiveTab("binder")}
           icon={<BookOpen className="h-4 w-4" />}
           label={`Mon Binder 3×3${binder ? ` (${binder.slots.length})` : ""}`}
+        />
+        <TabButton
+          active={activeTab === "trades"}
+          onClick={() => setActiveTab("trades")}
+          icon={<ArrowLeftRight className="h-4 w-4" />}
+          label="Échanges & Wishlist"
         />
         <TabButton
           active={activeTab === "families"}
@@ -652,9 +703,108 @@ export function SelkaWorkspace({
         />
       )}
 
-      {/* TAB 4: FAMILLES (ERAS) & MAÎTRISE DE GROUPE */}
+      {/* TAB 4: ÉCHANGES & WISHLIST */}
+      {activeTab === "trades" && (
+        <TradesPanel
+          isLoggedIn={Boolean(data.user)}
+          myOwnedCards={ownedCards}
+          onTradeExecuted={refreshData}
+          onLoginPrompt={
+            isDevAuthEnabled ? () => handleDevLogin("minji") : undefined
+          }
+        />
+      )}
+
+      {/* TAB 5: FAMILLES (ERAS), MAÎTRISE & RENAISSANCE */}
       {activeTab === "families" && (
-        <main className="mt-6 grid gap-6 lg:grid-cols-2">
+        <main className="mt-6 space-y-6">
+          {/* Prestige Renaissance Banner (GDD 3.4) */}
+          {data.user && (
+            <section className="rounded-2xl border border-amber-400/35 bg-gradient-to-r from-amber-500/10 via-pink-500/10 to-violet-500/10 p-5">
+              <div className="flex flex-wrap items-center justify-between gap-4">
+                <div className="max-w-xl">
+                  <p className="text-xs font-semibold tracking-widest text-amber-300 uppercase">
+                    Endgame · Renaissance (Encore / Rebirth)
+                  </p>
+                  <h2 className="mt-1 text-lg font-bold text-white">
+                    Niveau actuel : {data.user.renaissanceLevel} · Drop Éveil ×
+                    {data.user.eveilMultiplier}
+                  </h2>
+                  <p className="mt-1 text-xs text-zinc-300">
+                    Atteins {data.stats.renaissanceThresholdPercent} % du
+                    catalogue standard ({data.stats.completionPercent} %
+                    actuellement) pour réinitialiser tes cartes standards,
+                    conserver toutes tes cartes <strong>Éveil</strong> et passer
+                    à{" "}
+                    <strong className="text-pink-200">
+                      ×{getEveilMultiplier(data.user.renaissanceLevel + 1)}
+                    </strong>
+                    .
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={
+                      data.stats.completionPercent <
+                      data.stats.renaissanceThresholdPercent
+                    }
+                    onClick={() => {
+                      setRenaissanceDevBypass(false);
+                      setRenaissanceOpen(true);
+                    }}
+                    className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-gradient-to-r from-amber-400 via-pink-500 to-fuchsia-500 px-4 py-2 text-xs font-bold text-white shadow transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    Déclencher Renaissance
+                  </button>
+
+                  {isDevAuthEnabled &&
+                    data.stats.completionPercent <
+                      data.stats.renaissanceThresholdPercent && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setRenaissanceDevBypass(true);
+                          setRenaissanceOpen(true);
+                        }}
+                        className="cursor-pointer rounded-full bg-white/10 px-3 py-2 text-[11px] font-medium text-amber-200 ring-1 ring-amber-400/35 hover:bg-white/15"
+                      >
+                        Tester (dev)
+                      </button>
+                    )}
+                </div>
+              </div>
+
+              <div className="mt-3 h-2 w-full rounded-full bg-white/10 overflow-clip">
+                <div
+                  className="h-full rounded-full bg-gradient-to-r from-amber-400 to-pink-500 transition-all"
+                  style={{
+                    width: `${Math.min(
+                      100,
+                      Math.round(
+                        (data.stats.completionPercent /
+                          data.stats.renaissanceThresholdPercent) *
+                          100
+                      )
+                    )}%`,
+                  }}
+                />
+              </div>
+
+              {renaissanceSuccess && (
+                <p
+                  role="status"
+                  className="mt-3 rounded-lg bg-emerald-500/15 px-3 py-2 text-xs font-medium text-emerald-200 ring-1 ring-emerald-400/35"
+                >
+                  {renaissanceSuccess}
+                </p>
+              )}
+            </section>
+          )}
+
+          <div className="grid gap-6 lg:grid-cols-2">
           {/* Level 1: Familles = Comebacks */}
           <section className="rounded-2xl border border-white/10 bg-white/[0.02] p-5">
             <h2 className="text-base font-bold text-white">
@@ -755,6 +905,7 @@ export function SelkaWorkspace({
               ))}
             </div>
           </section>
+          </div>
         </main>
       )}
 
@@ -765,6 +916,20 @@ export function SelkaWorkspace({
         onToggleWishlist={handleToggleWishlist}
         canWishlist={Boolean(data.user)}
       />
+
+      {/* Native <dialog> Renaissance Confirmation Modal */}
+      {data.user && (
+        <RenaissanceDialog
+          open={renaissanceOpen}
+          currentLevel={data.user.renaissanceLevel}
+          ownedStandardUnique={data.stats.ownedStandardUnique}
+          ownedEveilUnique={data.stats.ownedEveilUnique}
+          isDevBypass={renaissanceDevBypass}
+          submitting={renaissanceSubmitting}
+          onClose={() => setRenaissanceOpen(false)}
+          onConfirm={handleConfirmRenaissance}
+        />
+      )}
     </div>
   );
 }
