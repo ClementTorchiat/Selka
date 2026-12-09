@@ -79,7 +79,7 @@ export default async function PublicBinderPage({
           totalStandardCards: ownerDashboard.stats.totalStandardCards,
           completionPercent: ownerDashboard.stats.completionPercent,
           ownedMythicCount,
-          ownedEveilCount: ownerDashboard.stats.ownedEveilUnique,
+          ownedIconicCount: ownerDashboard.stats.ownedIconicUnique,
           totalOwnedCopies: ownerDashboard.stats.totalOwnedCopies,
         }}
       />

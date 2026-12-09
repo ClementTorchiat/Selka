@@ -11,7 +11,7 @@ export interface NavbarUserSummary {
   name: string;
   username: string | null;
   renaissanceLevel: number;
-  eveilMultiplier: number;
+  iconicMultiplier: number;
   boosterCharges: number;
   maxBoosterCharges: number;
 }
@@ -26,6 +26,7 @@ interface AppNavbarProps {
 const NAV_ITEMS = [
   { href: "/", label: "Boosters" },
   { href: "/collection", label: "Collection" },
+  { href: "/wiki", label: "Wiki" },
   { href: "/binder", label: "Binder" },
   { href: "/marche", label: "Marché" },
   { href: "/progression", label: "Progression" },
@@ -199,8 +200,8 @@ export function AppNavbar({
 
                 <span className="flex items-center gap-1 text-xs font-semibold text-zinc-200">
                   <Sparkles className="h-3.5 w-3.5 text-pink-400" />
-                  <span className="hidden sm:inline">Éveil</span> ×
-                  {user.eveilMultiplier}
+                  <span className="hidden sm:inline">Iconique</span> ×
+                  {user.iconicMultiplier}
                 </span>
               </div>
 

@@ -126,11 +126,29 @@ dialog.selka-dialog::backdrop {
     0 16px 42px -10px rgba(255, 61, 139, 0.68);
 }
 
-.card-rarity-eveil {
-  border: 2px solid rgba(103, 232, 249, 0.95);
+.card-rarity-iconic {
+  border: 2px solid var(--iconic-secondary, rgba(103, 232, 249, 0.95));
   box-shadow:
-    0 0 0 1px rgba(255, 61, 139, 0.65),
-    0 18px 46px -8px rgba(232, 121, 249, 0.75);
+    0 0 0 1px var(--iconic-primary, rgba(255, 61, 139, 0.65)),
+    0 18px 46px -8px color-mix(in srgb, var(--iconic-primary, #e879f9) 75%, transparent);
+}
+
+/* Mystery Card Slot (Unowned cards in /collection album — zero spoiler) */
+.photocard-mystery {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  border-radius: 1rem;
+  border: 2px dashed rgba(255, 255, 255, 0.14);
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.03), transparent 62%),
+    #111018;
+  overflow: clip;
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+
+.photocard-mystery:hover {
+  border-color: rgba(255, 255, 255, 0.24);
+  background-color: #151420;
 }
 
 /* Holographic foil hover sheen */
@@ -159,12 +177,12 @@ dialog.selka-dialog::backdrop {
   opacity: 0.6;
 }
 
-.eveil-sheen {
+.iconic-sheen {
   opacity: 0.42;
-  animation: eveilShimmer 5.5s linear infinite;
+  animation: iconicShimmer 5.5s linear infinite;
 }
 
-@keyframes eveilShimmer {
+@keyframes iconicShimmer {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
   100% { background-position: 0% 50%; }
@@ -468,7 +486,7 @@ dialog.selka-dialog::backdrop {
       transparent 88%
     );
   background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 240% 240%;
-  animation: eveilShimmer 6s linear infinite;
+  animation: iconicShimmer 6s linear infinite;
 }
 
 .toploader-pink-ribbon {
@@ -536,7 +554,7 @@ dialog.selka-dialog::backdrop {
   .flip-card-inner {
     transition: none;
   }
-  .eveil-sheen,
+  .iconic-sheen,
   .card-reveal-enter,
   .toploader-holo-stars::after,
   .pack-tear-top-active,
@@ -732,7 +750,7 @@ dialog.selka-dialog::backdrop {
   pointer-events: none;
 }
 
-/* FIFA-Style Walkout Animations (Legendary / Mythic / Éveil) */
+/* FIFA-Style Walkout Animations (Legendary / Mythic / Iconique) */
 .walkout-beam {
   animation: walkoutPulse 1.6s ease-in-out infinite alternate;
 }

@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useId, useRef } from "react";
-import { Heart, Sparkles, X } from "lucide-react";
+import { Film, Heart, Palette, Sparkles, X } from "lucide-react";
 import { RARITY_META, type CatalogCardDTO } from "@/lib/game";
+import { getIconicCategoryMeta } from "@/lib/iconic-designs";
 import { Photocard } from "./Photocard";
 
 interface CardDetailDialogProps {
@@ -85,6 +86,10 @@ export function CardDetailDialog({
 
   const meta = card ? RARITY_META[card.rarity] : null;
   const snap = card?.scoreSnapshot ?? null;
+  const iconicCat =
+    card?.rarity === "iconic"
+      ? getIconicCategoryMeta(card.iconicCategory)
+      : null;
 
   return (
     <dialog
@@ -150,10 +155,23 @@ export function CardDetailDialog({
                 <span
                   className={`inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs uppercase ${meta.badgeClass}`}
                 >
-                  {card.rarity === "eveil" && <Sparkles className="h-3 w-3" />}
+                  {card.rarity === "iconic" && <Sparkles className="h-3 w-3" />}
                   {meta.label}
                 </span>
-                {card.rarity !== "eveil" && (
+                {iconicCat && (
+                  <span
+                    className={`rounded-full px-2.5 py-1 text-[11px] font-semibold ${iconicCat.badgeClass}`}
+                  >
+                    {iconicCat.shortLabel}
+                  </span>
+                )}
+                {card.mediaType && card.mediaType !== "webp" && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-cyan-500/15 px-2.5 py-1 font-mono text-[11px] font-semibold text-cyan-200 ring-1 ring-cyan-400/35 uppercase">
+                    <Film className="h-3 w-3" />
+                    {card.mediaType}
+                  </span>
+                )}
+                {card.rarity !== "iconic" && (
                   <span className="rounded-full bg-white/5 px-3 py-1 font-mono text-xs text-zinc-200 ring-1 ring-white/10">
                     Score figé S = {card.scoreTotal.toFixed(2)}
                   </span>
@@ -165,16 +183,29 @@ export function CardDetailDialog({
                 )}
               </div>
 
-              {card.rarity === "eveil" ? (
-                <div className="rounded-xl border border-pink-400/30 bg-pink-500/10 p-4 text-sm text-pink-100">
-                  <p className="font-semibold">
-                    Carte Éveil — Sélection éditoriale hors formule
-                  </p>
-                  <p className="mt-1 text-xs leading-relaxed text-pink-100/80">
-                    {card.eveilTitle || "Moment Hall of Fame"} — conservée de
-                    façon permanente lors des Renaissances. Le taux de drop
-                    augmente à chaque niveau de Renaissance.
-                  </p>
+              {card.rarity === "iconic" ? (
+                <div className="space-y-3 rounded-xl border border-pink-400/30 bg-pink-500/10 p-4 text-sm text-pink-100">
+                  <div>
+                    <p className="font-bold text-white">
+                      {card.iconicTitle || "Carte Iconique — Sur-mesure"}
+                    </p>
+                    <p className="mt-1 text-xs leading-relaxed text-pink-100/85">
+                      {card.iconicDescription ||
+                        iconicCat?.description ||
+                        "Moment culte K-pop réalisé sur-mesure hors formule — conservé de façon permanente lors des Renaissances."}
+                    </p>
+                  </div>
+                  <div className="flex flex-wrap items-center gap-2 border-t border-white/10 pt-2.5 text-[11px] text-pink-200/80">
+                    <span className="inline-flex items-center gap-1">
+                      <Palette className="h-3 w-3" />
+                      Design unique :{" "}
+                      <code className="text-white">
+                        {card.customDesignKey || "sur-mesure"}
+                      </code>
+                    </span>
+                    <span>·</span>
+                    <span>Conservée après Renaissance</span>
+                  </div>
                 </div>
               ) : snap ? (
                 <div className="space-y-3 rounded-xl border border-white/10 bg-white/[0.03] p-4">

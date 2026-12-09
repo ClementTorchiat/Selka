@@ -8,31 +8,70 @@ import {
   Crop,
   Eye,
   EyeOff,
+  Film,
   ImageOff,
   ImagePlus,
   Images,
+  Palette,
+  Plus,
   Search,
   ShieldCheck,
+  Sparkles,
+  Trash2,
   Upload,
   X,
 } from "lucide-react";
 import type { Rarity } from "@/db/schema";
 import type { AdminCardDTO } from "@/lib/admin";
 import { RARITY_META, RARITY_ORDER } from "@/lib/game";
+import {
+  ICONIC_CATEGORIES,
+  getIconicCategoryMeta,
+  resolveCardMedia,
+  type IconicCategory,
+} from "@/lib/iconic-designs";
+
+export interface AdminIdolOption {
+  id: number;
+  stageName: string;
+  groupId: number;
+  groupName: string;
+  groupSlug: string;
+}
 
 interface AdminDashboardProps {
   initialCards: AdminCardDTO[];
+  idolOptions: AdminIdolOption[];
 }
 
-type StatusFilter = "all" | "missing" | "with_alts" | "inactive";
+type StatusFilter = "all" | "iconic" | "missing" | "with_alts" | "inactive";
 
-export function AdminDashboard({ initialCards }: AdminDashboardProps) {
+export function AdminDashboard({
+  initialCards,
+  idolOptions,
+}: AdminDashboardProps) {
   const [cards, setCards] = useState<AdminCardDTO[]>(initialCards);
   const [statusFilter, setStatusFilter] = useState<StatusFilter>("all");
   const [groupFilter, setGroupFilter] = useState<string>("all");
   const [query, setQuery] = useState("");
   const [selectedId, setSelectedId] = useState<number | null>(null);
   const [versions, setVersions] = useState<Record<number, number>>({});
+
+  // Tailor-made Iconique creator dialog state
+  const [createOpen, setCreateOpen] = useState(false);
+  const [newIdolId, setNewIdolId] = useState<number>(idolOptions[0]?.id ?? 0);
+  const [newIconicTitle, setNewIconicTitle] = useState("");
+  const [newIconicCategory, setNewIconicCategory] =
+    useState<IconicCategory>("stage_performance");
+  const [newIconicDescription, setNewIconicDescription] = useState("");
+  const [newDesignKey, setNewDesignKey] = useState("");
+  const [newAccentPrimary, setNewAccentPrimary] = useState("#ff3d8b");
+  const [newAccentSecondary, setNewAccentSecondary] = useState("#67e8f9");
+  const [newDesignNotes, setNewDesignNotes] = useState("");
+  const [newMediaFile, setNewMediaFile] = useState<File | null>(null);
+  const [newPosterFile, setNewPosterFile] = useState<File | null>(null);
+  const [createErr, setCreateErr] = useState<string | null>(null);
+  const [creating, setCreating] = useState(false);
 
   // Inspector controls
   const [topAnchorPct, setTopAnchorPct] = useState(16);
@@ -44,8 +83,10 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
   } | null>(null);
 
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const createDialogRef = useRef<HTMLDialogElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const titleId = useId();
+  const createTitleId = useId();
 
   const selectedCard = useMemo(
     () => cards.find((c) => c.id === selectedId) ?? null,
@@ -95,6 +136,17 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
     };
   }, []);
 
+  useEffect(() => {
+    const dialog = createDialogRef.current;
+    if (!dialog) return;
+    if (createOpen && !dialog.open) {
+      setCreateErr(null);
+      dialog.showModal();
+    } else if (!createOpen && dialog.open) {
+      dialog.close();
+    }
+  }, [createOpen]);
+
   const refreshCards = async () => {
     const res = await fetch("/api/admin/cards", { cache: "no-store" });
     if (res.ok) {
@@ -111,27 +163,91 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
 
   const stats = useMemo(() => {
     const total = cards.length;
+    const iconic = cards.filter((c) => c.rarity === "iconic").length;
     const published = cards.filter((c) => c.hasPublishedWebp).length;
     const missing = total - published;
     const active = cards.filter((c) => c.isActive).length;
-    return { total, published, missing, active, hidden: total - active };
+    return { total, iconic, published, missing, active, hidden: total - active };
   }, [cards]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return cards.filter((c) => {
+      if (statusFilter === "iconic" && c.rarity !== "iconic") return false;
       if (statusFilter === "missing" && c.hasPublishedWebp) return false;
       if (statusFilter === "with_alts" && c.alternatives.length < 2)
         return false;
       if (statusFilter === "inactive" && c.isActive) return false;
       if (groupFilter !== "all" && c.groupSlug !== groupFilter) return false;
       if (q) {
-        const hay = `${c.groupName} ${c.stageName} ${c.comebackTitle ?? ""} ${c.eveilTitle ?? ""}`.toLowerCase();
+        const hay = `${c.groupName} ${c.stageName} ${c.comebackTitle ?? ""} ${c.iconicTitle ?? ""} ${c.customDesignKey ?? ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
     });
   }, [cards, statusFilter, groupFilter, query]);
+
+  const handleCreateIconicCard = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!newIdolId || !newIconicTitle.trim()) {
+      setCreateErr("Choisis un idol et renseigne un titre Iconique.");
+      return;
+    }
+    setCreating(true);
+    setCreateErr(null);
+    try {
+      const formData = new FormData();
+      formData.append("idolId", String(newIdolId));
+      formData.append("iconicTitle", newIconicTitle.trim());
+      formData.append("iconicCategory", newIconicCategory);
+      formData.append("iconicDescription", newIconicDescription.trim());
+      formData.append("customDesignKey", newDesignKey.trim());
+      formData.append("accentPrimary", newAccentPrimary);
+      formData.append("accentSecondary", newAccentSecondary);
+      formData.append("designNotes", newDesignNotes.trim());
+      if (newMediaFile) formData.append("file", newMediaFile);
+      if (newPosterFile) formData.append("poster", newPosterFile);
+
+      const res = await fetch("/api/admin/cards", {
+        method: "POST",
+        body: formData,
+      });
+      const json = (await res.json()) as { error?: string };
+      if (!res.ok) {
+        setCreateErr(json.error || "Création échouée.");
+      } else {
+        setNewIconicTitle("");
+        setNewIconicDescription("");
+        setNewDesignKey("");
+        setNewDesignNotes("");
+        setNewMediaFile(null);
+        setNewPosterFile(null);
+        setCreateOpen(false);
+        setStatusFilter("iconic");
+        await refreshCards();
+      }
+    } finally {
+      setCreating(false);
+    }
+  };
+
+  const handleDeleteCard = async (card: AdminCardDTO) => {
+    if (!window.confirm(`Supprimer définitivement la carte "${card.iconicTitle || card.stageName}" ?`)) {
+      return;
+    }
+    setBusy(true);
+    try {
+      const res = await fetch(`/api/admin/cards/${card.id}`, {
+        method: "DELETE",
+      });
+      if (res.ok) {
+        setSelectedId(null);
+        await refreshCards();
+      }
+    } finally {
+      setBusy(false);
+    }
+  };
 
   const handleUploadFile = async (card: AdminCardDTO, file: File) => {
     setBusy(true);
@@ -159,7 +275,7 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
         await refreshCards();
         setNotice({
           kind: "ok",
-          text: `Image publiée en WebP 2:3 (${json.fullSizeKb} Ko) !`,
+          text: `Média publié (${json.fullSizeKb} Ko) !`,
         });
       }
     } finally {
@@ -285,20 +401,35 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
           </div>
         </div>
 
-        <Link
-          href="/"
-          className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-4 py-2 text-xs font-semibold text-white ring-1 ring-white/15 transition hover:bg-white/15"
-        >
-          <ArrowLeft className="h-3.5 w-3.5" />
-          Retour au jeu
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setCreateOpen(true)}
+            className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-gradient-to-r from-[#ff3d8b] via-fuchsia-500 to-cyan-400 px-4 py-2 text-xs font-black text-zinc-950 shadow-lg shadow-[#ff3d8b]/30 transition hover:brightness-110"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            Nouvelle carte Iconique
+          </button>
+          <Link
+            href="/"
+            className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-4 py-2 text-xs font-semibold text-white ring-1 ring-white/15 transition hover:bg-white/15"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            Retour au jeu
+          </Link>
+        </div>
       </header>
 
       {/* KPI Strip */}
-      <section className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <section className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-5">
         <KpiTile label="Total cartes" value={String(stats.total)} />
         <KpiTile
-          label="WebP publiés"
+          label="Iconiques (sur-mesure)"
+          value={String(stats.iconic)}
+          accent="text-pink-300"
+        />
+        <KpiTile
+          label="Médias publiés"
           value={`${stats.published} / ${stats.total}`}
           accent="text-emerald-300"
         />
@@ -320,6 +451,7 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
             {(
               [
                 ["all", `Toutes (${stats.total})`],
+                ["iconic", `★ Iconiques (${stats.iconic})`],
                 ["missing", `Sans visuel (${stats.missing})`],
                 ["with_alts", "Avec variantes dbkpop"],
                 ["inactive", `Masquées (${stats.hidden})`],
@@ -386,7 +518,8 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
         {filtered.map((card) => {
           const meta = RARITY_META[card.rarity];
           const v = versions[card.id];
-          const thumbSrc = `/cards/${card.imageKey}_thumb.webp${v ? `?v=${v}` : ""}`;
+          const media = resolveCardMedia(card, "thumb");
+          const mediaSrc = `${media.src}${v ? `?v=${v}` : ""}`;
           return (
             <button
               key={card.id}
@@ -402,12 +535,24 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
             >
               <div className="relative aspect-[2/3] w-full overflow-clip bg-zinc-950">
                 {card.hasPublishedWebp ? (
-                  <img
-                    src={thumbSrc}
-                    alt={`${card.stageName} (${card.groupName})`}
-                    loading="lazy"
-                    className="block h-full w-full object-cover object-top"
-                  />
+                  media.mediaType === "video" ? (
+                    <video
+                      src={mediaSrc}
+                      poster={media.posterSrc ?? undefined}
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      className="block h-full w-full object-cover object-top"
+                    />
+                  ) : (
+                    <img
+                      src={mediaSrc}
+                      alt={`${card.stageName} (${card.groupName})`}
+                      loading="lazy"
+                      className="block h-full w-full object-cover object-top"
+                    />
+                  )
                 ) : (
                   <div className="flex h-full w-full flex-col items-center justify-center gap-2 p-4 text-center text-amber-300/80">
                     <ImageOff className="h-7 w-7" />
@@ -423,11 +568,19 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
                   >
                     {meta.shortLabel}
                   </span>
-                  {!card.isActive && (
-                    <span className="rounded-full bg-zinc-950/85 px-2 py-0.5 text-[9px] font-bold text-zinc-300 ring-1 ring-white/20">
-                      MASQUÉE
-                    </span>
-                  )}
+                  <div className="flex items-center gap-1">
+                    {media.mediaType !== "webp" && (
+                      <span className="inline-flex items-center gap-0.5 rounded-full bg-zinc-950/85 px-1.5 py-0.5 font-mono text-[9px] font-bold text-cyan-200 ring-1 ring-cyan-400/40">
+                        <Film className="h-2.5 w-2.5" />
+                        {media.mediaType.toUpperCase()}
+                      </span>
+                    )}
+                    {!card.isActive && (
+                      <span className="rounded-full bg-zinc-950/85 px-2 py-0.5 text-[9px] font-bold text-zinc-300 ring-1 ring-white/20">
+                        MASQUÉE
+                      </span>
+                    )}
+                  </div>
                 </div>
 
                 {card.alternatives.length > 1 && (
@@ -447,7 +600,9 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
                 </p>
                 <div className="mt-0.5 flex items-center justify-between text-[11px] text-zinc-400">
                   <span className="truncate">
-                    {card.comebackTitle || "Éveil"}
+                    {card.rarity === "iconic"
+                      ? card.iconicTitle || "Iconique"
+                      : card.comebackTitle || "Archive"}
                   </span>
                   <span className="font-mono text-[10px]">
                     {card.publishedSizeKb ? `${card.publishedSizeKb} Ko` : "—"}
@@ -473,7 +628,9 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
               <div>
                 <p className="text-xs font-semibold tracking-widest text-amber-300 uppercase">
                   {selectedCard.groupName} ·{" "}
-                  {selectedCard.comebackTitle || "Édition Éveil"}
+                  {selectedCard.rarity === "iconic"
+                    ? selectedCard.iconicTitle || "Édition Iconique"
+                    : selectedCard.comebackTitle || "Archive"}
                 </p>
                 <h1 id={titleId} className="mt-1 text-xl font-bold text-white">
                   {selectedCard.stageName}{" "}
@@ -511,20 +668,32 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
               {/* Left: Live 2:3 Preview & Crop Anchor */}
               <div className="space-y-3">
                 <div className="relative aspect-[2/3] w-full overflow-clip rounded-2xl border border-white/15 bg-zinc-950">
-                  {selectedCard.hasPublishedWebp ? (
-                    <img
-                      src={`/cards/${selectedCard.imageKey}.webp${
-                        versions[selectedCard.id]
-                          ? `?v=${versions[selectedCard.id]}`
-                          : ""
-                      }`}
-                      alt={selectedCard.stageName}
-                      className="block h-full w-full object-cover"
-                    />
-                  ) : (
+                  {selectedCard.hasPublishedWebp ? (() => {
+                    const selMedia = resolveCardMedia(selectedCard, "full");
+                    const v = versions[selectedCard.id];
+                    const fullSrc = `${selMedia.src}${v ? `?v=${v}` : ""}`;
+                    return selMedia.mediaType === "video" ? (
+                      <video
+                        src={fullSrc}
+                        poster={selMedia.posterSrc ?? undefined}
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        controls
+                        className="block h-full w-full object-cover"
+                      />
+                    ) : (
+                      <img
+                        src={fullSrc}
+                        alt={selectedCard.stageName}
+                        className="block h-full w-full object-cover"
+                      />
+                    );
+                  })() : (
                     <div className="flex h-full flex-col items-center justify-center gap-2 p-4 text-center text-xs text-zinc-400">
                       <ImageOff className="h-8 w-8 text-amber-300/70" />
-                      <span>Aucun WebP publié</span>
+                      <span>Aucun média publié</span>
                     </div>
                   )}
                 </div>
@@ -590,15 +759,15 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
                 >
                   <ImagePlus className="mx-auto h-6 w-6 text-pink-300" />
                   <p className="mt-2 text-xs font-semibold text-white">
-                    Glisse-dépose une photo ici (JPG, PNG, WebP)
+                    Glisse-dépose un visuel ici (JPG, PNG, WebP, GIF animé, MP4 ou WebM)
                   </p>
                   <p className="mt-0.5 text-[11px] text-zinc-400">
-                    Conversion automatique en WebP 500×750 + miniature 250×375
+                    Images converties en WebP 500×750 · GIF &amp; Vidéos conservés nativement
                   </p>
                   <input
                     ref={fileInputRef}
                     type="file"
-                    accept="image/jpeg,image/png,image/webp"
+                    accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm"
                     className="hidden"
                     onChange={(e) => {
                       const file = e.target.files?.[0];
@@ -707,16 +876,260 @@ export function AdminDashboard({ initialCards }: AdminDashboardProps) {
                   </div>
                 </div>
 
+                {selectedCard.rarity === "iconic" && (
+                  <div className="space-y-2 rounded-xl border border-pink-400/30 bg-pink-500/10 p-3.5 text-xs">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 font-bold text-pink-200">
+                        <Palette className="h-3.5 w-3.5" />
+                        Carte Iconique sur-mesure
+                      </span>
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() => handleDeleteCard(selectedCard)}
+                        className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-rose-500/20 px-2.5 py-1 text-[11px] font-semibold text-rose-200 ring-1 ring-rose-400/40 hover:bg-rose-500/30"
+                      >
+                        <Trash2 className="h-3 w-3" /> Supprimer
+                      </button>
+                    </div>
+                    <p className="text-zinc-200">
+                      <strong>Catégorie :</strong>{" "}
+                      {getIconicCategoryMeta(selectedCard.iconicCategory)?.label ||
+                        "—"}
+                    </p>
+                    <p className="text-zinc-300">
+                      <strong>Design unique :</strong>{" "}
+                      <code className="text-pink-200">
+                        {selectedCard.customDesignKey || "sur-mesure"}
+                      </code>
+                    </p>
+                    {selectedCard.iconicDescription && (
+                      <p className="text-zinc-300">
+                        {selectedCard.iconicDescription}
+                      </p>
+                    )}
+                  </div>
+                )}
+
                 {selectedCard.hasPublishedWebp && (
                   <p className="flex items-center gap-1.5 text-[11px] text-emerald-300/90">
                     <CheckCircle2 className="h-3.5 w-3.5" />
-                    WebP actif : <code>/cards/{selectedCard.imageKey}.webp</code>{" "}
+                    Média actif :{" "}
+                    <code>
+                      {selectedCard.mediaUrl ||
+                        `/cards/${selectedCard.imageKey}.webp`}
+                    </code>{" "}
                     ({selectedCard.publishedSizeKb} Ko)
                   </p>
                 )}
               </div>
             </div>
           </div>
+        )}
+      </dialog>
+
+      {/* Native <dialog> Tailor-Made Iconique Card Creator */}
+      <dialog
+        ref={createDialogRef}
+        {...({ closedby: "any" } as Record<string, string>)}
+        aria-labelledby={createTitleId}
+        onClose={() => setCreateOpen(false)}
+        className="selka-dialog"
+      >
+        {createOpen && (
+          <form onSubmit={handleCreateIconicCard} className="max-w-xl p-5 sm:p-6">
+            <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-4">
+              <div className="flex items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#ff3d8b] via-fuchsia-500 to-cyan-400 text-zinc-950">
+                  <Sparkles className="h-5 w-5" />
+                </div>
+                <div>
+                  <p className="text-[11px] font-bold tracking-[0.2em] text-pink-300 uppercase">
+                    SUR-MESURE · HORS PIPELINE
+                  </p>
+                  <h1 id={createTitleId} className="text-xl font-black text-white">
+                    Créer une carte Iconique
+                  </h1>
+                </div>
+              </div>
+              <button
+                type="button"
+                onClick={() => setCreateOpen(false)}
+                aria-label="Fermer"
+                className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-white/5 text-zinc-300 ring-1 ring-white/10 hover:bg-white/10"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            {createErr && (
+              <div
+                role="alert"
+                className="mt-4 rounded-xl border border-rose-500/40 bg-rose-500/10 px-3.5 py-2.5 text-xs font-medium text-rose-200"
+              >
+                {createErr}
+              </div>
+            )}
+
+            <div className="mt-4 space-y-3.5 text-xs">
+              <div className="grid gap-3 sm:grid-cols-2">
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">Idol</span>
+                  <select
+                    value={newIdolId}
+                    onChange={(e) => setNewIdolId(Number(e.target.value))}
+                    className="w-full rounded-lg border border-white/15 bg-zinc-950/90 px-3 py-2 text-white"
+                  >
+                    {idolOptions.map((o) => (
+                      <option key={o.id} value={o.id}>
+                        {o.groupName} — {o.stageName}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">
+                    Type de moment culte
+                  </span>
+                  <select
+                    value={newIconicCategory}
+                    onChange={(e) =>
+                      setNewIconicCategory(e.target.value as IconicCategory)
+                    }
+                    className="w-full rounded-lg border border-white/15 bg-zinc-950/90 px-3 py-2 text-white"
+                  >
+                    {ICONIC_CATEGORIES.map((cat) => (
+                      <option key={cat.key} value={cat.key}>
+                        {cat.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </div>
+
+              <label className="block space-y-1">
+                <span className="font-semibold text-zinc-200">
+                  Titre du moment Iconique
+                </span>
+                <input
+                  type="text"
+                  required
+                  placeholder="Ex : Coachella 2023 — Solo Encore / MAMA High Note…"
+                  value={newIconicTitle}
+                  onChange={(e) => setNewIconicTitle(e.target.value)}
+                  className="w-full rounded-lg border border-white/15 bg-zinc-950/90 px-3 py-2 text-white placeholder:text-zinc-500"
+                />
+              </label>
+
+              <label className="block space-y-1">
+                <span className="font-semibold text-zinc-200">
+                  Histoire / contexte éditorial
+                </span>
+                <textarea
+                  rows={2}
+                  placeholder="Pourquoi ce moment est entré dans l'histoire de la K-pop…"
+                  value={newIconicDescription}
+                  onChange={(e) => setNewIconicDescription(e.target.value)}
+                  className="w-full rounded-lg border border-white/15 bg-zinc-950/90 px-3 py-2 text-white placeholder:text-zinc-500"
+                />
+              </label>
+
+              <div className="grid gap-3 rounded-xl border border-white/10 bg-white/[0.02] p-3 sm:grid-cols-2">
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">
+                    Média (Image, GIF animé ou Vidéo MP4/WebM)
+                  </span>
+                  <input
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm"
+                    onChange={(e) =>
+                      setNewMediaFile(e.target.files?.[0] ?? null)
+                    }
+                    className="w-full text-[11px] text-zinc-300 file:mr-2 file:rounded-full file:border-0 file:bg-pink-500/20 file:px-3 file:py-1 file:text-[11px] file:font-semibold file:text-pink-200"
+                  />
+                </label>
+
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">
+                    Poster vidéo (optionnel, JPG/PNG/WebP)
+                  </span>
+                  <input
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp"
+                    onChange={(e) =>
+                      setNewPosterFile(e.target.files?.[0] ?? null)
+                    }
+                    className="w-full text-[11px] text-zinc-300 file:mr-2 file:rounded-full file:border-0 file:bg-white/10 file:px-3 file:py-1 file:text-[11px] file:font-semibold file:text-zinc-200"
+                  />
+                </label>
+              </div>
+
+              <div className="grid gap-3 rounded-xl border border-white/10 bg-white/[0.02] p-3 sm:grid-cols-[1fr_auto_auto]">
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">
+                    Clé de design unique (pour maquette dédiée)
+                  </span>
+                  <input
+                    type="text"
+                    placeholder="ex: chaewon-coachella-fire"
+                    value={newDesignKey}
+                    onChange={(e) => setNewDesignKey(e.target.value)}
+                    className="w-full rounded-lg border border-white/15 bg-zinc-950/90 px-3 py-1.5 font-mono text-white placeholder:text-zinc-500"
+                  />
+                </label>
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">Accent 1</span>
+                  <input
+                    type="color"
+                    value={newAccentPrimary}
+                    onChange={(e) => setNewAccentPrimary(e.target.value)}
+                    className="h-8 w-12 cursor-pointer rounded border border-white/15 bg-transparent"
+                  />
+                </label>
+                <label className="block space-y-1">
+                  <span className="font-semibold text-zinc-200">Accent 2</span>
+                  <input
+                    type="color"
+                    value={newAccentSecondary}
+                    onChange={(e) => setNewAccentSecondary(e.target.value)}
+                    className="h-8 w-12 cursor-pointer rounded border border-white/15 bg-transparent"
+                  />
+                </label>
+              </div>
+
+              <label className="block space-y-1">
+                <span className="font-semibold text-zinc-200">
+                  Notes de direction artistique (design unique à venir)
+                </span>
+                <input
+                  type="text"
+                  placeholder="Ex : Cadre ticket concert doré, effet néon rouge scène, typo manuscrite…"
+                  value={newDesignNotes}
+                  onChange={(e) => setNewDesignNotes(e.target.value)}
+                  className="w-full rounded-lg border border-white/15 bg-zinc-950/90 px-3 py-2 text-white placeholder:text-zinc-500"
+                />
+              </label>
+            </div>
+
+            <div className="mt-6 flex justify-end gap-2 border-t border-white/10 pt-4">
+              <button
+                type="button"
+                disabled={creating}
+                onClick={() => setCreateOpen(false)}
+                className="cursor-pointer rounded-full bg-white/10 px-4 py-2 text-xs font-semibold text-white ring-1 ring-white/15 hover:bg-white/15"
+              >
+                Annuler
+              </button>
+              <button
+                type="submit"
+                disabled={creating}
+                className="cursor-pointer rounded-full bg-gradient-to-r from-[#ff3d8b] via-fuchsia-500 to-cyan-400 px-5 py-2 text-xs font-black text-zinc-950 shadow hover:brightness-110 disabled:opacity-50"
+              >
+                {creating ? "Création..." : "Créer la carte Iconique"}
+              </button>
+            </div>
+          </form>
         )}
       </dialog>
     </div>

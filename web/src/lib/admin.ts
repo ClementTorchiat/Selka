@@ -199,7 +199,13 @@ export async function getAdminCardsList(): Promise<AdminCardDTO[]> {
 
   return rows
     .map(({ card, idol, group, comeback }) => {
-      const fullPath = path.join(PUBLIC_CARDS_DIR, `${card.imageKey}.webp`);
+      const customMediaRel =
+        card.mediaUrl && card.mediaUrl.startsWith("/cards/")
+          ? card.mediaUrl.replace(/^\/cards\//, "")
+          : null;
+      const fullPath = customMediaRel
+        ? path.join(PUBLIC_CARDS_DIR, customMediaRel)
+        : path.join(PUBLIC_CARDS_DIR, `${card.imageKey}.webp`);
       const hasPublishedWebp = fs.existsSync(fullPath);
       const publishedSizeKb = hasPublishedWebp
         ? Math.round((fs.statSync(fullPath).size / 1024) * 10) / 10
@@ -222,7 +228,14 @@ export async function getAdminCardsList(): Promise<AdminCardDTO[]> {
         scoreTotal: card.scoreTotal,
         scoreSnapshot: card.scoreSnapshot,
         imageKey: card.imageKey,
-        eveilTitle: card.eveilTitle,
+        mediaType: card.mediaType,
+        mediaUrl: card.mediaUrl,
+        posterUrl: card.posterUrl,
+        iconicTitle: card.iconicTitle,
+        iconicCategory: card.iconicCategory,
+        iconicDescription: card.iconicDescription,
+        customDesignKey: card.customDesignKey,
+        customDesignConfig: card.customDesignConfig,
         quantity: 1,
         wishlisted: false,
         isActive: card.isActive,

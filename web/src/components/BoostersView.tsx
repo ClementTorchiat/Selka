@@ -90,7 +90,7 @@ export function BoostersView({
       data.user?.renaissanceLevel ?? 0,
       CARDS_PER_BOOSTER,
       weights,
-      data.user?.eveilMultiplier ?? 1
+      data.user?.iconicMultiplier ?? 1
     );
   }, [packCards, data.user]);
 
@@ -101,10 +101,10 @@ export function BoostersView({
         (c) => c.groupSlug === "le-sserafim" && c.stageName === "Chaewon"
       ),
       data.cards.find(
-        (c) => c.groupSlug === "blackpink" && c.stageName === "Lisa" && c.rarity !== "eveil"
+        (c) => c.groupSlug === "blackpink" && c.stageName === "Lisa" && c.rarity !== "iconic"
       ),
       data.cards.find(
-        (c) => c.groupSlug === "aespa" && c.stageName === "Karina" && c.rarity !== "eveil"
+        (c) => c.groupSlug === "aespa" && c.stageName === "Karina" && c.rarity !== "iconic"
       ),
     ].filter((c): c is CatalogCardDTO => Boolean(c));
     return picks.length === 3 ? picks : data.cards.slice(0, 3);
@@ -221,10 +221,10 @@ export function BoostersView({
               </button>
 
               <Link
-                href="/collection"
+                href="/wiki"
                 className="rounded-full border border-white/15 bg-white/[0.04] px-5 py-3 text-sm font-semibold text-zinc-100 transition hover:bg-white/10"
               >
-                Explorer le catalogue
+                Explorer le Wiki
               </Link>
             </div>
           </div>
@@ -299,7 +299,7 @@ export function BoostersView({
             Renaissance {data.user?.renaissanceLevel ?? 0}
           </strong>
           <span className="text-zinc-400">
-            · Éveil ×{data.user?.eveilMultiplier ?? 1}
+            · Iconique ×{data.user?.iconicMultiplier ?? 1}
           </span>
         </Link>
 
@@ -435,9 +435,9 @@ export function BoostersView({
               </div>
               <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-3">
                 <p className="font-mono text-base font-black text-[#ff3d8b]">
-                  ×{data.user?.eveilMultiplier ?? 1}
+                  ×{data.user?.iconicMultiplier ?? 1}
                 </p>
-                <p className="text-[11px] text-zinc-400">bonus drop Éveil</p>
+                <p className="text-[11px] text-zinc-400">bonus drop Iconique</p>
               </div>
               <div className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-3">
                 <p className="font-mono text-base font-black text-amber-300">
@@ -450,11 +450,11 @@ export function BoostersView({
             </div>
 
             <Link
-              href="/collection"
+              href="/wiki"
               className="mt-3.5 flex w-full items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] py-2.5 text-xs font-semibold text-white transition hover:bg-white/10"
             >
               <Layers className="h-3.5 w-3.5 text-pink-300" />
-              Voir les {packCards.length} photocards
+              Voir les {packCards.length} photocards (Wiki)
             </Link>
 
             {/* Wishlist Callout inside selected pack */}
@@ -477,7 +477,7 @@ export function BoostersView({
                   epic: "bg-violet-400",
                   legendary: "bg-amber-400",
                   mythic: "bg-[#ff3d8b]",
-                  eveil: "bg-gradient-to-r from-amber-300 via-pink-400 to-cyan-300",
+                  iconic: "bg-gradient-to-r from-amber-300 via-pink-400 to-cyan-300",
                 };
                 return (
                   <div

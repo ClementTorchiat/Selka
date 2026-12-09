@@ -26,7 +26,7 @@ interface PublicBinderViewProps {
     totalStandardCards: number;
     completionPercent: number;
     ownedMythicCount: number;
-    ownedEveilCount: number;
+    ownedIconicCount: number;
     totalOwnedCopies: number;
   };
   isOwnProfile: boolean;
@@ -189,9 +189,9 @@ export function PublicBinderView({
               </div>
               <div>
                 <p className="font-mono text-base font-black text-cyan-300">
-                  {ownerStats.ownedEveilCount}
+                  {ownerStats.ownedIconicCount}
                 </p>
-                <p className="text-[10px] text-zinc-400">Éveil</p>
+                <p className="text-[10px] text-zinc-400">Iconiques</p>
               </div>
               <div>
                 <p className="font-mono text-base font-black text-white">

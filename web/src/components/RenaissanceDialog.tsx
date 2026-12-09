@@ -2,13 +2,13 @@
 
 import { useEffect, useId, useRef } from "react";
 import { AlertTriangle, Sparkles, X } from "lucide-react";
-import { getEveilMultiplier } from "@/lib/game";
+import { getIconicMultiplier } from "@/lib/game";
 
 interface RenaissanceDialogProps {
   open: boolean;
   currentLevel: number;
   ownedStandardUnique: number;
-  ownedEveilUnique: number;
+  ownedIconicUnique: number;
   isDevBypass: boolean;
   submitting: boolean;
   onClose: () => void;
@@ -19,7 +19,7 @@ export function RenaissanceDialog({
   open,
   currentLevel,
   ownedStandardUnique,
-  ownedEveilUnique,
+  ownedIconicUnique,
   isDevBypass,
   submitting,
   onClose,
@@ -72,8 +72,8 @@ export function RenaissanceDialog({
   }, []);
 
   const nextLevel = currentLevel + 1;
-  const currentMult = getEveilMultiplier(currentLevel);
-  const nextMult = getEveilMultiplier(nextLevel);
+  const currentMult = getIconicMultiplier(currentLevel);
+  const nextMult = getIconicMultiplier(nextLevel);
 
   const handleClose = () => {
     const dialog = dialogRef.current;
@@ -145,12 +145,12 @@ export function RenaissanceDialog({
               <p className="font-semibold">Conservé & Récompenses :</p>
               <ul className="mt-1 space-y-0.5 text-emerald-100/85">
                 <li>
-                  • Toutes tes cartes <strong>Éveil</strong> ({ownedEveilUnique}{" "}
-                  conservée{ownedEveilUnique > 1 ? "s" : ""}) et cosmétiques de
+                  • Toutes tes cartes <strong>Iconiques</strong> ({ownedIconicUnique}{" "}
+                  conservée{ownedIconicUnique > 1 ? "s" : ""}) et cosmétiques de
                   binder
                 </li>
                 <li>
-                  • Multiplicateur permanent de drop Éveil :{" "}
+                  • Multiplicateur permanent de drop Iconique :{" "}
                   <strong>
                     ×{currentMult} → ×{nextMult}
                   </strong>

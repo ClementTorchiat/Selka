@@ -13,7 +13,7 @@ export async function ensureSchemaInitialized(): Promise<void> {
 
   await db.execute(sql`
     DO $$ BEGIN
-      CREATE TYPE rarity AS ENUM ('common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'eveil');
+      CREATE TYPE rarity AS ENUM ('common', 'uncommon', 'rare', 'epic', 'legendary', 'mythic', 'iconic');
     EXCEPTION WHEN duplicate_object THEN NULL;
     END $$;
   `);
@@ -75,8 +75,15 @@ export async function ensureSchemaInitialized(): Promise<void> {
       score_total REAL NOT NULL DEFAULT 0,
       score_snapshot JSONB,
       image_key TEXT NOT NULL,
+      media_type TEXT NOT NULL DEFAULT 'webp',
+      media_url TEXT,
+      poster_url TEXT,
       is_active BOOLEAN NOT NULL DEFAULT TRUE,
-      eveil_title TEXT
+      iconic_title TEXT,
+      iconic_category TEXT,
+      iconic_description TEXT,
+      custom_design_key TEXT,
+      custom_design_config JSONB
     );
   `);
   await db.execute(sql`

@@ -7,18 +7,28 @@ import { ensureSchemaInitialized } from "@/db/bootstrap";
 import { cards } from "@/db/schema";
 import {
   ASSETS_DIR,
+  PUBLIC_CARDS_DIR,
   findRawAssetPath,
   isSafeImageKey,
   requireAdminSession,
   runPillowPublishOne,
 } from "@/lib/admin";
+import type { CardMediaType } from "@/lib/iconic-designs";
 
-const MAX_UPLOAD_BYTES = 15 * 1024 * 1024; // 15 MB
+const MAX_UPLOAD_BYTES = 35 * 1024 * 1024; // 35 MB (supports HD MP4/WebM & GIF)
 const ALLOWED_MIME_TO_EXT: Record<string, string> = {
   "image/jpeg": ".jpg",
   "image/jpg": ".jpg",
   "image/png": ".png",
   "image/webp": ".webp",
+};
+const ALLOWED_ANIMATED_MIME: Record<
+  string,
+  { ext: string; mediaType: CardMediaType }
+> = {
+  "image/gif": { ext: ".gif", mediaType: "gif" },
+  "video/mp4": { ext: ".mp4", mediaType: "video" },
+  "video/webm": { ext: ".webm", mediaType: "video" },
 };
 
 function isAllowedDbkpopUrl(rawUrl: string): boolean {
@@ -100,14 +110,47 @@ export async function POST(
     }
     if (file.size === 0 || file.size > MAX_UPLOAD_BYTES) {
       return NextResponse.json(
-        { error: "Image vide ou supérieure à 15 Mo." },
+        { error: "Fichier vide ou supérieur à 35 Mo." },
         { status: 400 }
       );
     }
-    const mappedExt = ALLOWED_MIME_TO_EXT[file.type.toLowerCase()];
+    const mime = file.type.toLowerCase();
+    const animatedSpec = ALLOWED_ANIMATED_MIME[mime];
+    if (animatedSpec) {
+      const animBuf = Buffer.from(await file.arrayBuffer());
+      const pubDest = path.join(
+        PUBLIC_CARDS_DIR,
+        `${cardRow.imageKey}${animatedSpec.ext}`
+      );
+      fs.mkdirSync(path.dirname(pubDest), { recursive: true });
+      fs.writeFileSync(pubDest, animBuf);
+      const mediaUrl = `/cards/${cardRow.imageKey}${animatedSpec.ext}`;
+      await db
+        .update(cards)
+        .set({
+          isActive: true,
+          mediaType: animatedSpec.mediaType,
+          mediaUrl,
+        })
+        .where(eq(cards.id, cardRow.id));
+
+      return NextResponse.json({
+        ok: true,
+        imageKey: cardRow.imageKey,
+        mediaType: animatedSpec.mediaType,
+        mediaUrl,
+        fullSizeKb: Math.round((animBuf.length / 1024) * 10) / 10,
+        version: Date.now(),
+      });
+    }
+
+    const mappedExt = ALLOWED_MIME_TO_EXT[mime];
     if (!mappedExt) {
       return NextResponse.json(
-        { error: "Format non supporté (JPG, PNG ou WebP uniquement)." },
+        {
+          error:
+            "Format non supporté (JPG, PNG, WebP, GIF animé, MP4 ou WebM uniquement).",
+        },
         { status: 400 }
       );
     }
@@ -164,7 +207,11 @@ export async function POST(
   // Ensure card is active once a visual is published
   await db
     .update(cards)
-    .set({ isActive: true })
+    .set({
+      isActive: true,
+      mediaType: "webp",
+      mediaUrl: `/cards/${cardRow.imageKey}.webp`,
+    })
     .where(eq(cards.id, cardRow.id));
 
   return NextResponse.json({

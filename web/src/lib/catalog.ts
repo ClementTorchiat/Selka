@@ -18,7 +18,7 @@ import {
   RENAISSANCE_THRESHOLD_PCT,
   computeBoosterCharges,
   computeMasteryMilestone,
-  getEveilMultiplier,
+  getIconicMultiplier,
 } from "./game";
 
 export interface PlayerDashboardData {
@@ -28,7 +28,7 @@ export interface PlayerDashboardData {
     username: string | null;
     image: string | null;
     renaissanceLevel: number;
-    eveilMultiplier: number;
+    iconicMultiplier: number;
     ultGroupId: number | null;
     boosterCharges: number;
     maxBoosterCharges: number;
@@ -37,8 +37,8 @@ export interface PlayerDashboardData {
   stats: {
     totalStandardCards: number;
     ownedStandardUnique: number;
-    ownedEveilUnique: number;
-    totalEveilCards: number;
+    ownedIconicUnique: number;
+    totalIconicCards: number;
     totalOwnedCopies: number;
     completionPercent: number;
     renaissanceThresholdPercent: number;
@@ -91,7 +91,7 @@ export async function getDashboardData(
         username: userRow.username,
         image: userRow.avatarUrl || userRow.image,
         renaissanceLevel: userRow.renaissanceLevel,
-        eveilMultiplier: getEveilMultiplier(userRow.renaissanceLevel),
+        iconicMultiplier: getIconicMultiplier(userRow.renaissanceLevel),
         ultGroupId: userRow.ultGroupId,
         boosterCharges: chargeInfo.charges,
         maxBoosterCharges: MAX_BOOSTER_CHARGES,
@@ -134,13 +134,20 @@ export async function getDashboardData(
       scoreTotal: card.scoreTotal,
       scoreSnapshot: card.scoreSnapshot,
       imageKey: card.imageKey,
-      eveilTitle: card.eveilTitle,
+      mediaType: card.mediaType,
+      mediaUrl: card.mediaUrl,
+      posterUrl: card.posterUrl,
+      iconicTitle: card.iconicTitle,
+      iconicCategory: card.iconicCategory,
+      iconicDescription: card.iconicDescription,
+      customDesignKey: card.customDesignKey,
+      customDesignConfig: card.customDesignConfig,
       quantity: ownedMap.get(card.id) ?? 0,
       wishlisted: wishlistSet.has(card.id),
     }))
     .sort((a, b) => {
-      if (a.rarity === "eveil" && b.rarity !== "eveil") return -1;
-      if (b.rarity === "eveil" && a.rarity !== "eveil") return 1;
+      if (a.rarity === "iconic" && b.rarity !== "iconic") return -1;
+      if (b.rarity === "iconic" && a.rarity !== "iconic") return 1;
       return b.scoreTotal - a.scoreTotal;
     })
     .map((card, index) => ({
@@ -164,15 +171,15 @@ export async function getDashboardData(
 
   let totalStandardCards = 0;
   let ownedStandardUnique = 0;
-  let totalEveilCards = 0;
-  let ownedEveilUnique = 0;
+  let totalIconicCards = 0;
+  let ownedIconicUnique = 0;
   let totalOwnedCopies = 0;
 
   for (const c of catalogCards) {
     totalOwnedCopies += c.quantity;
-    if (c.rarity === "eveil") {
-      totalEveilCards += 1;
-      if (c.quantity > 0) ownedEveilUnique += 1;
+    if (c.rarity === "iconic") {
+      totalIconicCards += 1;
+      if (c.quantity > 0) ownedIconicUnique += 1;
       continue;
     }
 
@@ -236,8 +243,8 @@ export async function getDashboardData(
     stats: {
       totalStandardCards,
       ownedStandardUnique,
-      ownedEveilUnique,
-      totalEveilCards,
+      ownedIconicUnique,
+      totalIconicCards,
       totalOwnedCopies,
       completionPercent,
       renaissanceThresholdPercent: RENAISSANCE_THRESHOLD_PCT,

@@ -11,7 +11,7 @@ import {
 } from "@/db/schema";
 import { auth, isDevAuthEnabled } from "@/lib/auth";
 import {
-  getEveilMultiplier,
+  getIconicMultiplier,
   MAX_BOOSTER_CHARGES,
   RENAISSANCE_THRESHOLD_PCT,
 } from "@/lib/game";
@@ -37,7 +37,7 @@ export async function POST(request: Request) {
   const standardCards = await db
     .select({ id: cards.id })
     .from(cards)
-    .where(and(eq(cards.isActive, true), ne(cards.rarity, "eveil")));
+    .where(and(eq(cards.isActive, true), ne(cards.rarity, "iconic")));
   const standardIds = standardCards.map((c) => c.id);
 
   const ownedStandard =
@@ -70,25 +70,25 @@ export async function POST(request: Request) {
   }
 
   // Exact GDD Section 8.2 Transaction Renaissance:
-  // 1. Delete all user_cards where cards.rarity != 'eveil'
-  // 2. Clean associated binder_slots for non-eveil cards (keep Éveil slots intact!)
+  // 1. Delete all user_cards where cards.rarity != 'iconic'
+  // 2. Clean associated binder_slots for non-iconic cards (keep Iconique slots intact!)
   // 3. Cancel any pending trades involving this user
   // 4. Increment renaissance_level & refill starter booster charges
   const result = await db.transaction(async (tx) => {
-    const nonEveilCardRows = await tx
+    const nonIconicCardRows = await tx
       .select({ id: cards.id })
       .from(cards)
-      .where(ne(cards.rarity, "eveil"));
-    const nonEveilIds = nonEveilCardRows.map((r) => r.id);
+      .where(ne(cards.rarity, "iconic"));
+    const nonIconicIds = nonIconicCardRows.map((r) => r.id);
 
     let removedCardsCount = 0;
-    if (nonEveilIds.length > 0) {
+    if (nonIconicIds.length > 0) {
       const deletedCards = await tx
         .delete(userCards)
         .where(
           and(
             eq(userCards.userId, userId),
-            inArray(userCards.cardId, nonEveilIds)
+            inArray(userCards.cardId, nonIconicIds)
           )
         )
         .returning({ cardId: userCards.cardId });
@@ -99,7 +99,7 @@ export async function POST(request: Request) {
         .where(
           and(
             eq(binderSlots.userId, userId),
-            inArray(binderSlots.cardId, nonEveilIds)
+            inArray(binderSlots.cardId, nonIconicIds)
           )
         );
     }
@@ -125,17 +125,17 @@ export async function POST(request: Request) {
       .where(eq(users.id, userId))
       .returning({ renaissanceLevel: users.renaissanceLevel });
 
-    const preservedEveil = await tx
+    const preservedIconic = await tx
       .select({ cardId: userCards.cardId })
       .from(userCards)
       .innerJoin(cards, eq(userCards.cardId, cards.id))
-      .where(and(eq(userCards.userId, userId), eq(cards.rarity, "eveil")));
+      .where(and(eq(userCards.userId, userId), eq(cards.rarity, "iconic")));
 
     return {
       renaissanceLevel: updatedUser.renaissanceLevel,
-      eveilMultiplier: getEveilMultiplier(updatedUser.renaissanceLevel),
+      iconicMultiplier: getIconicMultiplier(updatedUser.renaissanceLevel),
       removedStandardUnique: removedCardsCount,
-      preservedEveilUnique: preservedEveil.length,
+      preservedIconicUnique: preservedIconic.length,
     };
   });
 

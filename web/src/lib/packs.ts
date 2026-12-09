@@ -105,7 +105,7 @@ export const BOOSTER_PACKS: BoosterPackMeta[] = [
     hangul: "올킬",
     tagline: "Tout le catalogue V1",
     description:
-      "Tous les 33 groupes, 82 comebacks et les 16 cartes Éveil éditoriales.",
+      "Tous les 33 groupes, 82 comebacks et les cartes Iconiques sur-mesure.",
     foilClass: "pack-foil-allkill",
     accentHex: "#ff3d8b",
     groupSlugs: null,
@@ -186,14 +186,14 @@ export function getPackRarityChances(
   renaissanceLevel: number,
   cardsPerBooster: number,
   baseWeights: Record<string, number>,
-  eveilMultiplier: number
+  iconicMultiplier: number
 ): Array<{ rarity: string; chancePerBoosterPct: number }> {
   const present = new Set(packCards.map((c) => c.rarity));
-  const keys = ["rare", "epic", "legendary", "mythic", "eveil"];
+  const keys = ["rare", "epic", "legendary", "mythic", "iconic"];
   const allPresent = Array.from(present);
   const totalWeight = allPresent.reduce((sum, r) => {
     const w = baseWeights[r] ?? 0;
-    return sum + (r === "eveil" ? w * eveilMultiplier : w);
+    return sum + (r === "iconic" ? w * iconicMultiplier : w);
   }, 0);
 
   if (totalWeight <= 0) return [];
@@ -203,7 +203,7 @@ export function getPackRarityChances(
     .filter((r) => present.has(r as CatalogCardDTO["rarity"]))
     .map((r) => {
       const w = baseWeights[r] ?? 0;
-      const singleP = (r === "eveil" ? w * eveilMultiplier : w) / totalWeight;
+      const singleP = (r === "iconic" ? w * iconicMultiplier : w) / totalWeight;
       const atLeastOne = 1 - Math.pow(1 - singleP, cardsPerBooster);
       return {
         rarity: r,

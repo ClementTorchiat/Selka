@@ -591,7 +591,7 @@ function TradeCardRow({
               <li key={i.id}>
                 • {i.card.groupName} — <strong>{i.card.stageName}</strong>{" "}
                 <span className="text-zinc-400">
-                  ({i.card.comebackTitle || "Éveil"})
+                  ({i.card.comebackTitle || i.card.iconicTitle || "Iconique"})
                 </span>
               </li>
             ))}
@@ -606,7 +606,7 @@ function TradeCardRow({
               <li key={i.id}>
                 • {i.card.groupName} — <strong>{i.card.stageName}</strong>{" "}
                 <span className="text-zinc-400">
-                  ({i.card.comebackTitle || "Éveil"})
+                  ({i.card.comebackTitle || i.card.iconicTitle || "Iconique"})
                 </span>
               </li>
             ))}

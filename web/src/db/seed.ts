@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { and, eq, isNull, ne, notInArray } from "drizzle-orm";
+import { and, eq, ne, notInArray } from "drizzle-orm";
 import { ensureSchemaInitialized } from "./bootstrap";
 import { closeDb, getDb } from "./index";
 import {
@@ -83,24 +83,8 @@ const GROUP_ACCENTS: Record<string, string> = {
   rescene: "#c084fc",
 };
 
-const EVEIL_SEED_CARDS = [
-  { groupSlug: "blackpink", stageName: "Lisa", eveilTitle: "Lalisa Encore — Signed Polaroid", imageKey: "eveil/blackpink-lisa-encore" },
-  { groupSlug: "blackpink", stageName: "Jennie", eveilTitle: "Hall of Fame — Editorial Edition", imageKey: "eveil/blackpink-jennie-solo" },
-  { groupSlug: "bts", stageName: "Jungkook", eveilTitle: "MAMA Daesang — Seven Encore", imageKey: "eveil/bts-jungkook-daesang" },
-  { groupSlug: "bts", stageName: "V", eveilTitle: "Layover — Signed Polaroid", imageKey: "eveil/bts-v-encore" },
-  { groupSlug: "twice", stageName: "Nayeon", eveilTitle: "Ready To Be — Stadium Encore", imageKey: "eveil/twice-nayeon-encore" },
-  { groupSlug: "twice", stageName: "Sana", eveilTitle: "Hall of Fame — Masterpiece", imageKey: "eveil/twice-sana-daesang" },
-  { groupSlug: "stray-kids", stageName: "Felix", eveilTitle: "Dome Tour — Encore Edition", imageKey: "eveil/stray-kids-felix-encore" },
-  { groupSlug: "stray-kids", stageName: "Hyunjin", eveilTitle: "MAMA Stage — Hall of Fame", imageKey: "eveil/stray-kids-hyunjin-daesang" },
-  { groupSlug: "aespa", stageName: "Karina", eveilTitle: "MMA Daesang — Supernova Encore", imageKey: "eveil/aespa-karina-daesang" },
-  { groupSlug: "le-sserafim", stageName: "Chaewon", eveilTitle: "Coachella — Signed Polaroid", imageKey: "eveil/le-sserafim-chaewon-encore" },
-  { groupSlug: "newjeans", stageName: "Hanni", eveilTitle: "MMA Daesang — Hall of Fame", imageKey: "eveil/newjeans-hanni-daesang" },
-  { groupSlug: "ive", stageName: "Wonyoung", eveilTitle: "MAMA Daesang — Encore Edition", imageKey: "eveil/ive-wonyoung-daesang" },
-  { groupSlug: "itzy", stageName: "Yeji", eveilTitle: "World Tour — Encore Polaroid", imageKey: "eveil/itzy-yeji-encore" },
-  { groupSlug: "gi-dle", stageName: "Soyeon", eveilTitle: "MMA Daesang — Producer Hall of Fame", imageKey: "eveil/gi-dle-soyeon-daesang" },
-  { groupSlug: "red-velvet", stageName: "Seulgi", eveilTitle: "28 Reasons — Encore Edition", imageKey: "eveil/red-velvet-seulgi-encore" },
-  { groupSlug: "shinee", stageName: "Taemin", eveilTitle: "Legend — Hall of Fame", imageKey: "eveil/shinee-taemin-hall-of-fame" },
-];
+// Les cartes Iconiques sont 100 % réalisées sur-mesure à la main (images, GIFs,
+// vidéos, designs uniques) via /admin et ne sont PAS générées par ce script de seed.
 
 function slugify(value: string): string {
   return value
@@ -292,55 +276,14 @@ async function seed() {
       .set({ isActive: false })
       .where(
         and(
-          ne(cards.rarity, "eveil"),
+          ne(cards.rarity, "iconic"),
           notInArray(cards.id, activeStandardCardIds)
         )
       );
   }
 
-  let seededEveil = 0;
-  for (const ev of EVEIL_SEED_CARDS) {
-    const idolId = idolIdByKey.get(`${ev.groupSlug}::${ev.stageName}`);
-    if (!idolId) continue;
-
-    const [existing] = await db
-      .select()
-      .from(cards)
-      .where(
-        and(
-          eq(cards.idolId, idolId),
-          isNull(cards.comebackId),
-          eq(cards.rarity, "eveil")
-        )
-      )
-      .limit(1);
-
-    if (existing) {
-      await db
-        .update(cards)
-        .set({
-          imageKey: ev.imageKey,
-          eveilTitle: ev.eveilTitle,
-          isActive: true,
-        })
-        .where(eq(cards.id, existing.id));
-    } else {
-      await db.insert(cards).values({
-        idolId,
-        comebackId: null,
-        rarity: "eveil",
-        scoreTotal: 100,
-        scoreSnapshot: null,
-        imageKey: ev.imageKey,
-        eveilTitle: ev.eveilTitle,
-        isActive: true,
-      });
-    }
-    seededEveil += 1;
-  }
-
   console.log(
-    `[Selka Seed] OK — ${catalogData.groups.length} groupes, ${seededStandard} cartes standards + ${seededEveil} cartes Éveil.`
+    `[Selka Seed] OK — ${catalogData.groups.length} groupes, ${seededStandard} cartes standards (cartes Iconiques gérées manuellement sur-mesure).`
   );
 }
 

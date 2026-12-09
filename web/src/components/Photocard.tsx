@@ -1,13 +1,19 @@
 "use client";
 
-import { useState, type MouseEvent } from "react";
-import { Heart } from "lucide-react";
+import { useState, type CSSProperties, type MouseEvent } from "react";
+import { Film, Heart } from "lucide-react";
 import { RARITY_META, type CatalogCardDTO } from "@/lib/game";
+import {
+  getIconicCategoryMeta,
+  resolveCardMedia,
+  resolveIconicDesign,
+} from "@/lib/iconic-designs";
 
 interface PhotocardProps {
   card: CatalogCardDTO;
   totalCatalogCount?: number;
   locked?: boolean;
+  mystery?: boolean;
   isNew?: boolean;
   size?: "thumb" | "full";
   onSelect?: (card: CatalogCardDTO) => void;
@@ -15,18 +21,38 @@ interface PhotocardProps {
   canWishlist?: boolean;
 }
 
+const MYSTERY_RARITY_TEXT: Record<CatalogCardDTO["rarity"], string> = {
+  common: "text-zinc-400",
+  uncommon: "text-emerald-400",
+  rare: "text-sky-400",
+  epic: "text-violet-400",
+  legendary: "text-amber-400",
+  mythic: "text-[#ff4d6d]",
+  iconic:
+    "bg-gradient-to-r from-amber-300 via-pink-400 to-cyan-300 bg-clip-text text-transparent",
+};
+
 export function Photocard({
   card,
   totalCatalogCount,
   locked = false,
+  mystery = false,
   isNew = false,
   size = "thumb",
   onSelect,
   onToggleWishlist,
   canWishlist = false,
 }: PhotocardProps) {
-  const [imgFailed, setImgFailed] = useState(false);
+  const [mediaFailed, setMediaFailed] = useState(false);
   const meta = RARITY_META[card.rarity];
+  const isIconic = card.rarity === "iconic";
+  const iconicDesign = isIconic
+    ? resolveIconicDesign(card.customDesignKey, card.customDesignConfig)
+    : null;
+  const iconicCategoryMeta = isIconic
+    ? getIconicCategoryMeta(card.iconicCategory)
+    : null;
+  const media = resolveCardMedia(card, size);
 
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
     if (!meta.isHolo || locked) return;
@@ -38,22 +64,61 @@ export function Photocard({
   };
 
   const initials = card.stageName.slice(0, 2).toUpperCase();
-  const imageSrc =
-    size === "full"
-      ? `/cards/${card.imageKey}.webp`
-      : `/cards/${card.imageKey}_thumb.webp`;
 
   const serialLabel =
     card.catalogNumber && totalCatalogCount
       ? `#${String(card.catalogNumber).padStart(3, "0")}/${totalCatalogCount}`
-      : card.rarity !== "eveil"
+      : !isIconic
         ? `S ${card.scoreTotal.toFixed(1)}`
-        : "ÉVEIL";
+        : iconicDesign?.badgeLabel || "ICONIQUE";
+
+  const frameClass = iconicDesign?.frameClass || meta.frameClass;
+  const iconicStyle = iconicDesign
+    ? ({
+        "--iconic-primary": iconicDesign.accentPrimary,
+        "--iconic-secondary": iconicDesign.accentSecondary,
+      } as CSSProperties)
+    : undefined;
+
+  if (mystery) {
+    const mysteryNum = `#${String(card.catalogNumber ?? card.id).padStart(4, "0")}`;
+    return (
+      <div
+        aria-label={`Carte mystère ${mysteryNum} — ${meta.label} (non obtenue)`}
+        className="photocard-mystery flex flex-col items-center justify-center p-4 text-center select-none"
+      >
+        {card.wishlisted && (
+          <span
+            title="Dans ta Wishlist"
+            className="absolute top-2.5 right-2.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#ff3d8b]/20 text-[#ff3d8b] ring-1 ring-[#ff3d8b]/40"
+          >
+            <Heart className="h-3 w-3 fill-current" />
+          </span>
+        )}
+        <span
+          aria-hidden="true"
+          className="text-5xl leading-none font-black text-zinc-600/80"
+        >
+          ?
+        </span>
+        <span className="mt-2.5 font-mono text-xs font-semibold tracking-wider text-zinc-500">
+          {mysteryNum}
+        </span>
+        <span
+          className={`mt-1 text-xs font-extrabold tracking-wide ${MYSTERY_RARITY_TEXT[card.rarity]}`}
+        >
+          {meta.label}
+        </span>
+      </div>
+    );
+  }
 
   return (
     <div
       onMouseMove={handleMouseMove}
-      className={`photocard group flex flex-col justify-between text-left ${meta.frameClass} ${
+      data-iconic-design={iconicDesign?.designKey}
+      style={iconicStyle}
+      className={`photocard group flex flex-col justify-between text-left ${frameClass} ${
         locked ? "opacity-55 saturate-35" : ""
       }`}
     >
@@ -65,18 +130,33 @@ export function Photocard({
         aria-label={`Inspecter ${card.stageName} — ${card.groupName} (${meta.label})`}
       />
 
-      {/* Full-bleed WebP 2:3 studio concept photo */}
-      {!imgFailed ? (
-        <img
-          src={imageSrc}
-          alt={`${card.stageName} (${card.groupName})`}
-          loading="lazy"
-          decoding="async"
-          onError={() => setImgFailed(true)}
-          className={`pointer-events-none absolute inset-0 block h-full w-full object-cover object-top ${
-            locked ? "brightness-70 contrast-90" : ""
-          }`}
-        />
+      {/* Full-bleed 2:3 media: supports HD WebP, animated GIF, or muted looping MP4/WebM video */}
+      {!mediaFailed ? (
+        media.mediaType === "video" ? (
+          <video
+            src={media.src}
+            poster={media.posterSrc ?? undefined}
+            autoPlay
+            loop
+            muted
+            playsInline
+            onError={() => setMediaFailed(true)}
+            className={`pointer-events-none absolute inset-0 block h-full w-full object-cover object-top ${
+              locked ? "brightness-70 contrast-90" : ""
+            }`}
+          />
+        ) : (
+          <img
+            src={media.src}
+            alt={`${card.stageName} (${card.groupName})`}
+            loading="lazy"
+            decoding="async"
+            onError={() => setMediaFailed(true)}
+            className={`pointer-events-none absolute inset-0 block h-full w-full object-cover object-top ${
+              locked ? "brightness-70 contrast-90" : ""
+            }`}
+          />
+        )
       ) : (
         <div
           aria-hidden="true"
@@ -95,7 +175,7 @@ export function Photocard({
       {meta.isHolo && !locked && (
         <div
           aria-hidden="true"
-          className={`holo-sheen ${card.rarity === "eveil" ? "eveil-sheen" : ""}`}
+          className={`holo-sheen ${isIconic ? "iconic-sheen" : ""}`}
         />
       )}
 
@@ -106,6 +186,12 @@ export function Photocard({
         </p>
 
         <div className="flex shrink-0 items-center gap-1">
+          {media.mediaType !== "webp" && (
+            <span className="inline-flex items-center gap-0.5 rounded-full bg-black/70 px-1.5 py-0.5 font-mono text-[8px] font-bold text-cyan-200 ring-1 ring-cyan-300/40">
+              {media.mediaType === "video" && <Film className="h-2.5 w-2.5" />}
+              {media.mediaType.toUpperCase()}
+            </span>
+          )}
           {isNew && (
             <span className="rounded-full bg-[#ff3d8b] px-1.5 py-0.5 text-[9px] font-black tracking-wide text-white shadow">
               NEW
@@ -133,8 +219,10 @@ export function Photocard({
               {card.groupName}
             </p>
             <p className="truncate text-[11px] font-medium text-zinc-200/90">
-              {card.rarity === "eveil"
-                ? card.eveilTitle || "Édition Éveil"
+              {isIconic
+                ? card.iconicTitle ||
+                  iconicCategoryMeta?.shortLabel ||
+                  "Édition Iconique"
                 : card.comebackTitle || "Archive"}
             </p>
           </div>

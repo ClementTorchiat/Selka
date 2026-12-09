@@ -17,6 +17,10 @@ import {
   type CatalogCardDTO,
 } from "@/lib/game";
 import type { BoosterPackMeta } from "@/lib/packs";
+import {
+  getIconicCategoryMeta,
+  resolveCardMedia,
+} from "@/lib/iconic-designs";
 import { CardDetailDialog } from "./CardDetailDialog";
 import { Photocard } from "./Photocard";
 
@@ -34,7 +38,7 @@ interface PackOpeningArenaProps {
     id: string;
     name: string;
     renaissanceLevel: number;
-    eveilMultiplier: number;
+    iconicMultiplier: number;
     boosterCharges: number;
     maxBoosterCharges: number;
     nextChargeAt: string | null;
@@ -46,7 +50,7 @@ interface PackOpeningArenaProps {
 type ArenaPhase = "sealed" | "tearing" | "deck" | "walkout" | "summary";
 
 function isWalkoutRarity(rarity: Rarity): boolean {
-  return rarity === "legendary" || rarity === "mythic" || rarity === "eveil";
+  return rarity === "legendary" || rarity === "mythic" || rarity === "iconic";
 }
 
 const WALKOUT_SPARKS = [
@@ -67,7 +71,7 @@ const WALKOUT_SPARKS = [
 ] as const;
 
 function getWalkoutPalette(rarity: Rarity) {
-  if (rarity === "eveil") {
+  if (rarity === "iconic") {
     return {
       ring: "#67e8f9",
       spark: "#fde047",
@@ -462,7 +466,7 @@ export function PackOpeningArena({
   // Dynamic arena glow matching pack or walkout rarity
   const arenaGlow =
     phase === "walkout" && currentPull
-      ? currentPull.card.rarity === "eveil"
+      ? currentPull.card.rarity === "iconic"
         ? "rgba(103, 232, 249, 0.34)"
         : currentPull.card.rarity === "mythic"
           ? "rgba(255, 61, 139, 0.38)"
@@ -546,7 +550,7 @@ export function PackOpeningArena({
             </span>
           </div>
           <span className="text-xs font-semibold text-zinc-200">
-            Éveil ×{user?.eveilMultiplier ?? 1}
+            Iconique ×{user?.iconicMultiplier ?? 1}
           </span>
         </div>
       </header>
@@ -733,7 +737,7 @@ export function PackOpeningArena({
               className="walkout-beam pointer-events-none absolute h-96 w-96 rounded-full blur-3xl"
               style={{
                 background:
-                  currentPull.card.rarity === "eveil"
+                  currentPull.card.rarity === "iconic"
                     ? "conic-gradient(from 0deg, rgba(253,224,71,0.55), rgba(255,61,139,0.55), rgba(103,232,249,0.6), rgba(253,224,71,0.55))"
                     : currentPull.card.rarity === "mythic"
                       ? "radial-gradient(circle, rgba(255,61,139,0.65), rgba(251,146,60,0.35), transparent 70%)"
@@ -750,7 +754,7 @@ export function PackOpeningArena({
                 <div className="h-1 w-full max-w-md overflow-clip rounded-full bg-white/10">
                   <div
                     className={`h-full rounded-full transition-all duration-[1800ms] ease-out ${
-                      currentPull.card.rarity === "eveil"
+                      currentPull.card.rarity === "iconic"
                         ? "bg-gradient-to-r from-amber-300 via-pink-400 to-cyan-300"
                         : currentPull.card.rarity === "mythic"
                           ? "bg-gradient-to-r from-[#ff3d8b] to-amber-300"
@@ -779,7 +783,7 @@ export function PackOpeningArena({
                     <p
                       key={`w1-${cardIndex}`}
                       className={`walkout-rarity-stamp text-3xl font-black uppercase sm:text-4xl ${
-                        currentPull.card.rarity === "eveil"
+                        currentPull.card.rarity === "iconic"
                           ? "bg-gradient-to-r from-amber-200 via-pink-300 to-cyan-200 bg-clip-text text-transparent"
                           : currentPull.card.rarity === "mythic"
                             ? "bg-gradient-to-r from-[#ff3d8b] via-rose-300 to-amber-300 bg-clip-text text-transparent"
@@ -789,8 +793,9 @@ export function PackOpeningArena({
                       {RARITY_META[currentPull.card.rarity].label}
                     </p>
                     <p className="walkout-subtitle-fade mt-2 min-h-[1.25rem] text-xs font-medium text-zinc-300">
-                      {currentPull.card.rarity === "eveil"
-                        ? "Édition spéciale Hall of Fame"
+                      {currentPull.card.rarity === "iconic"
+                        ? getIconicCategoryMeta(currentPull.card.iconicCategory)
+                            ?.label || "Édition sur-mesure · Moment culte"
                         : currentPull.card.rarity === "mythic"
                           ? "Top 3 % du catalogue V1"
                           : "Palier d'élite · Top 15 %"}
@@ -836,9 +841,9 @@ export function PackOpeningArena({
                         key={`w2e-${cardIndex}`}
                         className="walkout-curtain-wipe-delayed min-h-[1.75rem] text-lg font-bold text-zinc-100"
                       >
-                        {currentPull.card.rarity === "eveil"
-                          ? currentPull.card.eveilTitle ||
-                            "Édition Hall of Fame"
+                        {currentPull.card.rarity === "iconic"
+                          ? currentPull.card.iconicTitle ||
+                            "Moment Iconique sur-mesure"
                           : `Era · ${currentPull.card.comebackTitle}`}
                       </p>
                     </div>
@@ -861,12 +866,12 @@ export function PackOpeningArena({
                     03 · INDICE PUBLIC
                   </p>
                   {walkoutStep >= 3 ? (
-                    currentPull.card.rarity === "eveil" ? (
+                    currentPull.card.rarity === "iconic" ? (
                       <div>
                         <p className="font-mono text-xl font-black tracking-wider text-cyan-200">
                           <TypewriterText
                             key={`w3e-${cardIndex}`}
-                            text="★ HORS FORMULE"
+                            text="★ ÉDITION ICONIQUE"
                             speedMs={72}
                             caretClassName="text-cyan-200"
                           />
@@ -874,7 +879,12 @@ export function PackOpeningArena({
                         <p className="mt-2 min-h-[1.25rem] text-xs text-zinc-300">
                           <TypewriterText
                             key={`w3esub-${cardIndex}`}
-                            text="Conservée après Renaissance"
+                            text={
+                              currentPull.card.mediaType &&
+                              currentPull.card.mediaType !== "webp"
+                                ? `Format ${currentPull.card.mediaType.toUpperCase()} · Design unique`
+                                : "Design unique · Conservée après Renaissance"
+                            }
                             delayMs={1050}
                             speedMs={40}
                             caretClassName="text-zinc-300"
@@ -1081,7 +1091,7 @@ export function PackOpeningArena({
                 <>
                   <p className="text-xs font-bold tracking-wider text-pink-300 uppercase">
                     {RARITY_META[currentPull.card.rarity].label}
-                    {currentPull.card.rarity !== "eveil"
+                    {currentPull.card.rarity !== "iconic"
                       ? ` · S ${currentPull.card.scoreTotal.toFixed(1)}`
                       : ""}
                   </p>
@@ -1104,6 +1114,7 @@ export function PackOpeningArena({
                 {pulls.map((p, idx) => {
                   const isRevealed = revealedSet.has(idx);
                   const isCurrent = idx === cardIndex;
+                  const thumbMedia = resolveCardMedia(p.card, "thumb");
                   return (
                     <div
                       key={idx}
@@ -1113,13 +1124,24 @@ export function PackOpeningArena({
                           : "border-white/15"
                       } bg-[#171524]`}
                     >
-                      {isRevealed && (
-                        <img
-                          src={`/cards/${p.card.imageKey}_thumb.webp`}
-                          alt={p.card.stageName}
-                          className="block h-full w-full object-cover object-top"
-                        />
-                      )}
+                      {isRevealed &&
+                        (thumbMedia.mediaType === "video" ? (
+                          <video
+                            src={thumbMedia.src}
+                            poster={thumbMedia.posterSrc ?? undefined}
+                            autoPlay
+                            loop
+                            muted
+                            playsInline
+                            className="block h-full w-full object-cover object-top"
+                          />
+                        ) : (
+                          <img
+                            src={thumbMedia.src}
+                            alt={p.card.stageName}
+                            className="block h-full w-full object-cover object-top"
+                          />
+                        ))}
                     </div>
                   );
                 })}

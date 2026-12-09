@@ -1,8 +1,12 @@
+import { asc, eq } from "drizzle-orm";
 import { headers } from "next/headers";
 import Link from "next/link";
 import { ShieldAlert } from "lucide-react";
 import { AdminDashboard } from "@/components/AdminDashboard";
 import { AppShell } from "@/components/AppShell";
+import { getDb } from "@/db";
+import { ensureSchemaInitialized } from "@/db/bootstrap";
+import { groups, idols } from "@/db/schema";
 import { checkIsAdminUserId, getAdminCardsList } from "@/lib/admin";
 import { auth } from "@/lib/auth";
 
@@ -39,10 +43,25 @@ export default async function AdminPage() {
     );
   }
 
-  const cards = await getAdminCardsList();
+  await ensureSchemaInitialized();
+  const db = getDb();
+  const [cards, idolOptions] = await Promise.all([
+    getAdminCardsList(),
+    db
+      .select({
+        id: idols.id,
+        stageName: idols.stageName,
+        groupId: groups.id,
+        groupName: groups.name,
+        groupSlug: groups.slug,
+      })
+      .from(idols)
+      .innerJoin(groups, eq(idols.groupId, groups.id))
+      .orderBy(asc(groups.name), asc(idols.stageName)),
+  ]);
   return (
     <AppShell>
-      <AdminDashboard initialCards={cards} />
+      <AdminDashboard initialCards={cards} idolOptions={idolOptions} />
     </AppShell>
   );
 }

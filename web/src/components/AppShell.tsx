@@ -21,7 +21,7 @@ export async function AppShell({ children }: { children: ReactNode }) {
         name: dashboard.user.name,
         username: dashboard.user.username,
         renaissanceLevel: dashboard.user.renaissanceLevel,
-        eveilMultiplier: dashboard.user.eveilMultiplier,
+        iconicMultiplier: dashboard.user.iconicMultiplier,
         boosterCharges: dashboard.user.boosterCharges,
         maxBoosterCharges: dashboard.user.maxBoosterCharges,
       }

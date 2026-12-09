@@ -39,25 +39,8 @@ from selka_pipeline.config import (
 
 DEFAULT_ASSETS_DIR = REPO_ROOT / "assets"
 
-# GDD Section 3.3: 15-25 editorial Éveil cards at V1 launch
-EVEIL_CARDS = [
-    {"group_slug": "blackpink", "group_name": "BLACKPINK", "stage_name": "Lisa", "image_key": "eveil/blackpink-lisa-encore", "query_hint": "lalisa"},
-    {"group_slug": "blackpink", "group_name": "BLACKPINK", "stage_name": "Jennie", "image_key": "eveil/blackpink-jennie-solo", "query_hint": "calvin-klein"},
-    {"group_slug": "bts", "group_name": "BTS", "stage_name": "Jungkook", "image_key": "eveil/bts-jungkook-daesang", "query_hint": "seven"},
-    {"group_slug": "bts", "group_name": "BTS", "stage_name": "V", "image_key": "eveil/bts-v-encore", "query_hint": "layover"},
-    {"group_slug": "twice", "group_name": "TWICE", "stage_name": "Nayeon", "image_key": "eveil/twice-nayeon-encore", "query_hint": "nayeon"},
-    {"group_slug": "twice", "group_name": "TWICE", "stage_name": "Sana", "image_key": "eveil/twice-sana-daesang", "query_hint": "misamo"},
-    {"group_slug": "stray-kids", "group_name": "Stray Kids", "stage_name": "Felix", "image_key": "eveil/stray-kids-felix-encore", "query_hint": "felix"},
-    {"group_slug": "stray-kids", "group_name": "Stray Kids", "stage_name": "Hyunjin", "image_key": "eveil/stray-kids-hyunjin-daesang", "query_hint": "hyunjin"},
-    {"group_slug": "aespa", "group_name": "aespa", "stage_name": "Karina", "image_key": "eveil/aespa-karina-daesang", "query_hint": "karina"},
-    {"group_slug": "le-sserafim", "group_name": "LE SSERAFIM", "stage_name": "Chaewon", "image_key": "eveil/le-sserafim-chaewon-encore", "query_hint": "chaewon"},
-    {"group_slug": "newjeans", "group_name": "NewJeans", "stage_name": "Hanni", "image_key": "eveil/newjeans-hanni-daesang", "query_hint": "hanni"},
-    {"group_slug": "ive", "group_name": "IVE", "stage_name": "Wonyoung", "image_key": "eveil/ive-wonyoung-daesang", "query_hint": "wonyoung"},
-    {"group_slug": "itzy", "group_name": "ITZY", "stage_name": "Yeji", "image_key": "eveil/itzy-yeji-encore", "query_hint": "yeji"},
-    {"group_slug": "gi-dle", "group_name": "(G)I-DLE", "stage_name": "Soyeon", "image_key": "eveil/gi-dle-soyeon-daesang", "query_hint": "soyeon"},
-    {"group_slug": "red-velvet", "group_name": "Red Velvet", "stage_name": "Seulgi", "image_key": "eveil/red-velvet-seulgi-encore", "query_hint": "seulgi"},
-    {"group_slug": "shinee", "group_name": "SHINee", "stage_name": "Taemin", "image_key": "eveil/shinee-taemin-hall-of-fame", "query_hint": "taemin"},
-]
+# Note : Les cartes Iconiques sont 100 % créées sur-mesure à la main (images, GIFs,
+# vidéos, designs uniques) et ne passent JAMAIS par le pipeline automatique.
 
 
 def slugify(value: str) -> str:
@@ -217,57 +200,6 @@ def main() -> int:
                     stats["skipped_existing"] += 1
                 else:
                     download_queue.append((entry, best.url, dest))
-
-    # Resolve Éveil cards
-    for ev in EVEIL_CARDS:
-        g_slug = ev["group_slug"]
-        if g_slug not in present_group_slugs:
-            continue
-        if args.only_group and g_slug != args.only_group:
-            continue
-        image_key = ev["image_key"]
-        existing = existing_raw_asset(args.assets_dir, image_key)
-        candidates = client.find_eveil_photo(
-            group_name=ev["group_name"],
-            stage_name=ev["stage_name"],
-            all_group_members=members_by_group.get(g_slug, [ev["stage_name"]]),
-            exclude_urls=used_urls,
-            query_hint=ev.get("query_hint"),
-        )
-        if not candidates:
-            if existing:
-                stats["skipped_existing"] += 1
-            else:
-                stats["missing_visual"] += 1
-            continue
-
-        best = candidates[0]
-        used_urls.add(best.url)
-        dest = args.assets_dir / f"{image_key}{infer_extension(best.url)}"
-        entry = {
-            "group_slug": g_slug,
-            "comeback_title": None,
-            "stage_name": ev["stage_name"],
-            "image_key": image_key,
-            "status": "existing" if (existing and not args.force) else "queued",
-            "source": "dbkpop_eveil",
-            "raw_path": str((existing or dest).relative_to(REPO_ROOT)),
-            "selected": {
-                "url": best.url,
-                "filename": best.filename,
-                "post_id": best.post_id,
-                "post_slug": best.post_slug,
-            },
-            "alternatives": [
-                {"url": c.url, "filename": c.filename, "post_id": c.post_id}
-                for c in candidates[1:5]
-            ],
-        }
-        manifest_entries.append(entry)
-        if existing and not args.force:
-            stats["skipped_existing"] += 1
-        else:
-            download_queue.append((entry, best.url, dest))
 
     print(
         f"Résolution terminée : {len(download_queue)} téléchargements en file, "

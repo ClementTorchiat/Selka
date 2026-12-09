@@ -13,6 +13,12 @@ import {
   uniqueIndex,
 } from "drizzle-orm/pg-core";
 
+import type {
+  CardMediaType,
+  IconicCategory,
+  IconicDesignConfig,
+} from "@/lib/iconic-designs";
+
 export const rarityEnum = pgEnum("rarity", [
   "common",
   "uncommon",
@@ -20,7 +26,7 @@ export const rarityEnum = pgEnum("rarity", [
   "epic",
   "legendary",
   "mythic",
-  "eveil",
+  "iconic",
 ]);
 
 export const tradeStatusEnum = pgEnum("trade_status", [
@@ -127,8 +133,15 @@ export const cards = pgTable(
     scoreTotal: real("score_total").notNull().default(0),
     scoreSnapshot: jsonb("score_snapshot").$type<ScoreSnapshot | null>(),
     imageKey: text("image_key").notNull(),
+    mediaType: text("media_type").$type<CardMediaType>().notNull().default("webp"),
+    mediaUrl: text("media_url"),
+    posterUrl: text("poster_url"),
     isActive: boolean("is_active").notNull().default(true),
-    eveilTitle: text("eveil_title"),
+    iconicTitle: text("iconic_title"),
+    iconicCategory: text("iconic_category").$type<IconicCategory | null>(),
+    iconicDescription: text("iconic_description"),
+    customDesignKey: text("custom_design_key"),
+    customDesignConfig: jsonb("custom_design_config").$type<IconicDesignConfig | null>(),
   },
   (table) => [
     index("cards_rarity_active_idx").on(table.rarity, table.isActive),

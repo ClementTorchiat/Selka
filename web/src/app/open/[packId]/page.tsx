@@ -30,14 +30,14 @@ function pickDemoWalkoutCards(
     }
   };
 
-  // 1) Normal flip (Rare/Epic) -> 2) Legendary walkout -> 3) Mythic / Éveil grand finale
+  // 1) Normal flip (Rare/Epic) -> 2) Legendary walkout -> 3) Mythic / Iconique grand finale
   pushIfFound(
     findFirst((c) => c.rarity === "epic" || c.rarity === "rare")
   );
   pushIfFound(findFirst((c) => c.rarity === "legendary"));
   pushIfFound(
     findFirst((c) => c.rarity === "mythic") ??
-      findFirst((c) => c.rarity === "eveil")
+      findFirst((c) => c.rarity === "iconic")
   );
 
   // Fill up to 3 if any tier was absent
@@ -45,7 +45,7 @@ function pickDemoWalkoutCards(
     if (picks.length >= 3) break;
     if (
       !usedIds.has(fallback.id) &&
-      (fallback.rarity === "eveil" ||
+      (fallback.rarity === "iconic" ||
         fallback.rarity === "mythic" ||
         fallback.rarity === "legendary")
     ) {
@@ -79,7 +79,7 @@ export default async function OpenPackPage({ params }: OpenPackPageProps) {
               id: dashboard.user.id,
               name: dashboard.user.name,
               renaissanceLevel: dashboard.user.renaissanceLevel,
-              eveilMultiplier: dashboard.user.eveilMultiplier,
+              iconicMultiplier: dashboard.user.iconicMultiplier,
               boosterCharges: dashboard.user.boosterCharges,
               maxBoosterCharges: dashboard.user.maxBoosterCharges,
               nextChargeAt: dashboard.user.nextChargeAt,

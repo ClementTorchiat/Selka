@@ -1,7 +1,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import {
+  BookOpen,
   ChevronLeft,
   ChevronRight,
   Heart,
@@ -29,7 +31,7 @@ const RARITY_PILLS_ORDER: Rarity[] = [
   "epic",
   "legendary",
   "mythic",
-  "eveil",
+  "iconic",
 ];
 
 const CARDS_PER_PAGE = 36;
@@ -64,7 +66,12 @@ export function CollectionView({ initialData }: CollectionViewProps) {
       if (rarityFilter !== "all" && c.rarity !== rarityFilter) return false;
       if (groupFilter !== "all" && c.groupSlug !== groupFilter) return false;
       if (q) {
-        const hay = `${c.stageName} ${c.groupName} ${c.comebackTitle ?? ""} ${c.eveilTitle ?? ""}`.toLowerCase();
+        const numTag = `#${String(c.catalogNumber ?? c.id).padStart(4, "0")}`;
+        // For unowned mystery cards, only match by catalog number / rarity so names aren't spoiled
+        const hay =
+          c.quantity > 0
+            ? `${c.stageName} ${c.groupName} ${c.comebackTitle ?? ""} ${c.iconicTitle ?? ""} ${c.iconicDescription ?? ""} ${numTag} ${RARITY_META[c.rarity].label}`.toLowerCase()
+            : `${numTag} ${RARITY_META[c.rarity].label}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -249,13 +256,22 @@ export function CollectionView({ initialData }: CollectionViewProps) {
         </div>
       </section>
 
-      {/* Results Count + Top Pagination */}
+      {/* Results Count + Wiki Shortcut + Top Pagination */}
       <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-xs text-zinc-400">
-        <span>
-          <strong className="text-white">{filteredCards.length}</strong>{" "}
-          photocard{filteredCards.length > 1 ? "s" : ""} · clique sur une carte
-          pour inspecter son <code className="text-pink-300">score_snapshot</code>
-        </span>
+        <div className="flex flex-wrap items-center gap-3">
+          <span>
+            <strong className="text-white">{filteredCards.length}</strong>{" "}
+            emplacement{filteredCards.length > 1 ? "s" : ""} · les cartes non
+            obtenues restent secrètes
+          </span>
+          <Link
+            href="/wiki"
+            className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 py-1 text-[11px] font-semibold text-pink-200 transition hover:border-[#ff3d8b]/50 hover:bg-[#ff3d8b]/15 hover:text-white"
+          >
+            <BookOpen className="h-3 w-3" />
+            Voir toutes les cartes dans le Wiki
+          </Link>
+        </div>
         {totalPages > 1 && (
           <PaginationBar
             page={safePage}
@@ -265,20 +281,23 @@ export function CollectionView({ initialData }: CollectionViewProps) {
         )}
       </div>
 
-      {/* Photocard Grid */}
+      {/* Photocard Grid (Owned = full HD, Missing = Mystery slot) */}
       {visibleCards.length > 0 ? (
         <section className="mt-4 card-catalog-grid">
-          {visibleCards.map((card) => (
-            <Photocard
-              key={card.id}
-              card={card}
-              totalCatalogCount={data.cards.length}
-              locked={Boolean(data.user) && card.quantity === 0}
-              onSelect={setSelectedCard}
-              onToggleWishlist={handleToggleWishlist}
-              canWishlist={Boolean(data.user)}
-            />
-          ))}
+          {visibleCards.map((card) => {
+            const isOwned = card.quantity > 0;
+            return (
+              <Photocard
+                key={card.id}
+                card={card}
+                totalCatalogCount={data.cards.length}
+                mystery={!isOwned}
+                onSelect={isOwned ? setSelectedCard : undefined}
+                onToggleWishlist={isOwned ? handleToggleWishlist : undefined}
+                canWishlist={Boolean(data.user) && isOwned}
+              />
+            );
+          })}
         </section>
       ) : (
         <div className="mt-8 rounded-2xl border border-dashed border-white/15 p-14 text-center text-sm text-zinc-400">

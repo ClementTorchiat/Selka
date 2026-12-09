@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { CheckCircle2, RotateCcw, Search, Sparkles } from "lucide-react";
 import type { PlayerDashboardData } from "@/lib/catalog";
-import { getEveilMultiplier } from "@/lib/game";
+import { getIconicMultiplier } from "@/lib/game";
 import { RenaissanceDialog } from "./RenaissanceDialog";
 
 interface ProgressionViewProps {
@@ -69,15 +69,15 @@ export function ProgressionView({
       const payload = (await res.json()) as {
         error?: string;
         renaissanceLevel?: number;
-        eveilMultiplier?: number;
-        preservedEveilUnique?: number;
+        iconicMultiplier?: number;
+        preservedIconicUnique?: number;
       };
       if (!res.ok) {
         setErrorMsg(payload.error || "Renaissance impossible.");
       } else {
         setRenaissanceOpen(false);
         setStatusMsg(
-          `Renaissance niveau ${payload.renaissanceLevel} débloquée ! Multiplicateur Éveil ×${payload.eveilMultiplier} (${payload.preservedEveilUnique ?? 0} carte(s) Éveil conservée(s)) + 5 boosters offerts.`
+          `Renaissance niveau ${payload.renaissanceLevel} débloquée ! Multiplicateur Iconique ×${payload.iconicMultiplier} (${payload.preservedIconicUnique ?? 0} carte(s) Iconique(s) conservée(s)) + 5 boosters offerts.`
         );
         const colRes = await fetch("/api/collection", { cache: "no-store" });
         if (colRes.ok) setData((await colRes.json()) as PlayerDashboardData);
@@ -102,7 +102,7 @@ export function ProgressionView({
           Complète des <strong>Familles (Comebacks)</strong> à court terme,
           monte ta <strong>Maîtrise de Groupe</strong> (25 / 50 / 75 / 100 %) et
           déclenche la <strong>Renaissance</strong> à 60 % du catalogue pour
-          booster tes chances de cartes Éveil.
+          booster tes chances de cartes Iconiques.
         </p>
       </header>
 
@@ -118,13 +118,13 @@ export function ProgressionView({
                 Renaissance niveau {data.user?.renaissanceLevel ?? 0}
               </h2>
               <p className="mt-1 text-xs text-zinc-300">
-                Multiplicateur Éveil actuel :{" "}
+                Multiplicateur Iconique actuel :{" "}
                 <strong className="text-[#ff3d8b]">
-                  ×{data.user?.eveilMultiplier ?? 1}
+                  ×{data.user?.iconicMultiplier ?? 1}
                 </strong>{" "}
                 → Prochain palier :{" "}
                 <strong className="text-amber-300">
-                  ×{getEveilMultiplier((data.user?.renaissanceLevel ?? 0) + 1)}
+                  ×{getIconicMultiplier((data.user?.renaissanceLevel ?? 0) + 1)}
                 </strong>
               </p>
             </div>
@@ -221,13 +221,13 @@ export function ProgressionView({
               colorClass="bg-[#ff3d8b]"
             />
             <ProgressRow
-              label="Cartes Éveil"
-              value={`${data.stats.ownedEveilUnique}/${data.stats.totalEveilCards}`}
+              label="Cartes Iconiques"
+              value={`${data.stats.ownedIconicUnique}/${data.stats.totalIconicCards}`}
               pct={
-                data.stats.totalEveilCards > 0
+                data.stats.totalIconicCards > 0
                   ? Math.round(
-                      (data.stats.ownedEveilUnique /
-                        data.stats.totalEveilCards) *
+                      (data.stats.ownedIconicUnique /
+                        data.stats.totalIconicCards) *
                         100
                     )
                   : 0
@@ -416,7 +416,7 @@ export function ProgressionView({
           open={renaissanceOpen}
           currentLevel={data.user.renaissanceLevel}
           ownedStandardUnique={data.stats.ownedStandardUnique}
-          ownedEveilUnique={data.stats.ownedEveilUnique}
+          ownedIconicUnique={data.stats.ownedIconicUnique}
           isDevBypass={renaissanceDevBypass}
           submitting={submitting}
           onClose={() => setRenaissanceOpen(false)}

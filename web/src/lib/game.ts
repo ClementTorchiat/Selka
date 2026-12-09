@@ -1,4 +1,9 @@
 import type { Rarity, ScoreSnapshot } from "@/db/schema";
+import type {
+  CardMediaType,
+  IconicCategory,
+  IconicDesignConfig,
+} from "./iconic-designs";
 
 // Calibrated V1 economy (pipeline/data/output/economy_v1.json — N=490 standard cards):
 // 3 cards/booster, 5 max charges, 180 min regen -> 60% Renaissance in ~32 days with trades (~38 days solo)
@@ -23,7 +28,7 @@ export interface RarityMeta {
 }
 
 export const RARITY_ORDER: Rarity[] = [
-  "eveil",
+  "iconic",
   "mythic",
   "legendary",
   "epic",
@@ -33,10 +38,10 @@ export const RARITY_ORDER: Rarity[] = [
 ];
 
 export const RARITY_META: Record<Rarity, RarityMeta> = {
-  eveil: {
-    key: "eveil",
-    label: "Éveil",
-    shortLabel: "ÉVEIL",
+  iconic: {
+    key: "iconic",
+    label: "Iconique",
+    shortLabel: "ICONIQUE",
     letter: "★",
     order: 6,
     baseDropWeight: 0.4,
@@ -44,7 +49,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
       "bg-gradient-to-r from-amber-300 via-fuchsia-400 to-cyan-300 text-zinc-950 font-bold",
     circleClass:
       "bg-gradient-to-br from-amber-300 via-pink-400 to-cyan-300 text-zinc-950 shadow-md shadow-pink-500/40",
-    frameClass: "card-rarity-eveil",
+    frameClass: "card-rarity-iconic",
     glowColor: "rgba(244, 114, 182, 0.65)",
     isHolo: true,
   },
@@ -130,7 +135,7 @@ export const RARITY_META: Record<Rarity, RarityMeta> = {
   },
 };
 
-export function getEveilMultiplier(renaissanceLevel: number): number {
+export function getIconicMultiplier(renaissanceLevel: number): number {
   if (renaissanceLevel <= 0) return 1;
   if (renaissanceLevel === 1) return 1.5;
   return renaissanceLevel;
@@ -200,7 +205,14 @@ export interface CatalogCardDTO {
   scoreTotal: number;
   scoreSnapshot: ScoreSnapshot | null;
   imageKey: string;
-  eveilTitle: string | null;
+  mediaType?: CardMediaType;
+  mediaUrl?: string | null;
+  posterUrl?: string | null;
+  iconicTitle: string | null;
+  iconicCategory?: IconicCategory | null;
+  iconicDescription?: string | null;
+  customDesignKey?: string | null;
+  customDesignConfig?: IconicDesignConfig | null;
   quantity: number;
   wishlisted: boolean;
   catalogNumber?: number;
@@ -242,7 +254,7 @@ export function drawWeightedCards<T extends { id: number; rarity: Rarity }>(
     byRarity.set(card.rarity, bucket);
   }
 
-  const eveilMult = getEveilMultiplier(renaissanceLevel);
+  const iconicMult = getIconicMultiplier(renaissanceLevel);
   const availableRarities = RARITY_ORDER.filter(
     (r) => (byRarity.get(r)?.length ?? 0) > 0
   );
@@ -250,7 +262,7 @@ export function drawWeightedCards<T extends { id: number; rarity: Rarity }>(
 
   const weights = availableRarities.map((r) => {
     const base = RARITY_META[r].baseDropWeight;
-    return r === "eveil" ? base * eveilMult : base;
+    return r === "iconic" ? base * iconicMult : base;
   });
   const totalWeight = weights.reduce((acc, w) => acc + w, 0);
 

@@ -126,7 +126,14 @@ export async function POST(request: Request) {
       scoreTotal: number;
       scoreSnapshot: (typeof cards.$inferSelect)["scoreSnapshot"];
       imageKey: string;
-      eveilTitle: string | null;
+      mediaType: (typeof cards.$inferSelect)["mediaType"];
+      mediaUrl: string | null;
+      posterUrl: string | null;
+      iconicTitle: string | null;
+      iconicCategory: (typeof cards.$inferSelect)["iconicCategory"];
+      iconicDescription: string | null;
+      customDesignKey: string | null;
+      customDesignConfig: (typeof cards.$inferSelect)["customDesignConfig"];
     };
     isNew: boolean;
     newQuantity: number;
@@ -175,7 +182,14 @@ export async function POST(request: Request) {
           scoreTotal: card.scoreTotal,
           scoreSnapshot: card.scoreSnapshot,
           imageKey: card.imageKey,
-          eveilTitle: card.eveilTitle,
+          mediaType: card.mediaType,
+          mediaUrl: card.mediaUrl,
+          posterUrl: card.posterUrl,
+          iconicTitle: card.iconicTitle,
+          iconicCategory: card.iconicCategory,
+          iconicDescription: card.iconicDescription,
+          customDesignKey: card.customDesignKey,
+          customDesignConfig: card.customDesignConfig,
         },
         isNew: prevQty === 0,
         newQuantity: nextQty,

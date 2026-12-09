@@ -34,7 +34,7 @@ STANDARD_RARITIES = ("mythic", "legendary", "epic", "rare", "uncommon", "common"
 
 # Base drop weights aligned with V1 percentile rarity shares + gentle rarity curve
 BASE_DROP_WEIGHTS = {
-    "eveil": 0.4,
+    "iconic": 0.4,
     "mythic": 1.6,
     "legendary": 6.5,
     "epic": 13.5,
@@ -123,7 +123,7 @@ def main() -> int:
     args = parse_args()
     data: dict[str, Any] = json.loads(args.scores.read_text(encoding="utf-8"))
     cards = data.get("cards", [])
-    tier_counts = Counter(c["rarity"] for c in cards if c["rarity"] != "eveil")
+    tier_counts = Counter(c["rarity"] for c in cards if c["rarity"] != "iconic")
     n_standard = sum(tier_counts.values())
 
     print(f"=== Calibrage économique V1 (N_cartes = {n_standard} standards) ===")
