@@ -110,6 +110,47 @@ COMEBACK_TITLE_TRACK_HINTS: dict[tuple[str, str], str] = {
     ("monsta-x", "Fatal Love"): "Love Killa",
     ("shinee", "1 and 1"): "Tell Me What To Do",
     ("shinee", "Prism"): "1 of 1",
+    # Wave 2 iconic album -> title track hints
+    ("iz-one", "Bloom*IZ"): "FIESTA",
+    ("iz-one", "One Reeler"): "Panorama",
+    ("iz-one", "HEART*IZ"): "Violeta",
+    ("iz-one", "Oneiric Diary"): "Secret Story of the Swan",
+    ("loona", "12:00"): "Why Not?",
+    ("loona", "Hashtag"): "So What",
+    ("loona", "X X"): "Butterfly",
+    ("loona", "And / PTT"): "PTT",
+    ("loona", "Loona And"): "PTT",
+    ("got7", "Call My Name"): "You Calling My Name",
+    ("got7", "Eyes On You"): "Look",
+    ("the-boyz", "Chase"): "The Stealer",
+    ("the-boyz", "Thrill-Ing"): "THRILL RIDE",
+    ("the-boyz", "The Only"): "No Air",
+    ("gfriend", "Walpurgis Night My Way"): "MAGO",
+    ("gfriend", "Song Of The Sirens"): "Apple",
+    ("gfriend", "Time For Us"): "Sunrise",
+    ("gfriend", "Parallel"): "Love Whisper",
+    ("wjsn", "Sequence"): "Last Sequence",
+    ("wjsn", "Neverland"): "BUTTERFLY",
+    ("wjsn", "W J Stay"): "La La Love",
+    ("wjsn", "WJ Please"): "Save Me, Save You",
+    ("apink", "Percent"): "%%",
+    ("apink", "Look"): "Dumhdurum",
+    ("apink", "Self"): "D N D",
+    ("triples", "ASSEMBLE – Rising"): "Rising",
+    ("triples", "+ystal Eyes Aesthetic"): "Cherry Talk",
+    ("triples", "Girls Never Die"): "Girls Never Die",
+    ("day6", "The Book Of Us: The Demon"): "Zombie",
+    ("day6", "The Book Of Us: Gravity"): "Time of Our Life",
+    ("day6", "The Book Of Us: Entropy"): "Sweet Chaos",
+    ("day6", "Remember Us: Youth Part 2"): "days gone by",
+    ("girls-generation", "Forever 1 Mr. Taxi"): "FOREVER 1",
+    ("ikon", "New Kids: Continue"): "KILLING ME",
+    ("ikon", "Flashback"): "BUT YOU",
+    ("treasure", "REBOOT"): "BONA BONA",
+    ("treasure", "The First Step: Chapter Two / I Love You"): "I LOVE YOU",
+    ("riize", "RIIZING : Epilogue"): "Combo",
+    ("boynextdoor", "Who!"): "One and Only",
+    ("tws", "Sparkling Blue"): "plot twist",
 }
 
 # Official K-pop channels / distributors (boosts confidence)
@@ -220,6 +261,9 @@ def is_video_relevant(
         or (group_slug == "g-i-dle" and ("g i dle" in vt or "idle" in vt or "cube" in ch))
         or (group_slug == "txt" and ("tomorrow x together" in vt or "txt" in vt))
         or (group_slug == "bts" and ("bts" in vt or "bangtan" in ch or "hybe" in ch or "big hit" in ch))
+        or (group_slug == "iz-one" and ("iz one" in vt or "izone" in vt))
+        or (group_slug == "girls-generation" and ("girls generation" in vt or "snsd" in vt))
+        or (group_slug == "wjsn" and ("wjsn" in vt or "cosmic girls" in vt))
     )
     if not group_match:
         return False, 0.0

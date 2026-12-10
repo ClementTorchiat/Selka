@@ -314,20 +314,28 @@ def discover_verified_eras_for_group(
     When all_eras=True, paginates ALL posts for the group and merges multi-version
     teaser/concept posts belonging to the same comeback era.
     """
-    tag_id = int(group["dbkpop_tag_id"])
+    raw_tag = group.get("dbkpop_tag_id")
+    tag_id = int(raw_tag) if raw_tag is not None else None
     group_name = group["name"]
     all_members: list[str] = list(group["active_members"])
     max_eras = 999 if all_eras else int(group.get("max_eras", 3))
-    min_required = (
-        max(3, len(all_members) - 1)
-        if len(all_members) <= 5
-        else max(4, int(len(all_members) * 0.6))
-    )
+    if group.get("min_members"):
+        min_required = int(group["min_members"])
+    elif len(all_members) >= 16:
+        min_required = 4
+    elif len(all_members) <= 5:
+        min_required = max(3, len(all_members) - 1)
+    else:
+        min_required = max(4, int(len(all_members) * 0.6))
 
     tag_posts = (
-        client.list_all_group_posts(tag_id, max_pages=15)
-        if all_eras
-        else client.list_group_posts(tag_id, per_page=60)
+        (
+            client.list_all_group_posts(tag_id, max_pages=15)
+            if all_eras
+            else client.list_group_posts(tag_id, per_page=60)
+        )
+        if tag_id is not None
+        else []
     )
     posts_by_id: dict[int, dict[str, Any]] = {int(p["id"]): p for p in tag_posts}
     if all_eras:
@@ -554,11 +562,14 @@ def discover_soompi_eras_for_group(
 
     group_name = group["name"]
     all_members: list[str] = list(group["active_members"])
-    min_required = (
-        max(3, len(all_members) - 1)
-        if len(all_members) <= 5
-        else max(4, int(len(all_members) * 0.6))
-    )
+    if group.get("min_members"):
+        min_required = int(group["min_members"])
+    elif len(all_members) >= 16:
+        min_required = 4
+    elif len(all_members) <= 5:
+        min_required = max(3, len(all_members) - 1)
+    else:
+        min_required = max(4, int(len(all_members) * 0.6))
 
     tag_id = soompi.find_group_tag_id(group_name)
     if not tag_id:
@@ -597,10 +608,14 @@ def discover_soompi_eras_for_group(
     for post in posts:
         raw_title = html.unescape(str(post.get("title", {}).get("rendered", "")))
         title_toks = _tokens(raw_title)
-        # Check group name presence (allow "(G)I-DLE" / "i-dle" variation)
+        # Check group name presence (allow "(G)I-DLE" / "i-dle" and "Girls' Generation" / "SNSD" variations)
         has_group = (
             all(t in title_toks for t in g_toks)
-            or (group["slug"] == "gi-dle" and ("idle" in "".join(title_toks) or "i" in title_toks and "dle" in title_toks))
+            or (group["slug"] == "gi-dle" and ("idle" in "".join(title_toks) or ("i" in title_toks and "dle" in title_toks)))
+            or (group["slug"] == "girls-generation" and ("snsd" in title_toks or ("girls" in title_toks and "generation" in title_toks)))
+            or (group["slug"] == "iz-one" and ("izone" in "".join(title_toks) or ("iz" in title_toks and "one" in title_toks)))
+            or (group["slug"] == "andteam" and ("team" in title_toks and ("&team" in raw_title.lower() or "andteam" in "".join(title_toks))))
+            or (group["slug"] == "wjsn" and ("wjsn" in title_toks or ("cosmic" in title_toks and "girls" in title_toks)))
         )
         if not has_group:
             continue
