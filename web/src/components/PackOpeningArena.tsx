@@ -797,7 +797,7 @@ export function PackOpeningArena({
                         ? getIconicCategoryMeta(currentPull.card.iconicCategory)
                             ?.label || "Édition sur-mesure · Moment culte"
                         : currentPull.card.rarity === "mythic"
-                          ? "Top 3 % du catalogue V1"
+                          ? "Top 2 % du catalogue"
                           : "Palier d'élite · Top 15 %"}
                     </p>
                   </div>

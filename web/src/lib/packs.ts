@@ -103,9 +103,9 @@ export const BOOSTER_PACKS: BoosterPackMeta[] = [
     id: "all-kill",
     name: "All-Kill Mix",
     hangul: "올킬",
-    tagline: "Tout le catalogue V1",
+    tagline: "Tout le catalogue Selka",
     description:
-      "Tous les 33 groupes, 82 comebacks et les cartes Iconiques sur-mesure.",
+      "Tous les groupes, toutes leurs eras/comebacks et les cartes Iconiques sur-mesure.",
     foilClass: "pack-foil-allkill",
     accentHex: "#ff3d8b",
     groupSlugs: null,

@@ -27,6 +27,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
@@ -93,11 +94,36 @@ NON_COMEBACK_POST_KEYWORDS = (
     "fanmeeting",
     "tour-in-",
     "concert",
-    "japanese",
-    "japan-",
-    "jp-",
-    "ost-",
     "our-beloved-boa",
+    "birthday",
+    "merch",
+    "lightstick",
+    "pop-up",
+    "popup",
+    "photobook",
+    "membership",
+    "kit-",
+    "welcoming",
+    "summer-package",
+    "winter-package",
+    "memories-of",
+    "army-zip",
+    "pubg",
+    "pugb",
+    "pearly-gates",
+    "givenchy",
+    "chopard",
+    "summer-diary",
+    "chuseok",
+    "university",
+    "3rd-generation",
+    "4th-generation",
+    "preorder",
+    "pre-order",
+    "brand-ambassador",
+    "sm-culture-universe",
+    "june-2020-pre-release",
+    "photocards",
 )
 
 TITLE_STRIP_PATTERNS = [
@@ -123,7 +149,11 @@ def _norm_key(text: str) -> str:
     return " ".join(_tokens(text))
 
 
-def extract_era_title(post_title: str, group_name: str) -> str:
+def extract_era_title(
+    post_title: str,
+    group_name: str,
+    all_members: list[str] | None = None,
+) -> str:
     """Extracts a clean comeback/era title from a dbkpop post title."""
     cleaned = html.unescape(post_title).strip()
     # Strip leading "All " or "Here are all the "
@@ -131,20 +161,40 @@ def extract_era_title(post_title: str, group_name: str) -> str:
     # Strip group name prefix (case-insensitive, allowing punctuation variants)
     g_escaped = re.escape(group_name)
     cleaned = re.sub(rf"^{g_escaped}['’]?s?\s+", "", cleaned, flags=re.IGNORECASE)
-    # Also strip common variant spellings
+    # Also strip common variant spellings (e.g. GIDLE, (G)I-DLE, LE SSERAFIM)
     g_simple = re.sub(r"[^a-zA-Z0-9]+", ".*", group_name.strip())
-    cleaned = re.sub(rf"^{g_simple}\s+", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(rf"^{g_simple}['’]?s?\s+", "", cleaned, flags=re.IGNORECASE)
 
-    # Cut at Teaser / Concept / Photo / Poster / MV
+    # Cut at Teaser / Concept / Photo / Poster / MV / Version / Set / Batch
     cleaned = re.split(
-        r"\b(?:teaser|concept|photo|photos|poster|posters|mv|individual|group|special|remix|profile|pictorial)\b",
+        r"\b(?:teaser|teasers|concept|photo|photos|poster|posters|mv|individual|group|special|remix|profile|pictorial|jacket|making|behind|mood|film|images|image|pics|member|members|hd|hq|uhd|uhq|hr|uhr)\b",
         cleaned,
         maxsplit=1,
         flags=re.IGNORECASE,
     )[0]
+    # Strip trailing version / set / day / part markers
+    cleaned = re.sub(
+        r"\b(?:ver\.?|version|set|batch|day|part|pt\.?|no\.?|type|sweeter|cooler|hotter|lullaby|farewell|daydream|nightmare|match|player|dawn|dusk)\b\s*[a-z0-9#\-/]*\s*$",
+        "",
+        cleaned,
+        flags=re.IGNORECASE,
+    )
+    cleaned = re.sub(r"\([^)]*\)", "", cleaned)
+    cleaned = re.sub(r"\[[^\]]*\]", "", cleaned)
+    # Strip trailing member names accidentally left in titles like "Dont Fight The Feeling D.O Xiumin"
+    if all_members:
+        changed = True
+        while changed:
+            changed = False
+            for m in all_members:
+                m_pat = re.escape(m)
+                new_c = re.sub(rf"[\s,&/]+{m_pat}\s*$", "", cleaned, flags=re.IGNORECASE)
+                if new_c != cleaned and len(new_c.strip()) >= 3:
+                    cleaned = new_c
+                    changed = True
     cleaned = re.sub(r"[\"'“”‘’]+", "", cleaned)
-    cleaned = re.sub(r"[\s\-–—:|/]+$", "", cleaned)
-    cleaned = re.sub(r"^[\s\-–—:|/]+", "", cleaned)
+    cleaned = re.sub(r"[\s\-–—:|/,#&]+$", "", cleaned)
+    cleaned = re.sub(r"^[\s\-–—:|/,#&]+", "", cleaned)
     cleaned = re.sub(r"\s{2,}", " ", cleaned).strip()
     return cleaned[:48] if cleaned else post_title[:40].strip()
 
@@ -246,21 +296,38 @@ def match_idol_wikidata(
 def discover_verified_eras_for_group(
     client: DbkpopClient,
     group: dict[str, Any],
+    *,
+    all_eras: bool = False,
 ) -> list[dict[str, Any]]:
-    """Scans a group's dbkpop posts and picks up to max_eras distinct comebacks where
+    """Scans a group's dbkpop posts and discovers distinct comebacks where
     solo HD concept photos exist for the active members.
+    When all_eras=True, paginates ALL posts for the group and merges multi-version
+    teaser/concept posts belonging to the same comeback era.
     """
     tag_id = int(group["dbkpop_tag_id"])
     group_name = group["name"]
     all_members: list[str] = list(group["active_members"])
-    max_eras = int(group.get("max_eras", 3))
+    max_eras = 999 if all_eras else int(group.get("max_eras", 3))
     min_required = (
-        len(all_members)
+        max(3, len(all_members) - 1)
         if len(all_members) <= 5
-        else max(4, int(len(all_members) * 0.75))
+        else max(4, int(len(all_members) * 0.6))
     )
 
-    posts = client.list_group_posts(tag_id, per_page=60)
+    tag_posts = (
+        client.list_all_group_posts(tag_id, max_pages=15)
+        if all_eras
+        else client.list_group_posts(tag_id, per_page=60)
+    )
+    posts_by_id: dict[int, dict[str, Any]] = {int(p["id"]): p for p in tag_posts}
+    if all_eras:
+        # Also union untagged posts discovered via WP search (unlocks Dreamcatcher, NewJeans Get Up, etc.)
+        for p in client.search_group_posts(group_name, group["slug"], max_pages=4):
+            pid = int(p["id"])
+            if pid not in posts_by_id:
+                posts_by_id[pid] = p
+    posts = list(posts_by_id.values())
+
     # Filter to likely comeback concept/teaser galleries
     candidates: list[dict[str, Any]] = []
     for p in posts:
@@ -269,17 +336,13 @@ def discover_verified_eras_for_group(
             continue
         if not any(
             good in slug
-            for good in ("concept", "teaser", "photo", "poster")
+            for good in ("concept", "teaser", "photo", "poster", "jacket")
         ):
-            continue
-        # Skip single-member-only posts if group has 4+ members (wait: keep multi-member posts first)
-        matched_in_slug = [m for m in all_members if _matches_member(_tokens(slug), m)]
-        if len(matched_in_slug) == 1:
             continue
         candidates.append(p)
 
-    # Prefer posts with concept/teaser photos + newer eras first
-    def _post_priority(p: dict[str, Any]) -> tuple[int, str]:
+    # Sort primarily by date descending (recent iconic eras first), tie-break by concept score
+    def _post_priority(p: dict[str, Any]) -> int:
         slug = str(p.get("slug", "")).lower()
         score = 0
         if "concept" in slug:
@@ -288,39 +351,143 @@ def discover_verified_eras_for_group(
             score += 2
         if "all" in slug or "individual" in slug:
             score += 2
-        return (score, str(p.get("date", "")))
+        # Slightly deprioritize single-member-named posts compared to full-group galleries
+        matched_in_slug = [m for m in all_members if _matches_member(_tokens(slug), m)]
+        if len(matched_in_slug) == 1:
+            score -= 3
+        return score
 
-    # Sort primarily by date descending (recent iconic eras first), tie-break by concept score
-    candidates.sort(key=lambda p: (str(p.get("date", ""))[:7], _post_priority(p)[0]), reverse=True)
+    candidates.sort(
+        key=lambda p: (str(p.get("date", ""))[:10], _post_priority(p)),
+        reverse=True,
+    )
+
+    # Group candidate post STUBS by normalized comeback era (merging Version 1/2/3 & member batches)
+    era_buckets: list[dict[str, Any]] = []
+    bad_era_keys = {
+        "",
+        "members",
+        "member",
+        "group",
+        "new",
+        "comeback",
+        "album",
+        "mini album",
+        "single",
+        "digital single",
+        "1st",
+        "2nd",
+        "3rd",
+        "4th",
+        "5th",
+        "first",
+        "second",
+        "third",
+        "japanese",
+        "japan",
+    }
+
+    from datetime import date as _date
+
+    def _days_apart(d1: str, d2: str) -> int:
+        try:
+            return abs((_date.fromisoformat(d1[:10]) - _date.fromisoformat(d2[:10])).days)
+        except ValueError:
+            return 999
+
+    for stub in candidates:
+        raw_title = str(stub.get("title", {}).get("rendered", stub.get("slug", "")))
+        era_title = extract_era_title(raw_title, group_name, all_members=all_members)
+        era_key = _norm_key(era_title)
+        if not era_key or len(era_key) < 2 or era_key in bad_era_keys:
+            continue
+        if era_key.isdigit() and len(era_key) == 4:
+            continue
+
+        post_date = str(stub.get("date", "2024-01-01"))[:10]
+
+        target_bucket: dict[str, Any] | None = None
+        for bucket in era_buckets:
+            prev_key = bucket["era_key"]
+            close_in_time = _days_apart(post_date, bucket["release_date"]) <= 50
+            # Merge if exact same era_key, OR released within 50 days with overlapping title tokens
+            # (prevents merging distinct sequels like "THE WORLD EP.1" vs "THE WORLD EP.2"!)
+            cur_toks = set(era_key.split())
+            prev_toks = set(prev_key.split())
+            shared_sig = {t for t in (cur_toks & prev_toks) if len(t) >= 3}
+            same_name = (
+                era_key == prev_key
+                or (
+                    close_in_time
+                    and (
+                        (len(era_key) >= 4 and len(prev_key) >= 4 and (era_key in prev_key or prev_key in era_key))
+                        or len(shared_sig) >= 2
+                        or (len(shared_sig) == 1 and min(len(cur_toks), len(prev_toks)) == 1)
+                    )
+                )
+            )
+            if same_name:
+                target_bucket = bucket
+                break
+
+        if target_bucket is None:
+            target_bucket = {
+                "era_key": era_key,
+                "title": era_title,
+                "release_date": post_date,
+                "stubs": [],
+                "post_slug": str(stub.get("slug", "")),
+            }
+            era_buckets.append(target_bucket)
+
+        target_bucket["stubs"].append(stub)
+        if len(era_title) < len(target_bucket["title"]) and len(era_title) >= 2:
+            target_bucket["title"] = era_title
+
+    # Rank stubs inside each bucket so full-group concept galleries come first,
+    # keeping up to 6 posts per era (covers split member teaser batches!)
+    post_ids_to_fetch: list[int] = []
+    for bucket in era_buckets:
+        bucket["stubs"].sort(key=_post_priority, reverse=True)
+        selected_stubs = bucket["stubs"][:6]
+        bucket["selected_post_ids"] = [int(s["id"]) for s in selected_stubs]
+        for pid in bucket["selected_post_ids"]:
+            post_ids_to_fetch.append(pid)
+
+    # Fetch image URLs for all selected posts in parallel (cached on disk!)
+    images_by_post_id: dict[int, list[str]] = {}
+    unique_pids = list(dict.fromkeys(post_ids_to_fetch))
+    if unique_pids:
+        def _fetch_one(pid: int) -> tuple[int, list[str]]:
+            try:
+                _, urls = client.get_post_images(pid)
+                return pid, urls
+            except Exception:
+                return pid, []
+
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for pid, urls in pool.map(_fetch_one, unique_pids):
+                images_by_post_id[pid] = urls
 
     chosen_eras: list[dict[str, Any]] = []
-    seen_era_keys: set[str] = set()
+    seen_clean_titles: set[str] = set()
 
-    for stub in candidates[:30]:
+    for bucket in era_buckets:
         if len(chosen_eras) >= max_eras:
             break
 
-        raw_title = str(stub.get("title", {}).get("rendered", stub.get("slug", "")))
-        era_title = extract_era_title(raw_title, group_name)
-        era_key = _norm_key(era_title)
-        if not era_key or len(era_key) < 2 or era_key in {"members", "member", "group", "new"} or era_key in seen_era_keys:
-            continue
-        # Prevent near-duplicate era names or multiple versions of the same album
-        # (e.g. "the name chapter temptation lullaby" vs "the name chapter temptation farewell")
-        era_prefix = " ".join(era_key.split()[:3])
-        if any(
-            era_key in prev
-            or prev in era_key
-            or (len(era_key.split()) >= 3 and era_prefix == " ".join(prev.split()[:3]))
-            for prev in seen_era_keys
-        ):
+        urls: list[str] = []
+        used_post_ids: list[int] = []
+        for pid in bucket["selected_post_ids"]:
+            p_urls = images_by_post_id.get(pid, [])
+            if p_urls:
+                urls.extend(p_urls)
+                used_post_ids.append(pid)
+        urls = list(dict.fromkeys(urls))
+        if len(urls) < min_required:
             continue
 
-        post, urls = client.get_post_images(int(stub["id"]))
-        if not post or len(urls) < min_required:
-            continue
-
-        # Strictly verify solo member coverage inside this post!
+        # Strictly verify solo member coverage across the era's merged posts!
         covered: list[str] = []
         for m in all_members:
             has_solo = False
@@ -339,22 +506,24 @@ def discover_verified_eras_for_group(
         if len(covered) < min_required:
             continue
 
-        seen_era_keys.add(era_key)
-        rel_date = str(post.get("date", "2024-01-01"))[:10]
-        # Slight realistic variation per comeback around the group's baseline MV views
+        clean_title_lower = bucket["title"].lower()
+        if clean_title_lower in seen_clean_titles:
+            continue
+        seen_clean_titles.add(clean_title_lower)
+
         era_index = len(chosen_eras)
-        mv_mult = [1.0, 0.85, 1.15][era_index % 3]
+        mv_mult = [1.0, 0.88, 1.12, 0.94, 1.06][era_index % 5]
         chosen_eras.append(
             {
-                "title": era_title,
-                "release_date": rel_date,
+                "title": bucket["title"],
+                "release_date": bucket["release_date"],
                 "youtube_mv_id": None,
                 "lastfm_artist": group_name,
-                "lastfm_track": era_title,
+                "lastfm_track": bucket["title"],
                 "fallback_mv_views": int(group["default_mv_views"] * mv_mult),
                 "fallback_lastfm_listeners": None,
-                "dbkpop_post_ids": [int(post["id"])],
-                "dbkpop_post_slug": str(post.get("slug", "")),
+                "dbkpop_post_ids": used_post_ids,
+                "dbkpop_post_slug": bucket["post_slug"],
                 "active_members": covered,
             }
         )
@@ -369,6 +538,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--seed", type=Path, default=DEFAULT_SEED_FILE)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT_FILE)
     parser.add_argument("--max-groups", type=int, default=None)
+    parser.add_argument(
+        "--all-eras",
+        action="store_true",
+        help="Découvre TOUTES les eras/comebacks disponibles sur dbkpop pour chaque groupe (sans limite).",
+    )
     parser.add_argument("--no-cache", action="store_true")
     return parser.parse_args()
 
@@ -402,7 +576,7 @@ def main() -> int:
         wd_map = resolve_group_members_wikidata(
             g["wiki_en_slug"], env.wikimedia_user_agent, wd_cache
         )
-        eras = discover_verified_eras_for_group(dbkpop, g)
+        eras = discover_verified_eras_for_group(dbkpop, g, all_eras=args.all_eras)
         if not eras:
             print(f"   [SKIP] Aucune galerie complète trouvée sur dbkpop pour {name}")
             continue

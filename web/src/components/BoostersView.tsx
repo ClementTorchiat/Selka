@@ -184,13 +184,13 @@ export function BoostersView({
         <div className="grid items-center gap-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="relative z-10">
             <p className="text-[11px] font-bold tracking-[0.22em] text-[#ff3d8b] uppercase">
-              SAISON V1 · 셀카 포토카드 · {data.groupMastery.length} GROUPES
+              ÉDITION ALL-KILL · 셀카 포토카드 · {data.groupMastery.length} GROUPES
             </p>
             <h1 className="mt-2 text-4xl font-black tracking-tight text-white sm:text-5xl">
               Comeback
               <br />
               <span className="bg-gradient-to-r from-[#ff3d8b] via-pink-300 to-violet-300 bg-clip-text text-transparent">
-                All-Kill V1
+                All-Kill Collection
               </span>
             </h1>
             <p className="mt-3 max-w-md text-sm text-zinc-300">

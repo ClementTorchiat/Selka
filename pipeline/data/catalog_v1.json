@@ -1,5 +1,5 @@
 {
-  "description": "Selka Catalogue V1 — 33 groupes, 82 comebacks, 490 cartes standards (100% vérifiées dbkpop.com)",
+  "description": "Selka Catalogue V1 — 33 groupes, 193 comebacks, 1233 cartes standards (100% vérifiées dbkpop.com)",
   "reference_date": "2026-12-09",
   "groups": [
     {
@@ -31,16 +31,17 @@
         },
         {
           "title": "Pink Venom",
-          "release_date": "2022-08-11",
+          "release_date": "2022-08-19",
           "youtube_mv_id": null,
           "lastfm_artist": "BLACKPINK",
           "lastfm_track": "Pink Venom",
-          "fallback_mv_views": 637500000,
+          "fallback_mv_views": 660000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            48382
+            48382,
+            48302
           ],
-          "dbkpop_post_slug": "blackpink-pink-venom-teaser-posters-2-hd-hq",
+          "dbkpop_post_slug": "blackpink-pink-venom-concept-photos-uhd-hq-hr",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -49,17 +50,82 @@
           ]
         },
         {
-          "title": "x PUGB Mobile",
-          "release_date": "2020-09-20",
+          "title": "Ice Cream",
+          "release_date": "2020-09-08",
           "youtube_mv_id": null,
           "lastfm_artist": "BLACKPINK",
-          "lastfm_track": "x PUGB Mobile",
-          "fallback_mv_views": 862499999,
+          "lastfm_track": "Ice Cream",
+          "fallback_mv_views": 840000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            31360
+            30569,
+            30560,
+            30992,
+            30630
           ],
-          "dbkpop_post_slug": "blackpink-x-pugb-mobile-teaser-photos-hq-hd",
+          "dbkpop_post_slug": "blackpink-ice-cream-naver-post-photos-hd-hq-13-photos",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "How You Like That",
+          "release_date": "2020-06-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "How You Like That",
+          "fallback_mv_views": 705000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            28962,
+            28817,
+            28694,
+            28609,
+            28585
+          ],
+          "dbkpop_post_slug": "blackpink-how-you-like-that-concept-photos-uhd-hr",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "Kill This Love JP Ver.",
+          "release_date": "2019-08-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "Kill This Love JP Ver.",
+          "fallback_mv_views": 795000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            20743
+          ],
+          "dbkpop_post_slug": "blackpink-kill-this-love-jp-ver-concept-photos",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "Kill This Love",
+          "release_date": "2019-04-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "Kill This Love",
+          "fallback_mv_views": 750000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            16551,
+            16480
+          ],
+          "dbkpop_post_slug": "blackpink-kill-this-love-concept-photos-uhd-hr",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -120,7 +186,11 @@
           "fallback_mv_views": 950000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            46336
+            46336,
+            46248,
+            46207,
+            46194,
+            46182
           ],
           "dbkpop_post_slug": "bts-proof-teaser-concept-photos-door-ver-3-hd-hq",
           "active_members": [
@@ -139,7 +209,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "BTS",
           "lastfm_track": "Permission To Dance",
-          "fallback_mv_views": 807500000,
+          "fallback_mv_views": 836000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             39202
@@ -156,17 +226,138 @@
           ]
         },
         {
-          "title": "Butter Single Album",
-          "release_date": "2021-06-29",
+          "title": "Butter",
+          "release_date": "2021-06-30",
           "youtube_mv_id": null,
           "lastfm_artist": "BTS",
-          "lastfm_track": "Butter Single Album",
-          "fallback_mv_views": 1092500000,
+          "lastfm_track": "Butter",
+          "fallback_mv_views": 1064000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            38948
+            39014,
+            38948,
+            38936,
+            38915,
+            37981
           ],
-          "dbkpop_post_slug": "bts-butter-single-album-teaser-concept-photos-3-hd-hq",
+          "dbkpop_post_slug": "bts-butter-single-album-teaser-concept-photos-4-hd-hq",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Be",
+          "release_date": "2020-11-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Be",
+          "fallback_mv_views": 893000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33713
+          ],
+          "dbkpop_post_slug": "bts-be-concept-photos-7-photos-hd-hr",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Dynamite",
+          "release_date": "2020-08-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Dynamite",
+          "fallback_mv_views": 1007000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            30051,
+            30436,
+            30134,
+            30038,
+            30425
+          ],
+          "dbkpop_post_slug": "bts-dynamite-remix-teaser-photos-hd-hq",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Map Of The Soul 7: The Journey",
+          "release_date": "2020-06-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Map Of The Soul 7: The Journey",
+          "fallback_mv_views": 950000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            28689
+          ],
+          "dbkpop_post_slug": "bts-map-of-the-soul-7-the-journey-concept-photos-hd-hr",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Map Of The Soul 7",
+          "release_date": "2020-02-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Map Of The Soul 7",
+          "fallback_mv_views": 836000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            24856,
+            24770,
+            24668,
+            25100
+          ],
+          "dbkpop_post_slug": "bts-map-of-the-soul-7-profile-concept-photos-uhd-hr",
+          "active_members": [
+            "Jungkook",
+            "V",
+            "Jimin",
+            "Suga",
+            "Jin",
+            "RM",
+            "J-Hope"
+          ]
+        },
+        {
+          "title": "Map Of The Soul: Persona",
+          "release_date": "2019-04-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BTS",
+          "lastfm_track": "Map Of The Soul: Persona",
+          "fallback_mv_views": 1064000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            16564
+          ],
+          "dbkpop_post_slug": "bts-map-of-the-soul-persona-concept-photos-set-3-and-4-hd-hr",
           "active_members": [
             "Jungkook",
             "V",
@@ -254,7 +445,8 @@
           "fallback_mv_views": 240000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            55944
+            55944,
+            55921
           ],
           "dbkpop_post_slug": "twice-this-is-for-teaser-concept-photos-2-regardless-ver-hd-hq",
           "active_members": [
@@ -275,10 +467,11 @@
           "youtube_mv_id": null,
           "lastfm_artist": "TWICE",
           "lastfm_track": "Strategy",
-          "fallback_mv_views": 204000000,
+          "fallback_mv_views": 211200000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            55753
+            55753,
+            55728
           ],
           "dbkpop_post_slug": "twice-strategy-concept-photos-hd-hq",
           "active_members": [
@@ -299,12 +492,432 @@
           "youtube_mv_id": null,
           "lastfm_artist": "TWICE",
           "lastfm_track": "With YOU-th",
-          "fallback_mv_views": 276000000,
+          "fallback_mv_views": 268800000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            54933
+            54933,
+            54853
           ],
           "dbkpop_post_slug": "twice-with-you-th-teaser-concept-photos-3-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Hare Hare",
+          "release_date": "2023-04-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Hare Hare",
+          "fallback_mv_views": 225600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            51559
+          ],
+          "dbkpop_post_slug": "twice-hare-hare-teaser-photos-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Ready to Be",
+          "release_date": "2023-03-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Ready to Be",
+          "fallback_mv_views": 254400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            50560,
+            50509,
+            50503,
+            50494
+          ],
+          "dbkpop_post_slug": "twice-ready-to-be-set-me-free-making-of-photos-hr-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Moonlight Sunrise",
+          "release_date": "2023-01-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Moonlight Sunrise",
+          "fallback_mv_views": 240000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            49662,
+            49657,
+            49619,
+            49591,
+            49562
+          ],
+          "dbkpop_post_slug": "twice-moonlight-sunrise-concept-photos-hd-hq-textless",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Between 1&2",
+          "release_date": "2022-08-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Between 1&2",
+          "fallback_mv_views": 211200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48531,
+            48455,
+            48492,
+            48470,
+            48442
+          ],
+          "dbkpop_post_slug": "twice-between-12-concept-photos-2-and-3-hd-hq-textless",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Scientist",
+          "release_date": "2021-11-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Scientist",
+          "fallback_mv_views": 268800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42871
+          ],
+          "dbkpop_post_slug": "twice-scientist-mv-making-photos-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Formula of Love",
+          "release_date": "2021-11-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Formula of Love",
+          "fallback_mv_views": 225600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42397,
+            42253,
+            42241,
+            42221,
+            42198,
+            42155
+          ],
+          "dbkpop_post_slug": "twice-formula-of-love-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "The Feels",
+          "release_date": "2021-09-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "The Feels",
+          "fallback_mv_views": 254400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            41143,
+            41117
+          ],
+          "dbkpop_post_slug": "twice-the-feels-concept-photos-members-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Perfect World",
+          "release_date": "2021-06-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Perfect World",
+          "fallback_mv_views": 240000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            38789
+          ],
+          "dbkpop_post_slug": "twice-perfect-world-teaser-photos-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Taste of Love",
+          "release_date": "2021-06-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Taste of Love",
+          "fallback_mv_views": 211200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            38243,
+            37870,
+            38188,
+            38303,
+            38169,
+            38268
+          ],
+          "dbkpop_post_slug": "twice-taste-of-love-concept-photos-in-love-ver-uhd-hq-hr",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Kura Kura",
+          "release_date": "2021-04-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Kura Kura",
+          "fallback_mv_views": 268800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            36247,
+            36024
+          ],
+          "dbkpop_post_slug": "twice-kura-kura-member-teaser-photos-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "I Can't Stop Me",
+          "release_date": "2020-11-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "I Can't Stop Me",
+          "fallback_mv_views": 225600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33656
+          ],
+          "dbkpop_post_slug": "twice-i-cant-stop-me-mv-shooting-photos-29-photos-hd-hq-hr",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Eyes Wide Open",
+          "release_date": "2020-10-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Eyes Wide Open",
+          "fallback_mv_views": 254400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33264,
+            33020,
+            32417,
+            33487,
+            33117,
+            32999
+          ],
+          "dbkpop_post_slug": "twice-eyes-wide-open-jacket-shooting-photos-20-photos-hd-hr",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Better",
+          "release_date": "2020-09-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Better",
+          "fallback_mv_views": 240000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            31521
+          ],
+          "dbkpop_post_slug": "twice-better-7th-japanese-single-teaser-photos-hd-hq",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "More & More",
+          "release_date": "2020-05-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "More & More",
+          "fallback_mv_views": 211200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            27654,
+            27680,
+            27623,
+            27446
+          ],
+          "dbkpop_post_slug": "twice-more-more-concept-photos-2-hd-hq-hr-clean",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Fancy You",
+          "release_date": "2019-04-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Fancy You",
+          "fallback_mv_views": 268800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            17161,
+            17088,
+            16933,
+            16891,
+            16881
+          ],
+          "dbkpop_post_slug": "twice-fancy-you-jacket-making-bts-photos-hd-hr",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Dance The Night Away",
+          "release_date": "2018-07-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Dance The Night Away",
+          "fallback_mv_views": 225600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            12833,
+            12787
+          ],
+          "dbkpop_post_slug": "twice-dance-the-night-away-hd-2nd-photo-teasers-2",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -402,12 +1015,40 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "FML",
+          "release_date": "2023-04-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "FML",
+          "fallback_mv_views": 130000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            52043
+          ],
+          "dbkpop_post_slug": "seventeen-fml-teaser-photos-fallen-misfit-lost-ver-members-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
           "title": "Sector 17",
           "release_date": "2022-07-08",
           "youtube_mv_id": null,
           "lastfm_artist": "SEVENTEEN",
           "lastfm_track": "Sector 17",
-          "fallback_mv_views": 130000000,
+          "fallback_mv_views": 114400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             47711
@@ -435,12 +1076,182 @@
           "youtube_mv_id": null,
           "lastfm_artist": "SEVENTEEN",
           "lastfm_track": "Face The Sun",
-          "fallback_mv_views": 110500000,
+          "fallback_mv_views": 145600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             46140
           ],
           "dbkpop_post_slug": "seventeen-face-the-sun-teaser-photos-1-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Attacca",
+          "release_date": "2021-10-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Attacca",
+          "fallback_mv_views": 122200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            41743,
+            41547
+          ],
+          "dbkpop_post_slug": "seventeen-attacca-teaser-photos-op-3-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Your Choice",
+          "release_date": "2021-06-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Your Choice",
+          "fallback_mv_views": 137800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            38673
+          ],
+          "dbkpop_post_slug": "seventeen-your-choice-teaser-concept-photos-60-photos-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Semicolon",
+          "release_date": "2020-10-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Semicolon",
+          "fallback_mv_views": 130000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            32584,
+            32316,
+            32182
+          ],
+          "dbkpop_post_slug": "seventeen-semicolon-teaser-official-photos-group-dino-vernon-seungkwan-hd-hq",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Henggarae",
+          "release_date": "2020-06-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Henggarae",
+          "fallback_mv_views": 114400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            28760,
+            28583,
+            28435,
+            28418
+          ],
+          "dbkpop_post_slug": "seventeen-henggarae-henggarae-concept-photos-56-photos-hd-hq-hr",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Hit",
+          "release_date": "2019-08-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Hit",
+          "fallback_mv_views": 145600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            20456
+          ],
+          "dbkpop_post_slug": "seventeen-hit-concept-photos-hd-hr",
+          "active_members": [
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Wonwoo",
+            "Woozi",
+            "Mingyu",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Drop The Music",
+          "release_date": "2019-07-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Drop The Music",
+          "fallback_mv_views": 122200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            20145
+          ],
+          "dbkpop_post_slug": "seventeen-drop-the-music-teaser-photos",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -582,7 +1393,12 @@
           "fallback_mv_views": 140000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            44710
+            44710,
+            44653,
+            44619,
+            44615,
+            44428,
+            44413
           ],
           "dbkpop_post_slug": "red-velvet-feel-my-rhythm-mv-teaser-photos-hd-hq-hr",
           "active_members": [
@@ -595,16 +1411,87 @@
         },
         {
           "title": "Queendom",
-          "release_date": "2021-08-09",
+          "release_date": "2021-08-13",
           "youtube_mv_id": null,
           "lastfm_artist": "Red Velvet",
           "lastfm_track": "Queendom",
-          "fallback_mv_views": 119000000,
+          "fallback_mv_views": 123200000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            40648
+            40737,
+            40704,
+            40648,
+            40564,
+            40446,
+            40360
           ],
-          "dbkpop_post_slug": "red-velvet-queendom-teaser-photos-2-welcome-to-the-queendom-hd-hq",
+          "dbkpop_post_slug": "red-velvet-queendom-teaser-photos-3-irene-seulgi-carnival-ver-hd-hq",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "The ReVe Festival: Day 2",
+          "release_date": "2019-08-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "The ReVe Festival: Day 2",
+          "fallback_mv_views": 156800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            20700,
+            20685,
+            20667,
+            20635
+          ],
+          "dbkpop_post_slug": "red-velvet-the-reve-festival-day-2-seulgi-teaser-photos-hd-hr",
+          "active_members": [
+            "Irene",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "The ReVe Festival: Day 1",
+          "release_date": "2019-06-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "The ReVe Festival: Day 1",
+          "fallback_mv_views": 131599999,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            18720,
+            18701,
+            18679,
+            18633,
+            18531
+          ],
+          "dbkpop_post_slug": "red-velvet-reve-festival-day-1-wendy-teaser-photos-hd-hr",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "RBB – Really Bad Boy",
+          "release_date": "2018-11-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "RBB – Really Bad Boy",
+          "fallback_mv_views": 148400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            14368
+          ],
+          "dbkpop_post_slug": "red-velvet-rbb-really-bad-boy-concept-teaser-images-hq-hr",
           "active_members": [
             "Irene",
             "Seulgi",
@@ -689,15 +1576,17 @@
           ]
         },
         {
-          "title": "Dont Fight The Feeling Chanyeol Sehun",
+          "title": "Don't Fight The Feeling",
           "release_date": "2021-05-26",
           "youtube_mv_id": null,
           "lastfm_artist": "EXO",
-          "lastfm_track": "Dont Fight The Feeling Chanyeol Sehun",
-          "fallback_mv_views": 178500000,
+          "lastfm_track": "Don't Fight The Feeling",
+          "fallback_mv_views": 184800000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            38070
+            38070,
+            37969,
+            37937
           ],
           "dbkpop_post_slug": "exo-dont-fight-the-feeling-chanyeol-sehun-teaser-photos-member-teaser-photos-2-hd-hq",
           "active_members": [
@@ -794,7 +1683,10 @@
           "fallback_mv_views": 95000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            38265
+            38265,
+            37967,
+            37889,
+            37796
           ],
           "dbkpop_post_slug": "mamamoo-waw-concept-photos-hd-hq",
           "active_members": [
@@ -810,9 +1702,10 @@
           "youtube_mv_id": null,
           "lastfm_artist": "MAMAMOO",
           "lastfm_track": "Travel / Aya",
-          "fallback_mv_views": 80750000,
+          "fallback_mv_views": 83600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
+            33093,
             33598
           ],
           "dbkpop_post_slug": "mamamoo-travel-aya-concept-photos-hd-hq-hr",
@@ -824,12 +1717,32 @@
           ]
         },
         {
-          "title": "Blue;S HD",
+          "title": "Dingga",
+          "release_date": "2020-10-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "Dingga",
+          "fallback_mv_views": 106400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            32823,
+            32789,
+            32686
+          ],
+          "dbkpop_post_slug": "mamamoo-dingga-teaser-solar-hwasa-teaser-photos-hd-hq",
+          "active_members": [
+            "Solar",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
+          "title": "Blue;S",
           "release_date": "2018-11-28",
           "youtube_mv_id": null,
           "lastfm_artist": "MAMAMOO",
-          "lastfm_track": "Blue;S HD",
-          "fallback_mv_views": 109249999,
+          "lastfm_track": "Blue;S",
+          "fallback_mv_views": 89300000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             14288
@@ -911,16 +1824,19 @@
         },
         {
           "title": "5-Star",
-          "release_date": "2023-05-11",
+          "release_date": "2023-05-23",
           "youtube_mv_id": null,
           "lastfm_artist": "Stray Kids",
           "lastfm_track": "5-Star",
-          "fallback_mv_views": 195500000,
+          "fallback_mv_views": 202400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            53029
+            53029,
+            53626,
+            53276,
+            52834
           ],
-          "dbkpop_post_slug": "stray-kids-5-star-concept-photos-uhd-hr-hq",
+          "dbkpop_post_slug": "stray-kids-5-star-teaser-photos-3-hd-hq",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -938,12 +1854,158 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Stray Kids",
           "lastfm_track": "Maxident",
-          "fallback_mv_views": 264499999,
+          "fallback_mv_views": 257600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             48777
           ],
           "dbkpop_post_slug": "stray-kids-maxident-concept-photos-hd-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Oddinary",
+          "release_date": "2022-03-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Oddinary",
+          "fallback_mv_views": 216200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44401,
+            44502,
+            44369,
+            44316
+          ],
+          "dbkpop_post_slug": "stray-kids-oddinary-maniac-teaser-photos-23-hd-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Christmas EveL",
+          "release_date": "2021-11-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Christmas EveL",
+          "fallback_mv_views": 243800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42626,
+            42543
+          ],
+          "dbkpop_post_slug": "stray-kids-christmas-eve-teaser-photos-han-felix-seungmin-i-n-hq-hd",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "NOEASY",
+          "release_date": "2021-08-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "NOEASY",
+          "fallback_mv_views": 230000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40770,
+            40353,
+            40345
+          ],
+          "dbkpop_post_slug": "stray-kids-noeasy-thunderous-concept-photos-hd-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "GO LIVE",
+          "release_date": "2020-06-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "GO LIVE",
+          "fallback_mv_views": 202400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            28399,
+            28627,
+            28090
+          ],
+          "dbkpop_post_slug": "stray-kids-go-concept-photos-hd-hr-hq",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Mixtape: On Track",
+          "release_date": "2020-03-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Mixtape: On Track",
+          "fallback_mv_views": 257600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            25521
+          ],
+          "dbkpop_post_slug": "stray-kids-mixtape-on-track-teaser-photos-hd-hr",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Cle 2: Yellow Wood",
+          "release_date": "2019-06-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Cle 2: Yellow Wood",
+          "fallback_mv_views": 216200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            18886
+          ],
+          "dbkpop_post_slug": "stray-kids-cle-2-yellow-wood-concept-photos-hd-hr",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1056,10 +2118,13 @@
           "youtube_mv_id": null,
           "lastfm_artist": "aespa",
           "lastfm_track": "Drama",
-          "fallback_mv_views": 178500000,
+          "fallback_mv_views": 184800000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            54478
+            54478,
+            54436,
+            54447,
+            54424
           ],
           "dbkpop_post_slug": "here-are-all-the-aespa-drama-teaser-photos-the-giant-ver-hd-hq",
           "active_members": [
@@ -1075,10 +2140,12 @@
           "youtube_mv_id": null,
           "lastfm_artist": "aespa",
           "lastfm_track": "My World",
-          "fallback_mv_views": 241499999,
+          "fallback_mv_views": 235200000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            52513
+            52513,
+            52451,
+            52242
           ],
           "dbkpop_post_slug": "all-aespa-my-world-teaser-photos-a-strange-phenomenon-ver-35-photos-hd-hq",
           "active_members": [
@@ -1086,6 +2153,115 @@
             "Winter",
             "Ningning",
             "Giselle"
+          ]
+        },
+        {
+          "title": "Girls",
+          "release_date": "2022-07-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Girls",
+          "fallback_mv_views": 197400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            47535,
+            47445,
+            47255,
+            46851,
+            46810
+          ],
+          "dbkpop_post_slug": "aespa-girls-mv-teaser-girls-teaser-photos-3-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Savage",
+          "release_date": "2021-10-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Savage",
+          "fallback_mv_views": 222600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            41287,
+            41085,
+            41429,
+            41415,
+            41218,
+            41145
+          ],
+          "dbkpop_post_slug": "aespa-savage-teaser-photos-5-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Next Level",
+          "release_date": "2021-05-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Next Level",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            37527,
+            37436,
+            37426,
+            37370,
+            37329
+          ],
+          "dbkpop_post_slug": "aespa-next-level-member-teaser-photos-2-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Forever",
+          "release_date": "2021-02-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Forever",
+          "fallback_mv_views": 184800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            34557
+          ],
+          "dbkpop_post_slug": "aespa-forever-teaser-photos-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Black Mamba",
+          "release_date": "2020-11-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Black Mamba",
+          "fallback_mv_views": 235200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33961,
+            33949,
+            33663
+          ],
+          "dbkpop_post_slug": "aespa-black-mamba-karina-teaser-photos-hd-hq",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning"
           ]
         }
       ],
@@ -1158,7 +2334,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "LE SSERAFIM",
           "lastfm_track": "Perfect Night",
-          "fallback_mv_views": 187000000,
+          "fallback_mv_views": 193600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             54379
@@ -1178,12 +2354,56 @@
           "youtube_mv_id": null,
           "lastfm_artist": "LE SSERAFIM",
           "lastfm_track": "UNFORGIVEN",
-          "fallback_mv_views": 252999999,
+          "fallback_mv_views": 246400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            52143
+            52143,
+            52108,
+            51986
           ],
           "dbkpop_post_slug": "le-sserafim-unforgiven-teaser-concept-photos-dusty-amber-ver-uhd-hq-hr",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "Antifragile",
+          "release_date": "2022-10-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "Antifragile",
+          "fallback_mv_views": 206800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48928,
+            48791,
+            48674
+          ],
+          "dbkpop_post_slug": "le-sserafim-antifragile-teaser-photos-midnight-onyx-ver-uhd-hq-hr",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "Fearless",
+          "release_date": "2022-04-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "Fearless",
+          "fallback_mv_views": 233200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            45650
+          ],
+          "dbkpop_post_slug": "le-sserafim-fearless-teaser-photos-1-black-petrol-ver-hd-hq",
           "active_members": [
             "Sakura",
             "Chaewon",
@@ -1263,6 +2483,26 @@
             "Haerin",
             "Hyein"
           ]
+        },
+        {
+          "title": "NewJeans (Debut)",
+          "release_date": "2022-07-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NewJeans",
+          "lastfm_track": "NewJeans (Debut)",
+          "fallback_mv_views": 193600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48165
+          ],
+          "dbkpop_post_slug": "newjeans-members-teaser-videos-photos-hd-hq",
+          "active_members": [
+            "Minji",
+            "Hanni",
+            "Danielle",
+            "Haerin",
+            "Hyein"
+          ]
         }
       ],
       "idols": [
@@ -1325,7 +2565,8 @@
           "fallback_mv_views": 210000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            55123
+            55123,
+            55062
           ],
           "dbkpop_post_slug": "ive-switch-concept-photos-hd-hq",
           "active_members": [
@@ -1343,7 +2584,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "IVE",
           "lastfm_track": "IVE MINE",
-          "fallback_mv_views": 178500000,
+          "fallback_mv_views": 184800000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             54411
@@ -1359,17 +2600,114 @@
           ]
         },
         {
+          "title": "Wave",
+          "release_date": "2023-04-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "Wave",
+          "fallback_mv_views": 235200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            52499
+          ],
+          "dbkpop_post_slug": "ive-wave-teaser-photos-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        },
+        {
           "title": "Ive IVE",
-          "release_date": "2023-04-06",
+          "release_date": "2023-04-10",
           "youtube_mv_id": null,
           "lastfm_artist": "IVE",
           "lastfm_track": "Ive IVE",
-          "fallback_mv_views": 241499999,
+          "fallback_mv_views": 197400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            51555
+            51555,
+            51698,
+            51512,
+            51498
           ],
-          "dbkpop_post_slug": "all-ive-ive-ive-teaser-photos-hd-hq",
+          "dbkpop_post_slug": "ive-ive-ive-i-am-concept-photos-uhd-hq-hr",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        },
+        {
+          "title": "After Like",
+          "release_date": "2022-08-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "After Like",
+          "fallback_mv_views": 222600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48395,
+            48293,
+            48245
+          ],
+          "dbkpop_post_slug": "ive-after-like-leeseo-gaeul-yujin-group-teaser-photos-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        },
+        {
+          "title": "Love Dive",
+          "release_date": "2022-04-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "Love Dive",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            45269,
+            45255,
+            45162,
+            45058,
+            44991,
+            44921
+          ],
+          "dbkpop_post_slug": "ive-love-dive-teaser-photos-3-gaeul-leeseo-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Gaeul",
+            "Rei",
+            "Wonyoung",
+            "Liz",
+            "Leeseo"
+          ]
+        },
+        {
+          "title": "Eleven",
+          "release_date": "2021-11-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "IVE",
+          "lastfm_track": "Eleven",
+          "fallback_mv_views": 184800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42995,
+            42863,
+            42830,
+            42791
+          ],
+          "dbkpop_post_slug": "ive-eleven-concept-photos-hd-hq-hr",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -1448,7 +2786,8 @@
           "fallback_mv_views": 180000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            54113
+            54113,
+            54092
           ],
           "dbkpop_post_slug": "itzy-kill-my-doubt-teaser-concept-photos-1-hd-hq",
           "active_members": [
@@ -1465,7 +2804,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "ITZY",
           "lastfm_track": "Cheshire",
-          "fallback_mv_views": 153000000,
+          "fallback_mv_views": 158400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             49380
@@ -1480,19 +2819,137 @@
           ]
         },
         {
-          "title": "Checkmate Sneakers",
+          "title": "Checkmate",
           "release_date": "2022-07-04",
           "youtube_mv_id": null,
           "lastfm_artist": "ITZY",
-          "lastfm_track": "Checkmate Sneakers",
-          "fallback_mv_views": 206999999,
+          "lastfm_track": "Checkmate",
+          "fallback_mv_views": 201600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            47247
+            47247,
+            47136,
+            46537
           ],
           "dbkpop_post_slug": "itzy-checkmate-sneakers-teaser-photos-hd-hq",
           "active_members": [
             "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Crazy In Love",
+          "release_date": "2021-09-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Crazy In Love",
+          "fallback_mv_views": 169200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            41115,
+            40923,
+            40886,
+            40880
+          ],
+          "dbkpop_post_slug": "itzy-crazy-in-love-loco-concept-photos-hd-hq",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Guess Who",
+          "release_date": "2021-05-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Guess Who",
+          "fallback_mv_views": 190800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            36780,
+            36505,
+            36466,
+            37015,
+            36747
+          ],
+          "dbkpop_post_slug": "itzy-guess-who-mafia-in-the-morning-showcase-photos-hd-hq-hr",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Not Shy",
+          "release_date": "2020-08-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Not Shy",
+          "fallback_mv_views": 180000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            30191,
+            29990,
+            29976
+          ],
+          "dbkpop_post_slug": "itzy-not-shy-concept-photos-2-hd-hq-hr",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Itz Me",
+          "release_date": "2020-02-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Itz Me",
+          "fallback_mv_views": 158400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            25129,
+            25269,
+            25263,
+            25249,
+            25241,
+            25236
+          ],
+          "dbkpop_post_slug": "itzy-itz-me-yuna-teaser-photos-hd-hr",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Itz Icy",
+          "release_date": "2019-07-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Itz Icy",
+          "fallback_mv_views": 201600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            19942,
+            19860,
+            19829,
+            19810
+          ],
+          "dbkpop_post_slug": "itzy-itz-icy-yuna-teaser-photos",
+          "active_members": [
             "Lia",
             "Ryujin",
             "Chaeryeong",
@@ -1572,17 +3029,20 @@
           ]
         },
         {
-          "title": "2 (2nd Full Album)",
-          "release_date": "2024-01-14",
+          "title": "I Feel",
+          "release_date": "2023-05-15",
           "youtube_mv_id": null,
           "lastfm_artist": "(G)I-DLE",
-          "lastfm_track": "2 (2nd Full Album)",
-          "fallback_mv_views": 178500000,
+          "lastfm_track": "I Feel",
+          "fallback_mv_views": 184800000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            54872
+            53172,
+            52604,
+            52373,
+            52350
           ],
-          "dbkpop_post_slug": "gi-dle-2-2nd-full-album-teaser-concept-photos-hd-hq-hr",
+          "dbkpop_post_slug": "gi-dle-i-feel-concept-photos-uhd-hr-hq",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -1592,17 +3052,146 @@
           ]
         },
         {
-          "title": "I Feel",
-          "release_date": "2023-05-15",
+          "title": "I Love",
+          "release_date": "2022-10-17",
           "youtube_mv_id": null,
           "lastfm_artist": "(G)I-DLE",
-          "lastfm_track": "I Feel",
-          "fallback_mv_views": 241499999,
+          "lastfm_track": "I Love",
+          "fallback_mv_views": 235200000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            53172
+            48704
           ],
-          "dbkpop_post_slug": "gi-dle-i-feel-concept-photos-uhd-hr-hq",
+          "dbkpop_post_slug": "gi-dle-i-love-concept-photos-hr-hd-hq",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "I Never Die",
+          "release_date": "2022-03-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "I Never Die",
+          "fallback_mv_views": 197400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44689,
+            44332,
+            44299,
+            44283
+          ],
+          "dbkpop_post_slug": "gi-dle-i-never-die-tomboy-concept-photos-hd-hq",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "I Burn",
+          "release_date": "2021-01-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "I Burn",
+          "fallback_mv_views": 222600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            34328,
+            34293,
+            34268,
+            34257
+          ],
+          "dbkpop_post_slug": "gi-dle-i-burn-hwaa-concept-photos-hd-hr",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "DUMDi DUMDi",
+          "release_date": "2020-08-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "DUMDi DUMDi",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            29926
+          ],
+          "dbkpop_post_slug": "gi-dle-dumdi-dumdi-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "2nd Japanese Mini Album",
+          "release_date": "2020-06-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "2nd Japanese Mini Album",
+          "fallback_mv_views": 184800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            29050
+          ],
+          "dbkpop_post_slug": "gi-dle-2nd-japanese-mini-album-oh-my-god-teaser-photos-hq-hd",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "I Trust",
+          "release_date": "2020-04-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "I Trust",
+          "fallback_mv_views": 235200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            25685,
+            25657
+          ],
+          "dbkpop_post_slug": "gi-dle-i-trust-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "Uh Oh",
+          "release_date": "2019-06-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Uh Oh",
+          "fallback_mv_views": 197400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            19134,
+            18812,
+            18775
+          ],
+          "dbkpop_post_slug": "gi-dle-uh-oh-concept-photos-hd-hr",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -1664,17 +3253,65 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
-          "title": "The Name Chapter: TEMPTATION Lullaby",
+          "title": "The Name Chapter: TEMPTATION",
           "release_date": "2023-01-16",
           "youtube_mv_id": null,
           "lastfm_artist": "TXT",
-          "lastfm_track": "The Name Chapter: TEMPTATION Lullaby",
+          "lastfm_track": "The Name Chapter: TEMPTATION",
           "fallback_mv_views": 140000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            49735
+            49735,
+            49675,
+            49568,
+            49512
           ],
           "dbkpop_post_slug": "txt-the-name-chapter-temptation-lullaby-teaser-concept-photos-40-photos-uhd-hq-hr",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "minisode 2: Thursdays Child",
+          "release_date": "2022-05-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "minisode 2: Thursdays Child",
+          "fallback_mv_views": 123200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            45920,
+            46022,
+            46019,
+            46015,
+            46012,
+            45994
+          ],
+          "dbkpop_post_slug": "txt-minisode-2-thursdays-child-teaser-concept-photos-group-hd-hq-hr",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Frost",
+          "release_date": "2021-10-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Frost",
+          "fallback_mv_views": 156800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42048
+          ],
+          "dbkpop_post_slug": "txt-frost-teaser-posters-hd-hq",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -1689,12 +3326,38 @@
           "youtube_mv_id": null,
           "lastfm_artist": "TXT",
           "lastfm_track": "The Chaos Chapter: FIGHT OR ESCAPE",
-          "fallback_mv_views": 119000000,
+          "fallback_mv_views": 131599999,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            40443
+            40443,
+            40250
           ],
           "dbkpop_post_slug": "txt-the-chaos-chapter-fight-or-escape-teaser-concept-photos-escape-ver-hr-hd-hq",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "The Chaos Chapter: FREEZE",
+          "release_date": "2021-05-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "The Chaos Chapter: FREEZE",
+          "fallback_mv_views": 148400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            37776,
+            37636,
+            37558,
+            37854,
+            37714,
+            37650
+          ],
+          "dbkpop_post_slug": "txt-the-chaos-chapter-freeze-beomgyu-teaser-concept-photos-uhd-hq",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -1709,12 +3372,62 @@
           "youtube_mv_id": null,
           "lastfm_artist": "TXT",
           "lastfm_track": "Way Home",
-          "fallback_mv_views": 161000000,
+          "fallback_mv_views": 140000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             34726
           ],
           "dbkpop_post_slug": "txt-way-home-teaser-posters-hd-hq",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Blue Hour",
+          "release_date": "2020-10-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Blue Hour",
+          "fallback_mv_views": 123200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            32295,
+            32292,
+            32246,
+            32230,
+            32212,
+            32144
+          ],
+          "dbkpop_post_slug": "txt-minisode-1-blue-hour-concept-teaser-photos-ar-hueningkai-hd-hq-hr",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "The Dream Chapter: Eternity",
+          "release_date": "2020-05-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "The Dream Chapter: Eternity",
+          "fallback_mv_views": 156800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            27084,
+            26937,
+            27194,
+            27189,
+            27187,
+            27150
+          ],
+          "dbkpop_post_slug": "txt-the-dream-chapter-eternity-teaser-starboard-hueningkai-hq-hd-hr",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -1784,7 +3497,9 @@
           "fallback_mv_views": 120000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            53004
+            53004,
+            52772,
+            52655
           ],
           "dbkpop_post_slug": "enhypen-dark-blood-concept-teaser-photos-new-ver-uhd-hq-hr",
           "active_members": [
@@ -1798,15 +3513,17 @@
           ]
         },
         {
-          "title": "MANIFESTO: DAY 1",
+          "title": "MANIFESTO",
           "release_date": "2022-06-23",
           "youtube_mv_id": null,
           "lastfm_artist": "ENHYPEN",
-          "lastfm_track": "MANIFESTO: DAY 1",
-          "fallback_mv_views": 102000000,
+          "lastfm_track": "MANIFESTO",
+          "fallback_mv_views": 105600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            46905
+            46905,
+            46759,
+            46583
           ],
           "dbkpop_post_slug": "enhypen-manifesto-day-1-teaser-concept-photos-m-ver-hd-hq",
           "active_members": [
@@ -1825,12 +3542,85 @@
           "youtube_mv_id": null,
           "lastfm_artist": "ENHYPEN",
           "lastfm_track": "DIMENSION : ANSWER",
-          "fallback_mv_views": 138000000,
+          "fallback_mv_views": 134400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             43270
           ],
           "dbkpop_post_slug": "enhypen-dimension-answer-teaser-concept-photos-no-ver-hd-hq",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "Dimension Dilemma",
+          "release_date": "2021-10-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Dimension Dilemma",
+          "fallback_mv_views": 112800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            41343,
+            41221,
+            41656
+          ],
+          "dbkpop_post_slug": "enhypen-dimension-dilemma-concept-photos-tamed-dashed-whos-who-hd-hq",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "Border: Carnival",
+          "release_date": "2021-04-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Border: Carnival",
+          "fallback_mv_views": 127200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            36383,
+            36361,
+            36297
+          ],
+          "dbkpop_post_slug": "enhypen-border-carnival-teaser-photos-up-ver-hd-hq",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "Border: Day One",
+          "release_date": "2020-11-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Border: Day One",
+          "fallback_mv_views": 120000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33850,
+            33847,
+            33719,
+            33505
+          ],
+          "dbkpop_post_slug": "enhypen-border-day-one-dawn-concept-photos-uhd-hq-hr",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -1933,17 +3723,88 @@
           ]
         },
         {
+          "title": "THE WORLD EP.1 : MOVEMENT",
+          "release_date": "2022-07-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "THE WORLD EP.1 : MOVEMENT",
+          "fallback_mv_views": 83600000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            47838,
+            47655,
+            47640
+          ],
+          "dbkpop_post_slug": "ateez-the-world-ep-1-movement-trailer-teaser-concept-photos-hd-hq",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
           "title": "ZERO: Fever Part 3 Deja Vu",
           "release_date": "2021-09-13",
           "youtube_mv_id": null,
           "lastfm_artist": "ATEEZ",
           "lastfm_track": "ZERO: Fever Part 3 Deja Vu",
-          "fallback_mv_views": 80750000,
+          "fallback_mv_views": 106400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             41041
           ],
           "dbkpop_post_slug": "ateez-zero-fever-part-3-deja-vu-concept-photos-hd-hq",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Zero: Fever Part.2",
+          "release_date": "2021-03-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Zero: Fever Part.2",
+          "fallback_mv_views": 89300000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            35256
+          ],
+          "dbkpop_post_slug": "ateez-zero-fever-part-2-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Zero: Fever Part 1 Thanxx",
+          "release_date": "2020-08-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Zero: Fever Part 1 Thanxx",
+          "fallback_mv_views": 100700000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            30460,
+            30457
+          ],
+          "dbkpop_post_slug": "ateez-zero-fever-part-1-thanxx-concept-photos-hd-hq-hr",
           "active_members": [
             "Hongjoong",
             "Seonghwa",
@@ -2058,7 +3919,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "NMIXX",
           "lastfm_track": "Young, Dumb, Stupid",
-          "fallback_mv_views": 68000000,
+          "fallback_mv_views": 70400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             50986
@@ -2079,12 +3940,60 @@
           "youtube_mv_id": null,
           "lastfm_artist": "NMIXX",
           "lastfm_track": "expergo",
-          "fallback_mv_views": 92000000,
+          "fallback_mv_views": 89600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            50691
+            50691,
+            50662
           ],
           "dbkpop_post_slug": "nmixx-expergo-teaser-photos-audentia-ver-hd-hq",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "Funky Glitter Christmas",
+          "release_date": "2022-11-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Funky Glitter Christmas",
+          "fallback_mv_views": 75200000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            49105
+          ],
+          "dbkpop_post_slug": "nmixx-funky-glitter-christmas-teaser-photos-1-hq",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "Ad Mare",
+          "release_date": "2022-02-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Ad Mare",
+          "fallback_mv_views": 84800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44173,
+            43970,
+            43900,
+            43888,
+            44053,
+            43942
+          ],
+          "dbkpop_post_slug": "nmixx-ad-mare-concept-photos-hd-hq",
           "active_members": [
             "Lily",
             "Haewon",
@@ -2179,7 +4088,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "KISS OF LIFE",
           "lastfm_track": "Born to Be XX",
-          "fallback_mv_views": 51000000,
+          "fallback_mv_views": 52800000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             54515
@@ -2263,7 +4172,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "STAYC",
           "lastfm_track": "Teenfresh",
-          "fallback_mv_views": 57800000,
+          "fallback_mv_views": 59840000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             54227
@@ -2284,12 +4193,121 @@
           "youtube_mv_id": null,
           "lastfm_artist": "STAYC",
           "lastfm_track": "Teddy Bear",
-          "fallback_mv_views": 78200000,
+          "fallback_mv_views": 76160000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             50171
           ],
           "dbkpop_post_slug": "stayc-teddy-bear-teaser-photos-36-photos-uhd-hr-hq",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "We Need Love",
+          "release_date": "2022-07-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "We Need Love",
+          "fallback_mv_views": 63920000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            47907,
+            47809,
+            47769,
+            47755,
+            47549
+          ],
+          "dbkpop_post_slug": "stayc-we-need-love-group-teaser-photos-hd-hq",
+          "active_members": [
+            "Sieun",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "YOUNG-LUV.COM",
+          "release_date": "2022-02-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "YOUNG-LUV.COM",
+          "fallback_mv_views": 72080000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            44039,
+            44008,
+            43980,
+            43949
+          ],
+          "dbkpop_post_slug": "stayc-young-luv-com-teaser-photos-3-14-photos-hd-hq",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "Stereotype",
+          "release_date": "2021-08-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "Stereotype",
+          "fallback_mv_views": 68000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40751,
+            40741
+          ],
+          "dbkpop_post_slug": "stayc-stereotype-teaser-photos-sumin-sieun-hd-hq",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "Staydom",
+          "release_date": "2021-03-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "Staydom",
+          "fallback_mv_views": 59840000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            36134
+          ],
+          "dbkpop_post_slug": "stayc-staydom-teaser-concept-photos-28-photos-hd-hq",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "Stay To A Young Culture",
+          "release_date": "2020-10-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "Stay To A Young Culture",
+          "fallback_mv_views": 76160000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33313
+          ],
+          "dbkpop_post_slug": "stayc-stay-to-a-young-culture-teaser-photos-hd-hq",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -2361,16 +4379,18 @@
       "comebacks": [
         {
           "title": "Lovestruck",
-          "release_date": "2023-03-28",
+          "release_date": "2023-03-29",
           "youtube_mv_id": null,
           "lastfm_artist": "Kep1er",
           "lastfm_track": "Lovestruck",
           "fallback_mv_views": 62000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            51367
+            51395,
+            51367,
+            51269
           ],
-          "dbkpop_post_slug": "kep1er-lovestruck-teaser-photos-love-strike-ver-members-hd-hq",
+          "dbkpop_post_slug": "kep1er-lovestruck-teaser-photos-love-strike-ver-group-unit-hd-hq",
           "active_members": [
             "Yujin",
             "Xiaoting",
@@ -2389,12 +4409,65 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Kep1er",
           "lastfm_track": "Doublast",
-          "fallback_mv_views": 52700000,
+          "fallback_mv_views": 54560000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             46648
           ],
           "dbkpop_post_slug": "kep1er-doublast-concept-photos-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        },
+        {
+          "title": "First Impact",
+          "release_date": "2021-12-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "First Impact",
+          "fallback_mv_views": 69440000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            43120,
+            43025,
+            43008,
+            42979
+          ],
+          "dbkpop_post_slug": "kep1er-first-impact-teaser-photos-3-yujin-xiaoting-mashiro-hd-hq",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        },
+        {
+          "title": "Debut",
+          "release_date": "2021-11-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "Debut",
+          "fallback_mv_views": 58280000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            42889,
+            42874,
+            42833
+          ],
+          "dbkpop_post_slug": "kep1er-debut-teaser-photos-huening-bahiyyih-youngeun-yeseo-connect-0-hd-hq",
           "active_members": [
             "Yujin",
             "Xiaoting",
@@ -2600,17 +4673,196 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
-          "title": "Raid of Dream",
-          "release_date": "2019-09-05",
+          "title": "Apocalypse : From us",
+          "release_date": "2023-05-12",
           "youtube_mv_id": null,
           "lastfm_artist": "Dreamcatcher",
-          "lastfm_track": "Raid of Dream",
+          "lastfm_track": "Apocalypse : From us",
           "fallback_mv_views": 38000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            53131,
+            52884,
+            52822
+          ],
+          "dbkpop_post_slug": "all-dreamcatcher-apocalypse-from-us-teaser-photos-hd-hq",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Apocalypse: Follow Us / Vision",
+          "release_date": "2022-10-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Apocalypse: Follow Us / Vision",
+          "fallback_mv_views": 33440000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            48681
+          ],
+          "dbkpop_post_slug": "dreamcatcher-apocalypse-follow-us-vision-concept-photos-hd-hq",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Apocalypse: Save Us",
+          "release_date": "2022-03-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Apocalypse: Save Us",
+          "fallback_mv_views": 42560000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            45230
+          ],
+          "dbkpop_post_slug": "dreamcatcher-apocalypse-save-us-teaser-photos-1-hd-hq",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Summer Holiday",
+          "release_date": "2021-07-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Summer Holiday",
+          "fallback_mv_views": 35720000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40236,
+            40131,
+            40086
+          ],
+          "dbkpop_post_slug": "dreamcatcher-summer-holiday-because-concept-photos-hd-hq",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Eclipse",
+          "release_date": "2021-02-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Eclipse",
+          "fallback_mv_views": 40280000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            34682
+          ],
+          "dbkpop_post_slug": "dreamcatcher-eclipse-teaser-photos-4th-japanese-single-hr",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Dystopia: Road to Utopia / Odd Eye",
+          "release_date": "2021-01-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Dystopia: Road to Utopia / Odd Eye",
+          "fallback_mv_views": 38000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            34498
+          ],
+          "dbkpop_post_slug": "dreamcatcher-dystopia-road-to-utopia-odd-eye-concept-photos-hd-hq",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Dystopia: Lose Myself / Boca",
+          "release_date": "2020-08-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Dystopia: Lose Myself / Boca",
+          "fallback_mv_views": 33440000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            30072
+          ],
+          "dbkpop_post_slug": "dreamcatcher-dystopia-lose-myself-boca-concept-photos-hd-hq-hr",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Raid Of Dream",
+          "release_date": "2019-09-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Raid Of Dream",
+          "fallback_mv_views": 42560000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             21171
           ],
-          "dbkpop_post_slug": "dreamcatcher-raid-of-dream-teaser-photos-hd",
+          "dbkpop_post_slug": "dreamcatcher-raid-of-dream-concept-photos-hd-hr",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "The End of Nightmare",
+          "release_date": "2019-02-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "The End of Nightmare",
+          "fallback_mv_views": 35720000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            15610
+          ],
+          "dbkpop_post_slug": "dreamcatcher-the-end-of-nightmare-concept-photos-hd-hr",
           "active_members": [
             "JiU",
             "SuA",
@@ -2698,7 +4950,9 @@
           "fallback_mv_views": 34000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            55556
+            55556,
+            55509,
+            55456
           ],
           "dbkpop_post_slug": "fromis_9-supersonic-teaser-photos-cool-ver-hd-hq",
           "active_members": [
@@ -2714,16 +4968,21 @@
         },
         {
           "title": "Unlock My World",
-          "release_date": "2023-05-19",
+          "release_date": "2023-05-25",
           "youtube_mv_id": null,
           "lastfm_artist": "fromis_9",
           "lastfm_track": "Unlock My World",
-          "fallback_mv_views": 28900000,
+          "fallback_mv_views": 29920000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            53354
+            53791,
+            53702,
+            53500,
+            53460,
+            53354,
+            53330
           ],
-          "dbkpop_post_slug": "fromis_9-unlock-my-world-teaser-photos-reality-ver-34-photos-uhd-hq-hr",
+          "dbkpop_post_slug": "fromis_9-unlock-my-world-teaser-photos-notyet-ver-chaeyoung-hayoung-jisun-saerom-group-uhd-hq-hr",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -2737,16 +4996,140 @@
         },
         {
           "title": "from our Memento Box",
-          "release_date": "2022-06-10",
+          "release_date": "2022-06-14",
           "youtube_mv_id": null,
           "lastfm_artist": "fromis_9",
           "lastfm_track": "from our Memento Box",
-          "fallback_mv_views": 39100000,
+          "fallback_mv_views": 38080000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
+            46558,
             46523
           ],
-          "dbkpop_post_slug": "fromis_9-from-our-memento-box-teaser-photos-wish-ver-hd-hq",
+          "dbkpop_post_slug": "fromis_9-from-our-memento-box-teaser-photos-dream-ver-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "Midnight Guest",
+          "release_date": "2022-01-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Midnight Guest",
+          "fallback_mv_views": 31960000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            43620,
+            43426,
+            43282
+          ],
+          "dbkpop_post_slug": "fromis_9-midnight-guest-dm-concept-photos-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "Talk & Talk",
+          "release_date": "2021-09-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Talk & Talk",
+          "fallback_mv_views": 36040000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            40870
+          ],
+          "dbkpop_post_slug": "fromis_9-talk-talk-concept-photos-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "9 Way Ticket",
+          "release_date": "2021-05-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "9 Way Ticket",
+          "fallback_mv_views": 34000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            37386,
+            37359,
+            37335,
+            37247,
+            37203
+          ],
+          "dbkpop_post_slug": "fromis_9-9-way-ticket-jiwon-chaeyoung-gyuri-teaser-photos-9-travelers-ver-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "My Little Society",
+          "release_date": "2020-09-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "My Little Society",
+          "fallback_mv_views": 29920000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            31180
+          ],
+          "dbkpop_post_slug": "fromis_9-my-little-society-feel-good-secret-code-concept-photos-hd-hq",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "Fun",
+          "release_date": "2019-06-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Fun",
+          "fallback_mv_views": 38080000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            18151,
+            17976,
+            18230
+          ],
+          "dbkpop_post_slug": "fromis_9-fun-mv-shooting-backstage-photos-hd-hr",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -2861,7 +5244,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Oh My Girl",
           "lastfm_track": "Golden Hourglass",
-          "fallback_mv_views": 38250000,
+          "fallback_mv_views": 39600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             54199
@@ -2882,12 +5265,61 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Oh My Girl",
           "lastfm_track": "Real Love",
-          "fallback_mv_views": 51749999,
+          "fallback_mv_views": 50400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            45126
+            45126,
+            45027,
+            44636,
+            44565
           ],
           "dbkpop_post_slug": "oh-my-girl-real-love-concept-photos-hr-hd-hq",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "Dear OHMYGIRL Dun Dun",
+          "release_date": "2021-05-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Dear OHMYGIRL Dun Dun",
+          "fallback_mv_views": 42300000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            37413,
+            37311,
+            37054,
+            36838
+          ],
+          "dbkpop_post_slug": "oh-my-girl-dear-ohmygirl-dun-dun-dance-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "NONSTOP",
+          "release_date": "2020-04-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "NONSTOP",
+          "fallback_mv_views": 47700000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            26494,
+            26379
+          ],
+          "dbkpop_post_slug": "oh-my-girl-nonstop-concept-photos-hd-hq-hr",
           "active_members": [
             "Hyojung",
             "Mimi",
@@ -2979,15 +5411,17 @@
           ]
         },
         {
-          "title": "Return of the Girl / Pirate",
+          "title": "Return of the Girl",
           "release_date": "2021-12-01",
           "youtube_mv_id": null,
           "lastfm_artist": "EVERGLOW",
-          "lastfm_track": "Return of the Girl / Pirate",
-          "fallback_mv_views": 74800000,
+          "lastfm_track": "Return of the Girl",
+          "fallback_mv_views": 77440000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            43037
+            43037,
+            42713,
+            42614
           ],
           "dbkpop_post_slug": "everglow-return-of-the-girl-pirate-concept-photos-hd-hq-hr",
           "active_members": [
@@ -3005,10 +5439,12 @@
           "youtube_mv_id": null,
           "lastfm_artist": "EVERGLOW",
           "lastfm_track": "Last Melody",
-          "fallback_mv_views": 101199999,
+          "fallback_mv_views": 98560000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            37398
+            37398,
+            37351,
+            37344
           ],
           "dbkpop_post_slug": "everglow-last-melody-teaser-photos-2-hd-hq",
           "active_members": [
@@ -3018,6 +5454,70 @@
             "Onda",
             "Aisha",
             "Yiren"
+          ]
+        },
+        {
+          "title": "77.82X-78.29",
+          "release_date": "2020-09-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "77.82X-78.29",
+          "fallback_mv_views": 82720000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            31396,
+            31076,
+            31026
+          ],
+          "dbkpop_post_slug": "everglow-77-82x-78-29-la-di-da-concept-photos-hd-hq-hr",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha",
+            "Yiren"
+          ]
+        },
+        {
+          "title": "Reminiscence",
+          "release_date": "2020-02-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "Reminiscence",
+          "fallback_mv_views": 93280000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            23025
+          ],
+          "dbkpop_post_slug": "everglow-reminiscence-concept-photos-hd-hr",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha",
+            "Yiren"
+          ]
+        },
+        {
+          "title": "Hush",
+          "release_date": "2019-08-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "Hush",
+          "fallback_mv_views": 88000000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            20587
+          ],
+          "dbkpop_post_slug": "everglow-hush-adios-concept-photos-hd-hr",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha"
           ]
         }
       ],
@@ -3089,7 +5589,8 @@
           "fallback_mv_views": 26000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            55697
+            55697,
+            55645
           ],
           "dbkpop_post_slug": "viviz-voyage-teaser-photos-2-hd-hq-5th-mini-album",
           "active_members": [
@@ -3104,10 +5605,12 @@
           "youtube_mv_id": null,
           "lastfm_artist": "VIVIZ",
           "lastfm_track": "VarioUS",
-          "fallback_mv_views": 22100000,
+          "fallback_mv_views": 22880000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            49868
+            49868,
+            49781,
+            49720
           ],
           "dbkpop_post_slug": "viviz-various-teaser-photos-offon-ver-hd-hq",
           "active_members": [
@@ -3122,12 +5625,32 @@
           "youtube_mv_id": null,
           "lastfm_artist": "VIVIZ",
           "lastfm_track": "Summer Vibe",
-          "fallback_mv_views": 29899999,
+          "fallback_mv_views": 29120000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             47123
           ],
           "dbkpop_post_slug": "viviz-summer-vibe-teaser-photos-flying-point-ver-hd-hq",
+          "active_members": [
+            "Eunha",
+            "SinB",
+            "Umji"
+          ]
+        },
+        {
+          "title": "Beam of Prism",
+          "release_date": "2022-01-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "VIVIZ",
+          "lastfm_track": "Beam of Prism",
+          "fallback_mv_views": 24440000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            43879,
+            43827,
+            43806
+          ],
+          "dbkpop_post_slug": "viviz-beam-of-prism-teaser-photos-stand-ver-hd-hq",
           "active_members": [
             "Eunha",
             "SinB",
@@ -3171,15 +5694,16 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
-          "title": "Geekyland Member",
+          "title": "Geekyland",
           "release_date": "2022-07-15",
           "youtube_mv_id": null,
           "lastfm_artist": "Purple Kiss",
-          "lastfm_track": "Geekyland Member",
+          "lastfm_track": "Geekyland",
           "fallback_mv_views": 18000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            48053
+            48053,
+            47880
           ],
           "dbkpop_post_slug": "purple-kiss-geekyland-member-teaser-photos-1-hd-hq",
           "active_members": [
@@ -3197,7 +5721,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Purple Kiss",
           "lastfm_track": "memeM",
-          "fallback_mv_views": 15300000,
+          "fallback_mv_views": 15840000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             44775
@@ -3213,17 +5737,40 @@
           ]
         },
         {
-          "title": "Hide & Seek / Zombie",
+          "title": "Hide & Seek",
           "release_date": "2021-09-08",
           "youtube_mv_id": null,
           "lastfm_artist": "Purple Kiss",
-          "lastfm_track": "Hide & Seek / Zombie",
-          "fallback_mv_views": 20700000,
+          "lastfm_track": "Hide & Seek",
+          "fallback_mv_views": 20160000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
+            40792,
             40888
           ],
           "dbkpop_post_slug": "purple-kiss-hide-seek-zombie-concept-photos-hd-hq",
+          "active_members": [
+            "Na Goeun",
+            "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        },
+        {
+          "title": "Into Violet",
+          "release_date": "2021-03-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "Into Violet",
+          "fallback_mv_views": 16920000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            35650,
+            35360
+          ],
+          "dbkpop_post_slug": "purple-kiss-into-violet-ponzona-concept-photos-hd-hq-hr",
           "active_members": [
             "Na Goeun",
             "Dosie",
@@ -3321,10 +5868,11 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Billlie",
           "lastfm_track": "The Billage of Perception Chapter One",
-          "fallback_mv_views": 13600000,
+          "fallback_mv_views": 14080000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            42294
+            42294,
+            42138
           ],
           "dbkpop_post_slug": "billlie-the-billage-of-perception-chapter-one-concept-photos-hd-hq",
           "active_members": [
@@ -3429,7 +5977,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "H1-KEY",
           "lastfm_track": "Run",
-          "fallback_mv_views": 11900000,
+          "fallback_mv_views": 12320000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             46571
@@ -3487,15 +6035,36 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
-          "title": "Re",
-          "release_date": "2022-06-22",
+          "title": "Icky",
+          "release_date": "2023-05-14",
           "youtube_mv_id": null,
           "lastfm_artist": "KARD",
-          "lastfm_track": "Re",
+          "lastfm_track": "Icky",
           "fallback_mv_views": 38000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            46833
+            53153,
+            53099
+          ],
+          "dbkpop_post_slug": "kard-icky-teaser-photos-j-seph-jiwoo-group-hd-hq",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
+          "title": "Re:",
+          "release_date": "2022-06-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Re:",
+          "fallback_mv_views": 33440000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            46833,
+            46546
           ],
           "dbkpop_post_slug": "kard-re-concept-photos-uhd-hq-hr",
           "active_members": [
@@ -3506,15 +6075,17 @@
           ]
         },
         {
-          "title": "Way With Words / Gunshot",
+          "title": "Way With Words",
           "release_date": "2020-08-26",
           "youtube_mv_id": null,
           "lastfm_artist": "KARD",
-          "lastfm_track": "Way With Words / Gunshot",
-          "fallback_mv_views": 32300000,
+          "lastfm_track": "Way With Words",
+          "fallback_mv_views": 42560000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            30585
+            30585,
+            30276,
+            30240
           ],
           "dbkpop_post_slug": "kard-way-with-words-gunshot-concept-photos-hd-hq-hr",
           "active_members": [
@@ -3525,17 +6096,54 @@
           ]
         },
         {
+          "title": "Red Moon",
+          "release_date": "2020-02-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Red Moon",
+          "fallback_mv_views": 35720000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            23666
+          ],
+          "dbkpop_post_slug": "kard-red-moon-concept-photos-hd-hr",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
+          "title": "Dumb Litty",
+          "release_date": "2019-09-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Dumb Litty",
+          "fallback_mv_views": 40280000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            21405
+          ],
+          "dbkpop_post_slug": "kard-dumb-litty-concept-photos-hd-hr",
+          "active_members": [
+            "BM",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
           "title": "Bomb Bomb",
-          "release_date": "2019-03-19",
+          "release_date": "2019-03-27",
           "youtube_mv_id": null,
           "lastfm_artist": "KARD",
           "lastfm_track": "Bomb Bomb",
-          "fallback_mv_views": 43700000,
+          "fallback_mv_views": 38000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             16043
           ],
-          "dbkpop_post_slug": "kard-bomb-bomb-teaser-concept-photos",
+          "dbkpop_post_slug": "kard-bomb-bomb-concept-photos-hd-hr",
           "active_members": [
             "BM",
             "J.Seph",
@@ -3596,7 +6204,8 @@
           "fallback_mv_views": 52000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
-            45823
+            45823,
+            45629
           ],
           "dbkpop_post_slug": "monsta-x-shape-of-love-concept-photos-hr-hd-hq",
           "active_members": [
@@ -3613,7 +6222,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "MONSTA X",
           "lastfm_track": "No Limit / Rush Hour",
-          "fallback_mv_views": 44200000,
+          "fallback_mv_views": 45760000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             42755
@@ -3626,9 +6235,60 @@
             "Joohoney",
             "I.M"
           ]
+        },
+        {
+          "title": "Fatal Love",
+          "release_date": "2020-10-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Fatal Love",
+          "fallback_mv_views": 58240000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            33072,
+            33057
+          ],
+          "dbkpop_post_slug": "monsta-x-fatal-love-teaser-photos-2-ver-04-hd-hq",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "Fantasia X",
+          "release_date": "2020-05-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Fantasia X",
+          "fallback_mv_views": 48880000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            27757
+          ],
+          "dbkpop_post_slug": "monsta-x-fantasia-x-concept-photos-hd-hq-hr",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
         }
       ],
       "idols": [
+        {
+          "stage_name": "Shownu",
+          "wikidata_id": "Q24834621",
+          "wiki_en_slug": "Shownu",
+          "wiki_ko_slug": "셔누",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
         {
           "stage_name": "Minhyuk",
           "wikidata_id": "Q28746303",
@@ -3691,6 +6351,46 @@
             36423
           ],
           "dbkpop_post_slug": "shinee-atlantis-teaser-concept-photos-hd-hr",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho",
+            "Taemin"
+          ]
+        },
+        {
+          "title": "Don't Call Me",
+          "release_date": "2021-02-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "Don't Call Me",
+          "fallback_mv_views": 56320000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            34669,
+            34583
+          ],
+          "dbkpop_post_slug": "shinee-dont-call-me-teaser-photos-3-hd-hq",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho",
+            "Taemin"
+          ]
+        },
+        {
+          "title": "The Story Of Light",
+          "release_date": "2018-05-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "The Story Of Light",
+          "fallback_mv_views": 71680000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            10948,
+            10878
+          ],
+          "dbkpop_post_slug": "shinee-the-story-of-light-teaser-images-minho-and-onew",
           "active_members": [
             "Onew",
             "Key",

@@ -240,6 +240,10 @@ async function seed() {
       .where(and(eq(cards.idolId, idolId), eq(cards.comebackId, comebackId)))
       .limit(1);
 
+    const hasWebp = fs.existsSync(
+      path.join(process.cwd(), "public", "cards", `${imageKey}.webp`)
+    );
+
     if (existingCard) {
       await db
         .update(cards)
@@ -248,7 +252,7 @@ async function seed() {
           scoreTotal: c.score_total,
           scoreSnapshot: c.score_snapshot,
           imageKey,
-          isActive: true,
+          isActive: hasWebp,
         })
         .where(eq(cards.id, existingCard.id));
       activeStandardCardIds.push(existingCard.id);
@@ -262,7 +266,7 @@ async function seed() {
           scoreTotal: c.score_total,
           scoreSnapshot: c.score_snapshot,
           imageKey,
-          isActive: true,
+          isActive: hasWebp,
         })
         .returning({ id: cards.id });
       activeStandardCardIds.push(inserted.id);

@@ -212,11 +212,15 @@ class DbkpopClient:
         after_iso: str | None = None,
         before_iso: str | None = None,
         per_page: int = 40,
+        page: int = 1,
+        include_content: bool = False,
     ) -> list[dict[str, Any]]:
+        fields = "id,date,slug,title,content" if include_content else "id,date,slug,title"
         params: dict[str, Any] = {
             "tags": tag_id,
             "per_page": per_page,
-            "_fields": "id,date,slug,title",
+            "page": page,
+            "_fields": fields,
         }
         if after_iso:
             params["after"] = after_iso
@@ -226,6 +230,83 @@ class DbkpopClient:
             return list(self._wp_get("posts", params))
         except urllib.error.HTTPError:
             return []
+
+    def list_all_group_posts(
+        self,
+        tag_id: int,
+        *,
+        max_pages: int = 15,
+    ) -> list[dict[str, Any]]:
+        """Paginates through ALL dbkpop post stubs for a group tag (100/page)."""
+        all_posts: list[dict[str, Any]] = []
+        seen_ids: set[int] = set()
+        for page_num in range(1, max_pages + 1):
+            batch = self.list_group_posts(
+                tag_id,
+                per_page=100,
+                page=page_num,
+                include_content=False,
+            )
+            if not batch:
+                break
+            for p in batch:
+                pid = int(p["id"])
+                if pid not in seen_ids:
+                    seen_ids.add(pid)
+                    all_posts.append(p)
+            if len(batch) < 100:
+                break
+        return all_posts
+
+    def search_group_posts(
+        self,
+        group_name: str,
+        group_slug: str,
+        *,
+        max_pages: int = 5,
+    ) -> list[dict[str, Any]]:
+        """Finds untagged posts for a group via WP search, strictly matching the group in slug/title."""
+        slug_norm = group_slug.lower()
+        name_toks = _tokens(group_name)
+        results: list[dict[str, Any]] = []
+        seen_ids: set[int] = set()
+        for page_num in range(1, max_pages + 1):
+            params = {
+                "search": group_name,
+                "per_page": 100,
+                "page": page_num,
+                "_fields": "id,date,slug,title",
+            }
+            try:
+                batch = list(self._wp_get("posts", params))
+            except urllib.error.HTTPError:
+                break
+            if not batch:
+                break
+            for p in batch:
+                pid = int(p["id"])
+                if pid in seen_ids:
+                    continue
+                slug = str(p.get("slug", "")).lower()
+                title = str(p.get("title", {}).get("rendered", ""))
+                slug_toks = _tokens(slug)
+                title_toks = _tokens(title)
+                if (
+                    slug_norm in slug
+                    or _contains_token_seq(slug_toks, name_toks)
+                    or _contains_token_seq(title_toks, name_toks)
+                ):
+                    seen_ids.add(pid)
+                    results.append(p)
+            if len(batch) < 100:
+                break
+        return results
+
+    @staticmethod
+    def extract_full_images_from_post(post: dict[str, Any]) -> list[str]:
+        html = post.get("content", {}).get("rendered", "") or ""
+        urls = sorted(set(IMAGE_URL_RE.findall(html)))
+        return [u for u in urls if not WP_THUMB_SUFFIX_RE.search(u)]
 
     def get_post_images(self, post_id: int) -> tuple[dict[str, Any] | None, list[str]]:
         try:
