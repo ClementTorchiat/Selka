@@ -15,6 +15,7 @@ import {
   type FamilyProgressDTO,
   type GroupMasteryDTO,
   MAX_BOOSTER_CHARGES,
+  RARITY_META,
   RENAISSANCE_THRESHOLD_PCT,
   computeBoosterCharges,
   computeMasteryMilestone,
@@ -146,9 +147,11 @@ export async function getDashboardData(
       wishlisted: wishlistSet.has(card.id),
     }))
     .sort((a, b) => {
-      if (a.rarity === "iconic" && b.rarity !== "iconic") return -1;
-      if (b.rarity === "iconic" && a.rarity !== "iconic") return 1;
-      return b.scoreTotal - a.scoreTotal;
+      const rarityDiff =
+        RARITY_META[b.rarity].order - RARITY_META[a.rarity].order;
+      if (rarityDiff !== 0) return rarityDiff;
+      if (b.scoreTotal !== a.scoreTotal) return b.scoreTotal - a.scoreTotal;
+      return a.id - b.id;
     })
     .map((card, index) => ({
       ...card,

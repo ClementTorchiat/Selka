@@ -2,18 +2,29 @@ from __future__ import annotations
 
 import math
 import statistics
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date, datetime, timezone
 from typing import Any, Mapping, Sequence
 
 from .config import (
+    BALANCE_WEIGHT_GLOBAL,
+    BALANCE_WEIGHT_GROUP,
     FORMULA_VERSION,
     INDICATIVE_THRESHOLDS,
     LASTFM_LOG_MIN,
     LASTFM_LOG_SPAN,
+    MAX_EPIC_PER_IDOL,
+    MAX_LEGENDARY_PER_GROUP,
+    MAX_LEGENDARY_PER_IDOL,
+    MAX_MYTHIC_PER_COMEBACK,
+    MAX_MYTHIC_PER_GROUP,
+    MV_AGE_EXPONENT,
     MV_AGE_FLOOR_YEARS,
     MV_LOG_MIN,
     MV_LOG_SPAN,
+    MYTHIC_GLOBAL_FLOOR,
+    MYTHIC_MEGA_ICON_THRESHOLD,
     TARGET_PERCENTILES,
     WEIGHT_B,
     WEIGHT_C,
@@ -66,15 +77,15 @@ def compute_age_years(release_date: date, reference_date: date | None = None) ->
 
 
 def compute_adjusted_mv_views(mv_views: float, age_years: float) -> float:
-    """Age-adjusted MV views (GDD 4.2.2): V_ajuste = V_MV / sqrt(max(Age_ans, 0.5))."""
+    """Age-adjusted MV views (v1.2 balanced): V_ajuste = V_MV / max(Age_ans, 1.0)^0.25."""
     if mv_views <= 0:
         return 0.0
     effective_age = max(age_years, MV_AGE_FLOOR_YEARS)
-    return mv_views / math.sqrt(effective_age)
+    return mv_views / (effective_age ** MV_AGE_EXPONENT)
 
 
 def compute_score_c_youtube(mv_views: float, age_years: float) -> tuple[float, float]:
-    """YouTube component of comeback impact C (GDD 4.2.2). Returns (score, V_ajuste)."""
+    """YouTube component of comeback impact C. Returns (score, V_ajuste)."""
     adjusted = compute_adjusted_mv_views(mv_views, age_years)
     if adjusted <= 0:
         return 0.0, 0.0
@@ -83,7 +94,7 @@ def compute_score_c_youtube(mv_views: float, age_years: float) -> tuple[float, f
 
 
 def compute_score_c_lastfm(listeners: float) -> float:
-    """Last.fm anti-ad component of comeback impact C (GDD 4.2.2)."""
+    """Last.fm anti-ad component of comeback impact C (legacy optional)."""
     if listeners <= 0:
         return 0.0
     raw = ((math.log10(listeners) - LASTFM_LOG_MIN) / LASTFM_LOG_SPAN) * 100.0
@@ -94,18 +105,41 @@ def compute_score_c(
     mv_views: float,
     age_years: float,
     lastfm_listeners: float | None = None,
+    deezer_score: float | None = None,
+    has_real_youtube: bool = True,
 ) -> tuple[float, float, float, float | None]:
-    """Comeback impact C (GDD 4.2.2).
-    Uses 50/50 blend between YouTube adjusted score and Last.fm score when Last.fm
-    listeners are available; otherwise falls back to YouTube score alone.
+    """Comeback impact C (v1.2):
+    - When real YouTube MV + Deezer streaming rank are both present:
+      70% YouTube MV (all-time iconic reach) + 30% Deezer streaming popularity.
+    - When only real YouTube MV is present: 100% YouTube MV.
+    - When only Deezer is present: 100% Deezer.
+    - Otherwise conservative fallback baseline (capped at 45).
     Returns (score_c, adjusted_mv_views, score_c_youtube, score_c_lastfm).
     """
     c_yt, adjusted = compute_score_c_youtube(mv_views, age_years)
-    if lastfm_listeners is not None and lastfm_listeners > 0:
-        c_lfm = compute_score_c_lastfm(lastfm_listeners)
-        c_final = 0.5 * c_yt + 0.5 * c_lfm
+    c_lfm = (
+        compute_score_c_lastfm(lastfm_listeners)
+        if (lastfm_listeners is not None and lastfm_listeners > 0)
+        else None
+    )
+
+    if has_real_youtube and mv_views > 0:
+        if deezer_score is not None:
+            c_final = 0.70 * c_yt + 0.30 * clamp(deezer_score)
+        elif c_lfm is not None:
+            c_final = 0.60 * c_yt + 0.40 * c_lfm
+        else:
+            c_final = c_yt
         return c_final, adjusted, c_yt, c_lfm
-    return c_yt, adjusted, c_yt, None
+
+    if deezer_score is not None:
+        return clamp(deezer_score), adjusted, 0.0, c_lfm
+
+    if c_lfm is not None:
+        return c_lfm, adjusted, 0.0, c_lfm
+
+    # Conservative fallback when neither real YouTube MV nor Deezer exists
+    return min(45.0, c_yt * 0.55), adjusted, c_yt, None
 
 
 def normalize_kprofiles_shares(
@@ -219,6 +253,12 @@ def score_card(
     mv_views: float,
     mv_age_years: float,
     youtube_source: str,
+    youtube_mv_id: str | None = None,
+    youtube_mv_title: str | None = None,
+    deezer_rank: int | None = None,
+    deezer_score: float | None = None,
+    deezer_source: str = "unavailable",
+    deezer_track_title: str | None = None,
     lastfm_listeners: float | None = None,
     lastfm_source: str = "unavailable",
     thresholds: RarityThresholds = INDICATIVE_THRESHOLDS,
@@ -237,10 +277,13 @@ def score_card(
         )
 
     score_i = compute_score_i(effective_wiki_views)
+    has_real_youtube = youtube_source != "dataset_fallback" and mv_views > 0
     score_c, adjusted_mv_views, c_yt, c_lfm = compute_score_c(
         mv_views=mv_views,
         age_years=mv_age_years,
         lastfm_listeners=lastfm_listeners,
+        deezer_score=deezer_score,
+        has_real_youtube=has_real_youtube,
     )
     score_b = compute_score_b(active_member_count, kprofiles_share)
     score_s = compute_score_s(score_i, score_c, score_b)
@@ -260,11 +303,17 @@ def score_card(
             "score_i": round(score_i, 2),
         },
         "comeback": {
-            "mv_views": round(mv_views),
+            "mv_views": round(mv_views) if has_real_youtube else 0,
             "age_years": round(mv_age_years, 3),
-            "adjusted_mv_views": round(adjusted_mv_views),
+            "adjusted_mv_views": round(adjusted_mv_views) if has_real_youtube else 0,
             "youtube_source": youtube_source,
-            "score_c_youtube": round(c_yt, 2),
+            "youtube_mv_id": youtube_mv_id,
+            "youtube_mv_title": youtube_mv_title,
+            "score_c_youtube": round(c_yt, 2) if has_real_youtube else None,
+            "deezer_rank": int(deezer_rank) if deezer_rank is not None else None,
+            "deezer_source": deezer_source,
+            "deezer_track_title": deezer_track_title,
+            "score_c_deezer": round(deezer_score, 2) if deezer_score is not None else None,
             "lastfm_listeners": round(lastfm_listeners)
             if lastfm_listeners is not None
             else None,
@@ -294,3 +343,121 @@ def score_card(
         rarity=rarity,
         score_snapshot=snapshot,
     )
+
+
+def apply_balanced_rarities(results: Sequence[CardScoreResult]) -> RarityThresholds:
+    """Applies Option B balanced rarity distribution across the catalog:
+    - Computes S_final = 0.80 * S_global + 0.20 * R_group (intra-group percentile).
+    - Enforces global prestige floor on Mythic (S_global >= 48.0), max 6 Mythics/group,
+      max 2 Mythics/comeback era, max 2/idol for mega-icons (S_global >= 68) else 1/idol.
+    - Enforces max 8 Legendaries/group, max 2/idol, and max 4 Epics/idol.
+    - Updates each CardScoreResult & its score_snapshot in place and returns effective thresholds.
+    """
+    if not results:
+        return INDICATIVE_THRESHOLDS
+
+    by_group: dict[str, list[CardScoreResult]] = defaultdict(list)
+    s_global_map: dict[int, float] = {}
+    for res in results:
+        s_global_map[id(res)] = round(res.score_total, 2)
+        by_group[res.group_slug].append(res)
+
+    r_group_map: dict[int, float] = {}
+    for items in by_group.values():
+        items.sort(
+            key=lambda x: (
+                s_global_map[id(x)],
+                x.score_c,
+                int(x.score_snapshot["comeback"].get("mv_views") or 0),
+                x.stage_name,
+            )
+        )
+        n = len(items)
+        for idx, item in enumerate(items):
+            rg = 100.0 if n <= 1 else (idx / (n - 1)) * 100.0
+            r_group_map[id(item)] = round(rg, 2)
+            sg = s_global_map[id(item)]
+            item.score_total = round(
+                BALANCE_WEIGHT_GLOBAL * sg + BALANCE_WEIGHT_GROUP * rg, 2
+            )
+
+    total = len(results)
+    target_mythic = round(total * 0.02)
+    target_legendary = round(total * 0.06)
+    target_epic = round(total * 0.12)
+    target_rare = round(total * 0.20)
+    target_uncommon = round(total * 0.30)
+
+    ranked = sorted(
+        results,
+        key=lambda x: (
+            x.score_total,
+            s_global_map[id(x)],
+            x.score_c,
+            int(x.score_snapshot["comeback"].get("mv_views") or 0),
+        ),
+        reverse=True,
+    )
+
+    m_idol: Counter[tuple[str, str]] = Counter()
+    m_group: Counter[str] = Counter()
+    m_cb: Counter[tuple[str, str]] = Counter()
+    l_idol: Counter[tuple[str, str]] = Counter()
+    l_group: Counter[str] = Counter()
+    e_idol: Counter[tuple[str, str]] = Counter()
+    counts: Counter[str] = Counter()
+
+    for item in ranked:
+        sg = s_global_map[id(item)]
+        rg = r_group_map[id(item)]
+        ikey = (item.group_slug, item.stage_name)
+        gkey = item.group_slug
+        ckey = (item.group_slug, item.comeback_title)
+        idol_mythic_cap = 2 if sg >= MYTHIC_MEGA_ICON_THRESHOLD else 1
+
+        if (
+            counts["mythic"] < target_mythic
+            and sg >= MYTHIC_GLOBAL_FLOOR
+            and m_idol[ikey] < idol_mythic_cap
+            and m_group[gkey] < MAX_MYTHIC_PER_GROUP
+            and m_cb[ckey] < MAX_MYTHIC_PER_COMEBACK
+        ):
+            tier = "mythic"
+            m_idol[ikey] += 1
+            m_group[gkey] += 1
+            m_cb[ckey] += 1
+        elif (
+            counts["legendary"] < target_legendary
+            and l_idol[ikey] < MAX_LEGENDARY_PER_IDOL
+            and l_group[gkey] < MAX_LEGENDARY_PER_GROUP
+        ):
+            tier = "legendary"
+            l_idol[ikey] += 1
+            l_group[gkey] += 1
+        elif counts["epic"] < target_epic and e_idol[ikey] < MAX_EPIC_PER_IDOL:
+            tier = "epic"
+            e_idol[ikey] += 1
+        elif counts["rare"] < target_rare:
+            tier = "rare"
+        elif counts["uncommon"] < target_uncommon:
+            tier = "uncommon"
+        else:
+            tier = "common"
+
+        counts[tier] += 1
+        item.rarity = tier
+        item.score_snapshot["score_total"] = round(item.score_total, 2)
+        item.score_snapshot["rarity"] = tier
+        item.score_snapshot["balance"] = {
+            "mode": "option_b_balanced",
+            "s_global": round(sg, 2),
+            "r_group": round(rg, 2),
+            "s_final": round(item.score_total, 2),
+            "global_weight": BALANCE_WEIGHT_GLOBAL,
+            "group_weight": BALANCE_WEIGHT_GROUP,
+        }
+
+    thresholds = compute_percentile_thresholds([r.score_total for r in results])
+    for item in results:
+        item.score_snapshot["thresholds_frozen"] = thresholds.to_dict()
+    return thresholds

@@ -230,9 +230,28 @@ export function CardDetailDialog({
 
                   {/* C — Impact Comeback (35%) */}
                   <ScoreBar
-                    label="C · Impact Comeback MV (35 %)"
+                    label="C · Impact Comeback (35 %)"
                     value={snap.comeback.score_c}
-                    detail={`${formatCompact(snap.comeback.mv_views)} vues MV · ajusté ${formatCompact(snap.comeback.adjusted_mv_views)} (${snap.comeback.age_years.toFixed(1)} ans)`}
+                    detail={(() => {
+                      const parts: string[] = [];
+                      if (snap.comeback.mv_views > 0) {
+                        parts.push(
+                          `YouTube MV : ${formatCompact(snap.comeback.mv_views)} vues (${snap.comeback.age_years.toFixed(1)} ans)`
+                        );
+                      }
+                      if (
+                        snap.comeback.deezer_rank != null &&
+                        snap.comeback.deezer_rank > 0
+                      ) {
+                        parts.push(
+                          `Deezer : rang ${formatCompact(snap.comeback.deezer_rank)}`
+                        );
+                      }
+                      if (parts.length === 0) {
+                        return "Estimation de secours (aucun signal externe disponible)";
+                      }
+                      return parts.join(" · ");
+                    })()}
                     barClass="bg-violet-400"
                   />
 
@@ -244,12 +263,31 @@ export function CardDetailDialog({
                     barClass="bg-sky-400"
                   />
 
+                  {/* Équilibrage hybride Option B (80 % Prestige Global + 20 % Rang Groupe) */}
+                  {snap.balance && (
+                    <ScoreBar
+                      label="Rang intra-groupe (20 % du score final)"
+                      value={snap.balance.r_group}
+                      detail={`Prestige global ${snap.balance.s_global.toFixed(1)} (80 %) + Rang groupe ${snap.balance.r_group.toFixed(1)} (20 %) = S ${snap.balance.s_final.toFixed(2)}`}
+                      barClass="bg-amber-400"
+                    />
+                  )}
+
                   <p className="pt-1 text-[11px] text-zinc-400">
-                    Rareté figée définitivement (GDD 3.2) · Sources :{" "}
+                    Rareté figée définitivement · Sources :{" "}
                     <code className="text-zinc-300">{snap.wiki.source}</code>,{" "}
                     <code className="text-zinc-300">
                       {snap.comeback.youtube_source}
                     </code>
+                    {snap.comeback.deezer_source &&
+                    snap.comeback.deezer_source !== "unavailable" ? (
+                      <>
+                        ,{" "}
+                        <code className="text-zinc-300">
+                          {snap.comeback.deezer_source}
+                        </code>
+                      </>
+                    ) : null}
                     {snap.comeback.lastfm_listeners
                       ? `, lastfm (${formatCompact(snap.comeback.lastfm_listeners)} auditeurs)`
                       : ""}

@@ -54,7 +54,13 @@ export interface ScoreSnapshot {
     age_years: number;
     adjusted_mv_views: number;
     youtube_source: string;
-    score_c_youtube: number;
+    youtube_mv_id?: string | null;
+    youtube_mv_title?: string | null;
+    score_c_youtube: number | null;
+    deezer_rank?: number | null;
+    deezer_source?: string;
+    deezer_track_title?: string | null;
+    score_c_deezer?: number | null;
     lastfm_listeners: number | null;
     lastfm_source: string;
     score_c_lastfm: number | null;
@@ -65,6 +71,14 @@ export interface ScoreSnapshot {
     share: number;
     source: string;
     score_b: number;
+  };
+  balance?: {
+    mode: string;
+    s_global: number;
+    r_group: number;
+    s_final: number;
+    global_weight: number;
+    group_weight: number;
   };
   score_total: number;
   rarity: string;

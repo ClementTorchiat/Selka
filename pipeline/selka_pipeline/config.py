@@ -10,19 +10,33 @@ DEFAULT_DATA_FILE = PIPELINE_DIR / "data" / "sample_groups.json"
 DEFAULT_CACHE_DIR = PIPELINE_DIR / "data" / "cache"
 DEFAULT_OUTPUT_DIR = PIPELINE_DIR / "data" / "output"
 
-FORMULA_VERSION = "v1.1"
+FORMULA_VERSION = "v1.2-balanced"
 
 # GDD Section 4.1 — Weights (Chemin 2: 1 Idol x 1 Comeback)
 WEIGHT_I = 0.55
 WEIGHT_C = 0.35
 WEIGHT_B = 0.10
 
+# Option B balanced hybrid weights: 80% global prestige + 20% intra-group rank
+BALANCE_WEIGHT_GLOBAL = 0.80
+BALANCE_WEIGHT_GROUP = 0.20
+
+# Option B rarity distribution guardrails
+MYTHIC_GLOBAL_FLOOR = 48.0
+MYTHIC_MEGA_ICON_THRESHOLD = 68.0
+MAX_MYTHIC_PER_GROUP = 6
+MAX_MYTHIC_PER_COMEBACK = 2
+MAX_LEGENDARY_PER_GROUP = 8
+MAX_LEGENDARY_PER_IDOL = 2
+MAX_EPIC_PER_IDOL = 4
+
 # GDD Section 4.2 — Normalization bounds
 WIKI_LOG_MIN = 4.0      # 10^4 views -> 0 pt
 WIKI_LOG_SPAN = 3.0     # 10^7 views -> 100 pts
 WIKI_FALLBACK_FACTOR = 0.25
 
-MV_AGE_FLOOR_YEARS = 0.5
+MV_AGE_FLOOR_YEARS = 1.0
+MV_AGE_EXPONENT = 0.25  # Fourth-root age dampening: fair to both classics & recent hits
 MV_LOG_MIN = 5.0        # 10^5 adjusted views -> 0 pt
 MV_LOG_SPAN = 4.0       # 10^9 adjusted views -> 100 pts
 
