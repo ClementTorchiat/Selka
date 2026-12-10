@@ -1,14 +1,38 @@
 import { sql } from "drizzle-orm";
-import { getDb } from "./index";
+import { getDb, getDbDriver } from "./index";
 
-let initialized = false;
+interface BootstrapState {
+  initialized?: boolean;
+  promise?: Promise<void>;
+}
+
+const globalForBootstrap = globalThis as unknown as {
+  __selkaBootstrapState?: BootstrapState;
+};
+const bootstrapState: BootstrapState =
+  (globalForBootstrap.__selkaBootstrapState ??= {});
 
 /**
  * Ensures all GDD v1.1 + Better Auth PostgreSQL enums, tables, and indexes exist.
- * Idempotent on both PGlite (embedded Postgres) and external PostgreSQL (Docker/Neon/Supabase).
+ * Idempotent and concurrency-safe on both PGlite (embedded Postgres) and external PostgreSQL.
  */
 export async function ensureSchemaInitialized(): Promise<void> {
-  if (initialized) return;
+  if (bootstrapState.initialized) return;
+  if (bootstrapState.promise) return bootstrapState.promise;
+
+  bootstrapState.promise = runSchemaInit()
+    .then(() => {
+      bootstrapState.initialized = true;
+    })
+    .catch((err) => {
+      bootstrapState.promise = undefined;
+      throw err;
+    });
+
+  return bootstrapState.promise;
+}
+
+async function runSchemaInit(): Promise<void> {
   const db = getDb();
 
   await db.execute(sql`
@@ -228,5 +252,7 @@ export async function ensureSchemaInitialized(): Promise<void> {
     CREATE INDEX IF NOT EXISTS trade_items_trade_idx ON trade_items(trade_id);
   `);
 
-  initialized = true;
+  if (getDbDriver() === "pglite") {
+    await db.execute(sql`CHECKPOINT`);
+  }
 }

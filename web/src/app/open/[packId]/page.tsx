@@ -1,6 +1,6 @@
 import { headers } from "next/headers";
 import { PackOpeningArena } from "@/components/PackOpeningArena";
-import { auth, isDevAuthEnabled } from "@/lib/auth";
+import { getServerSession, isDevAuthEnabled } from "@/lib/auth";
 import { getDashboardData } from "@/lib/catalog";
 import type { CatalogCardDTO } from "@/lib/game";
 import { filterCardsForPack, getBoosterPack } from "@/lib/packs";
@@ -62,7 +62,7 @@ export default async function OpenPackPage({ params }: OpenPackPageProps) {
   const pack = getBoosterPack(packId);
 
   const hdrs = await headers();
-  const session = await auth.api.getSession({ headers: hdrs });
+  const session = await getServerSession(hdrs);
   const dashboard = await getDashboardData(session?.user?.id ?? null);
 
   const packCards = filterCardsForPack(dashboard.cards, pack);

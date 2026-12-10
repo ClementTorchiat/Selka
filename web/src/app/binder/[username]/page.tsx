@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Lock } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { PublicBinderView } from "@/components/PublicBinderView";
-import { auth } from "@/lib/auth";
+import { getServerSession } from "@/lib/auth";
 import { getPublicBinderByUsername } from "@/lib/binder";
 import { getDashboardData } from "@/lib/catalog";
 
@@ -20,7 +20,7 @@ export default async function PublicBinderPage({
     getPublicBinderByUsername(decoded),
     headers(),
   ]);
-  const session = await auth.api.getSession({ headers: hdrs });
+  const session = await getServerSession(hdrs);
 
   if (result.status === "not_found") {
     return (

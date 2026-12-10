@@ -8,13 +8,13 @@ import { getDb } from "@/db";
 import { ensureSchemaInitialized } from "@/db/bootstrap";
 import { groups, idols } from "@/db/schema";
 import { checkIsAdminUserId, getAdminCardsList } from "@/lib/admin";
-import { auth } from "@/lib/auth";
+import { getServerSession } from "@/lib/auth";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminPage() {
   const hdrs = await headers();
-  const session = await auth.api.getSession({ headers: hdrs });
+  const session = await getServerSession(hdrs);
   const isAdmin = await checkIsAdminUserId(session?.user?.id ?? null);
 
   if (!isAdmin) {

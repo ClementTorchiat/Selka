@@ -2,6 +2,7 @@ import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
 import { getDb } from "@/db";
+import { ensureSchemaInitialized } from "@/db/bootstrap";
 import { accounts, sessions, users, verifications } from "@/db/schema";
 
 const discordClientId = process.env.DISCORD_CLIENT_ID?.trim();
@@ -54,3 +55,8 @@ export const auth = betterAuth({
   },
   plugins: [nextCookies()],
 });
+
+export async function getServerSession(hdrs: Headers) {
+  await ensureSchemaInitialized();
+  return auth.api.getSession({ headers: hdrs });
+}

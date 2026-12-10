@@ -1,13 +1,13 @@
 import type { ReactNode } from "react";
 import { headers } from "next/headers";
 import { checkIsAdminUserId } from "@/lib/admin";
-import { auth, isDevAuthEnabled, isDiscordConfigured } from "@/lib/auth";
+import { getServerSession, isDevAuthEnabled, isDiscordConfigured } from "@/lib/auth";
 import { getDashboardData } from "@/lib/catalog";
 import { AppNavbar } from "./AppNavbar";
 
 export async function AppShell({ children }: { children: ReactNode }) {
   const hdrs = await headers();
-  const session = await auth.api.getSession({ headers: hdrs });
+  const session = await getServerSession(hdrs);
   const userId = session?.user?.id ?? null;
 
   const [dashboard, isAdmin] = await Promise.all([

@@ -12,10 +12,31 @@ interface GlobalDbState {
   pglite?: PGlite;
   pool?: Pool;
   driver?: "pglite" | "postgres";
+  shutdownHookRegistered?: boolean;
 }
 
 const globalForDb = globalThis as unknown as { __selkaDbState?: GlobalDbState };
 const state: GlobalDbState = (globalForDb.__selkaDbState ??= {});
+
+function registerShutdownHooks(): void {
+  if (state.shutdownHookRegistered) return;
+  state.shutdownHookRegistered = true;
+
+  const handleSignal = (signal: NodeJS.Signals) => {
+    const hasOtherListeners = process.listenerCount(signal) > 1;
+    void closeDb().finally(() => {
+      if (!hasOtherListeners) {
+        process.exit(0);
+      }
+    });
+  };
+
+  process.once("beforeExit", () => {
+    void closeDb();
+  });
+  process.once("SIGINT", () => handleSignal("SIGINT"));
+  process.once("SIGTERM", () => handleSignal("SIGTERM"));
+}
 
 function resolveDatabaseUrl(): string {
   return process.env.DATABASE_URL?.trim() || "pglite://.pglite-data";
@@ -39,6 +60,7 @@ export function getDb(): SelkaDb {
     state.pglite = client;
     state.driver = "pglite";
     state.db = drizzlePglite(client, { schema }) as unknown as SelkaDb;
+    registerShutdownHooks();
     return state.db;
   }
 
@@ -53,12 +75,27 @@ export const db = getDb();
 
 export async function closeDb(): Promise<void> {
   if (state.pglite) {
-    await state.pglite.close();
+    const pglite = state.pglite;
     state.pglite = undefined;
+    try {
+      await pglite.exec("CHECKPOINT;");
+    } catch {
+      // Ignore checkpoint errors during shutdown
+    }
+    try {
+      await pglite.close();
+    } catch {
+      // Ignore close errors if already closed
+    }
   }
   if (state.pool) {
-    await state.pool.end();
+    const pool = state.pool;
     state.pool = undefined;
+    try {
+      await pool.end();
+    } catch {
+      // Ignore close errors if already ended
+    }
   }
   state.db = undefined;
 }

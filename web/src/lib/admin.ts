@@ -6,7 +6,7 @@ import { eq } from "drizzle-orm";
 import { getDb } from "@/db";
 import { ensureSchemaInitialized } from "@/db/bootstrap";
 import { cards, comebacks, groups, idols, users, type Rarity } from "@/db/schema";
-import { auth, isDevAuthEnabled } from "@/lib/auth";
+import { getServerSession, isDevAuthEnabled } from "@/lib/auth";
 import type { CatalogCardDTO } from "@/lib/game";
 
 const execFileAsync = promisify(execFile);
@@ -51,7 +51,7 @@ export async function checkIsAdminUserId(userId: string | null): Promise<boolean
 }
 
 export async function requireAdminSession(request: Request): Promise<string | null> {
-  const session = await auth.api.getSession({ headers: request.headers });
+  const session = await getServerSession(request.headers);
   const userId = session?.user?.id ?? null;
   if (!(await checkIsAdminUserId(userId))) return null;
   return userId;
