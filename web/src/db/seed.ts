@@ -64,6 +64,9 @@ const GROUP_ACCENTS: Record<string, string> = {
   enhypen: "#fb923c",
   ateez: "#f97316",
   nmixx: "#2dd4bf",
+  illit: "#f9a8d4",
+  babymonster: "#f43f5e",
+  "fifty-fifty": "#67e8f9",
   "kiss-of-life": "#fb7185",
   stayc: "#fbbf24",
   kep1er: "#c084fc",
@@ -90,6 +93,7 @@ function slugify(value: string): string {
   return value
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^\x00-\x7f]/g, "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");

@@ -23,6 +23,9 @@ const GIRL_GROUPS = [
   "itzy",
   "gi-dle",
   "nmixx",
+  "illit",
+  "babymonster",
+  "fifty-fifty",
   "kiss-of-life",
   "stayc",
   "kep1er",
@@ -75,6 +78,9 @@ const GEN45_NEW_WAVE = [
   "enhypen",
   "ateez",
   "nmixx",
+  "illit",
+  "babymonster",
+  "fifty-fifty",
   "kiss-of-life",
   "stayc",
   "kep1er",
@@ -84,6 +90,9 @@ const GEN45_NEW_WAVE = [
 ];
 
 const RISING_GEMS = [
+  "illit",
+  "babymonster",
+  "fifty-fifty",
   "kiss-of-life",
   "stayc",
   "dreamcatcher",

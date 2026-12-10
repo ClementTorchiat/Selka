@@ -408,7 +408,7 @@ class DbkpopClient:
             m: [] for m in active_members
         }
 
-        for post_stub in candidate_posts[:5]:
+        for post_stub in candidate_posts[:14]:
             post, urls = self.get_post_images(int(post_stub["id"]))
             if not post or not urls:
                 continue

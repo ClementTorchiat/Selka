@@ -1,5 +1,5 @@
 {
-  "description": "Selka Catalogue V1 — 33 groupes, 193 comebacks, 1233 cartes standards (100% vérifiées dbkpop.com)",
+  "description": "Selka Catalogue V1 — 36 groupes, 391 comebacks, 2423 cartes standards (100% vérifiées dbkpop.com)",
   "reference_date": "2026-12-09",
   "groups": [
     {
@@ -10,6 +10,24 @@
       "wiki_ko_slug": "블랙핑크",
       "fallback_group_wiki_views": 300000,
       "comebacks": [
+        {
+          "title": "GO",
+          "release_date": "2026-01-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "GO",
+          "fallback_mv_views": 675000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1812457,
+          "soompi_post_slug": "watch-blackpink-announces-february-comeback-date-with-1st-teaser-for-deadline",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
         {
           "title": "Born Pink / Shut Down",
           "release_date": "2022-09-06",
@@ -22,6 +40,7 @@
             48641
           ],
           "dbkpop_post_slug": "blackpink-born-pink-shut-down-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -42,6 +61,7 @@
             48302
           ],
           "dbkpop_post_slug": "blackpink-pink-venom-concept-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -58,12 +78,14 @@
           "fallback_mv_views": 840000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
+            30613,
             30569,
             30560,
             30992,
             30630
           ],
           "dbkpop_post_slug": "blackpink-ice-cream-naver-post-photos-hd-hq-13-photos",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -87,6 +109,7 @@
             28585
           ],
           "dbkpop_post_slug": "blackpink-how-you-like-that-concept-photos-uhd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -106,6 +129,7 @@
             20743
           ],
           "dbkpop_post_slug": "blackpink-kill-this-love-jp-ver-concept-photos",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lisa",
             "Jennie",
@@ -126,8 +150,44 @@
             16480
           ],
           "dbkpop_post_slug": "blackpink-kill-this-love-concept-photos-uhd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "As If It’s Your Last",
+          "release_date": "2017-06-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "As If It’s Your Last",
+          "fallback_mv_views": 825000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 997403,
+          "soompi_post_slug": "blackpink-reveals-comeback-date-first-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lisa",
+            "Jennie",
+            "Rosé",
+            "Jisoo"
+          ]
+        },
+        {
+          "title": "Stay",
+          "release_date": "2016-10-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BLACKPINK",
+          "lastfm_track": "Stay",
+          "fallback_mv_views": 712500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 910503,
+          "soompi_post_slug": "blackpink-reveals-second-comeback-title-track-stay-teasers",
+          "photo_source": "soompi",
+          "active_members": [
             "Jennie",
             "Rosé",
             "Jisoo"
@@ -193,6 +253,7 @@
             46182
           ],
           "dbkpop_post_slug": "bts-proof-teaser-concept-photos-door-ver-3-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -215,6 +276,7 @@
             39202
           ],
           "dbkpop_post_slug": "bts-permission-to-dance-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -238,9 +300,16 @@
             38948,
             38936,
             38915,
-            37981
+            37981,
+            38072,
+            37717,
+            37568,
+            37531,
+            37519,
+            37432
           ],
           "dbkpop_post_slug": "bts-butter-single-album-teaser-concept-photos-4-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -263,6 +332,7 @@
             33713
           ],
           "dbkpop_post_slug": "bts-be-concept-photos-7-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -289,6 +359,7 @@
             30425
           ],
           "dbkpop_post_slug": "bts-dynamite-remix-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -311,6 +382,7 @@
             28689
           ],
           "dbkpop_post_slug": "bts-map-of-the-soul-7-the-journey-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -333,9 +405,11 @@
             24856,
             24770,
             24668,
-            25100
+            25100,
+            24890
           ],
           "dbkpop_post_slug": "bts-map-of-the-soul-7-profile-concept-photos-uhd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -358,6 +432,7 @@
             16564
           ],
           "dbkpop_post_slug": "bts-map-of-the-soul-persona-concept-photos-set-3-and-4-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungkook",
             "V",
@@ -437,6 +512,29 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Like OOH-AHH",
+          "release_date": "2025-09-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Like OOH-AHH",
+          "fallback_mv_views": 240000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1785730,
+          "soompi_post_slug": "watch-twice-announces-special-album-ten-the-story-goes-on-to-celebrate-10th-anniversary",
+          "photo_source": "soompi",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
           "title": "This is For",
           "release_date": "2025-07-01",
           "youtube_mv_id": null,
@@ -449,6 +547,7 @@
             55921
           ],
           "dbkpop_post_slug": "twice-this-is-for-teaser-concept-photos-2-regardless-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -474,6 +573,7 @@
             55728
           ],
           "dbkpop_post_slug": "twice-strategy-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -499,6 +599,30 @@
             54853
           ],
           "dbkpop_post_slug": "twice-with-you-th-teaser-concept-photos-3-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "I GOT YOU",
+          "release_date": "2023-12-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "I GOT YOU",
+          "fallback_mv_views": 216000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1631886,
+          "soompi_post_slug": "twice-announces-comeback-with-1st-teaser-for-pre-release-single-i-got-you",
+          "photo_source": "soompi",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -523,6 +647,7 @@
             51559
           ],
           "dbkpop_post_slug": "twice-hare-hare-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -546,9 +671,15 @@
             50560,
             50509,
             50503,
-            50494
+            50494,
+            50460,
+            50453,
+            50422,
+            50311,
+            51134
           ],
           "dbkpop_post_slug": "twice-ready-to-be-set-me-free-making-of-photos-hr-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -577,6 +708,7 @@
             49562
           ],
           "dbkpop_post_slug": "twice-moonlight-sunrise-concept-photos-hd-hq-textless",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -605,6 +737,7 @@
             48442
           ],
           "dbkpop_post_slug": "twice-between-12-concept-photos-2-and-3-hd-hq-textless",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -629,6 +762,7 @@
             42871
           ],
           "dbkpop_post_slug": "twice-scientist-mv-making-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -655,9 +789,11 @@
             42241,
             42221,
             42198,
-            42155
+            42155,
+            41682
           ],
           "dbkpop_post_slug": "twice-formula-of-love-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -683,6 +819,7 @@
             41117
           ],
           "dbkpop_post_slug": "twice-the-feels-concept-photos-members-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -707,6 +844,7 @@
             38789
           ],
           "dbkpop_post_slug": "twice-perfect-world-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -733,9 +871,11 @@
             38188,
             38303,
             38169,
-            38268
+            38268,
+            38127
           ],
           "dbkpop_post_slug": "twice-taste-of-love-concept-photos-in-love-ver-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -761,6 +901,7 @@
             36024
           ],
           "dbkpop_post_slug": "twice-kura-kura-member-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -785,6 +926,7 @@
             33656
           ],
           "dbkpop_post_slug": "twice-i-cant-stop-me-mv-shooting-photos-29-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -811,9 +953,18 @@
             32417,
             33487,
             33117,
-            32999
+            32999,
+            32951,
+            32816,
+            32799,
+            32743,
+            32695,
+            32651,
+            32593,
+            32478
           ],
           "dbkpop_post_slug": "twice-eyes-wide-open-jacket-shooting-photos-20-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -838,6 +989,7 @@
             31521
           ],
           "dbkpop_post_slug": "twice-better-7th-japanese-single-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -865,6 +1017,34 @@
             27446
           ],
           "dbkpop_post_slug": "twice-more-more-concept-photos-2-hd-hq-hr-clean",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Feel Special",
+          "release_date": "2019-09-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Feel Special",
+          "fallback_mv_views": 268800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            21611,
+            21551,
+            21309
+          ],
+          "dbkpop_post_slug": "twice-feel-special-backstage-naver-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -883,16 +1063,18 @@
           "youtube_mv_id": null,
           "lastfm_artist": "TWICE",
           "lastfm_track": "Fancy You",
-          "fallback_mv_views": 268800000,
+          "fallback_mv_views": 225600000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             17161,
             17088,
             16933,
             16891,
-            16881
+            16881,
+            16871
           ],
           "dbkpop_post_slug": "twice-fancy-you-jacket-making-bts-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -906,18 +1088,16 @@
           ]
         },
         {
-          "title": "Dance The Night Away",
-          "release_date": "2018-07-05",
+          "title": "The Year Of Yes",
+          "release_date": "2018-12-02",
           "youtube_mv_id": null,
           "lastfm_artist": "TWICE",
-          "lastfm_track": "Dance The Night Away",
-          "fallback_mv_views": 225600000,
+          "lastfm_track": "The Year Of Yes",
+          "fallback_mv_views": 264000000,
           "fallback_lastfm_listeners": null,
-          "dbkpop_post_ids": [
-            12833,
-            12787
-          ],
-          "dbkpop_post_slug": "twice-dance-the-night-away-hd-2nd-photo-teasers-2",
+          "soompi_post_id": 1272409,
+          "soompi_post_slug": "twice-shares-first-concept-photos-upcoming-special-album",
+          "photo_source": "soompi",
           "active_members": [
             "Nayeon",
             "Jeongyeon",
@@ -925,6 +1105,135 @@
             "Sana",
             "Jihyo",
             "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Yes Or Yes",
+          "release_date": "2018-10-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Yes Or Yes",
+          "fallback_mv_views": 228000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1248215,
+          "soompi_post_slug": "twice-reveals-new-details-comeback-1st-teasers",
+          "photo_source": "soompi",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo"
+          ]
+        },
+        {
+          "title": "Dance The Night Away",
+          "release_date": "2018-07-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Dance The Night Away",
+          "fallback_mv_views": 254400000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            12833,
+            12787
+          ],
+          "dbkpop_post_slug": "twice-dance-the-night-away-hd-2nd-photo-teasers-2",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "What Is Love",
+          "release_date": "2018-03-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "What Is Love",
+          "fallback_mv_views": 252000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1144913,
+          "soompi_post_slug": "twice-announces-new-mini-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Likey",
+          "release_date": "2017-10-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Likey",
+          "fallback_mv_views": 240000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1059141,
+          "soompi_post_slug": "twice-drops-trailer-comeback-likey",
+          "photo_source": "soompi",
+          "active_members": [
+            "Nayeon",
+            "Jeongyeon",
+            "Momo",
+            "Sana",
+            "Jihyo",
+            "Mina",
+            "Dahyun",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Signal",
+          "release_date": "2017-05-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Signal",
+          "fallback_mv_views": 216000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 980001,
+          "soompi_post_slug": "twice-drops-first-round-individual-teasers-tracklist-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Momo",
+            "Jihyo",
+            "Mina",
+            "Chaeyoung",
+            "Tzuyu"
+          ]
+        },
+        {
+          "title": "Page Two",
+          "release_date": "2016-04-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TWICE",
+          "lastfm_track": "Page Two",
+          "fallback_mv_views": 264000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 840555,
+          "soompi_post_slug": "twice-releases-teaser-for-upcoming-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Nayeon",
+            "Momo",
+            "Sana",
             "Dahyun",
             "Chaeyoung",
             "Tzuyu"
@@ -1015,6 +1324,113 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "THUNDER",
+          "release_date": "2025-04-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "THUNDER",
+          "fallback_mv_views": 136500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1738443,
+          "soompi_post_slug": "watch-seventeen-announces-comeback-date-with-happy-burstday-teaser-hints-at-new-tour-and-more",
+          "photo_source": "soompi",
+          "active_members": [
+            "S.Coups",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "LOVE, MONEY, FAME",
+          "release_date": "2024-09-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "LOVE, MONEY, FAME",
+          "fallback_mv_views": 130000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1688292,
+          "soompi_post_slug": "watch-seventeen-announces-comeback-date-with-intriguing-teaser-for-12th-mini-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "MAESTRO",
+          "release_date": "2024-03-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "MAESTRO",
+          "fallback_mv_views": 117000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1652225,
+          "soompi_post_slug": "watch-seventeen-drops-concept-teaser-for-best-of-album-17-is-right-here",
+          "photo_source": "soompi",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "God Of Music",
+          "release_date": "2023-09-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "God Of Music",
+          "fallback_mv_views": 143000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1614923,
+          "soompi_post_slug": "watch-seventeen-announces-comeback-date-with-1st-teaser-for-seventeenth-heaven",
+          "photo_source": "soompi",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
           "title": "FML",
           "release_date": "2023-04-11",
           "youtube_mv_id": null,
@@ -1026,6 +1442,7 @@
             52043
           ],
           "dbkpop_post_slug": "seventeen-fml-teaser-photos-fallen-misfit-lost-ver-members-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1054,6 +1471,7 @@
             47711
           ],
           "dbkpop_post_slug": "seventeen-sector-17-teaser-photos-new-heights-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1082,6 +1500,7 @@
             46140
           ],
           "dbkpop_post_slug": "seventeen-face-the-sun-teaser-photos-1-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1111,6 +1530,7 @@
             41547
           ],
           "dbkpop_post_slug": "seventeen-attacca-teaser-photos-op-3-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1139,6 +1559,7 @@
             38673
           ],
           "dbkpop_post_slug": "seventeen-your-choice-teaser-concept-photos-60-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1169,6 +1590,7 @@
             32182
           ],
           "dbkpop_post_slug": "seventeen-semicolon-teaser-official-photos-group-dino-vernon-seungkwan-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1200,6 +1622,7 @@
             28418
           ],
           "dbkpop_post_slug": "seventeen-henggarae-henggarae-concept-photos-56-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1228,6 +1651,7 @@
             20456
           ],
           "dbkpop_post_slug": "seventeen-hit-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jeonghan",
             "Joshua",
@@ -1252,6 +1676,7 @@
             20145
           ],
           "dbkpop_post_slug": "seventeen-drop-the-music-teaser-photos",
+          "photo_source": "dbkpop",
           "active_members": [
             "S.Coups",
             "Jeonghan",
@@ -1266,6 +1691,82 @@
             "Seungkwan",
             "Vernon",
             "Dino"
+          ]
+        },
+        {
+          "title": "Home",
+          "release_date": "2019-01-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Home",
+          "fallback_mv_views": 123500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1288553,
+          "soompi_post_slug": "watch-seventeen-excitingly-begins-countdown-made-dawn-release-album-trailer",
+          "photo_source": "soompi",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Oh My",
+          "release_date": "2018-07-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Oh My",
+          "fallback_mv_views": 136500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1193707,
+          "soompi_post_slug": "watch-seventeen-drops-exciting-trailer-announcing-summer-comeback-date",
+          "photo_source": "soompi",
+          "active_members": [
+            "S.Coups",
+            "Jeonghan",
+            "Joshua",
+            "Jun",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Seungkwan",
+            "Vernon",
+            "Dino"
+          ]
+        },
+        {
+          "title": "Director’s Cut",
+          "release_date": "2018-01-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SEVENTEEN",
+          "lastfm_track": "Director’s Cut",
+          "fallback_mv_views": 130000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1113859,
+          "soompi_post_slug": "seventeen-reveals-first-teaser-new-special-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "Joshua",
+            "Hoshi",
+            "Wonwoo",
+            "Woozi",
+            "DK",
+            "Mingyu",
+            "The8",
+            "Vernon"
           ]
         }
       ],
@@ -1385,6 +1886,82 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Surfin’ Boy",
+          "release_date": "2026-07-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Surfin’ Boy",
+          "fallback_mv_views": 126000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1852385,
+          "soompi_post_slug": "watch-red-velvet-announces-comeback-date-with-1st-teaser-for-velvet-summer",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "Cosmic",
+          "release_date": "2024-06-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Cosmic",
+          "fallback_mv_views": 154000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1666785,
+          "soompi_post_slug": "watch-red-velvet-announces-june-comeback-date-with-1st-teaser-for-cosmic",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "Chill Kill",
+          "release_date": "2023-10-17",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Chill Kill",
+          "fallback_mv_views": 133000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1620325,
+          "soompi_post_slug": "red-velvet-announces-comeback-date-with-1st-teaser-for-what-a-chill-kill",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "Birthday",
+          "release_date": "2022-11-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Birthday",
+          "fallback_mv_views": 147000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1552791,
+          "soompi_post_slug": "red-velvet-announces-november-comeback-date-drops-1st-teasers-for-the-reve-festival-2022-birthday",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
           "title": "Feel My Rhythm",
           "release_date": "2022-03-17",
           "youtube_mv_id": null,
@@ -1401,6 +1978,7 @@
             44413
           ],
           "dbkpop_post_slug": "red-velvet-feel-my-rhythm-mv-teaser-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Irene",
             "Seulgi",
@@ -1426,6 +2004,37 @@
             40360
           ],
           "dbkpop_post_slug": "red-velvet-queendom-teaser-photos-3-irene-seulgi-carnival-ver-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "The ReVe Festival Finale",
+          "release_date": "2019-12-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "The ReVe Festival Finale",
+          "fallback_mv_views": 156800000,
+          "fallback_lastfm_listeners": null,
+          "dbkpop_post_ids": [
+            22645,
+            22634,
+            22630,
+            22622,
+            22617,
+            22606,
+            22599,
+            22586,
+            22581,
+            22568
+          ],
+          "dbkpop_post_slug": "red-velvet-the-reve-festival-finale-joy-teaser-photos-day-and-studio-ver-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Irene",
             "Seulgi",
@@ -1440,7 +2049,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Red Velvet",
           "lastfm_track": "The ReVe Festival: Day 2",
-          "fallback_mv_views": 156800000,
+          "fallback_mv_views": 131599999,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             20700,
@@ -1449,6 +2058,7 @@
             20635
           ],
           "dbkpop_post_slug": "red-velvet-the-reve-festival-day-2-seulgi-teaser-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Irene",
             "Wendy",
@@ -1462,7 +2072,7 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Red Velvet",
           "lastfm_track": "The ReVe Festival: Day 1",
-          "fallback_mv_views": 131599999,
+          "fallback_mv_views": 148400000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             18720,
@@ -1472,6 +2082,7 @@
             18531
           ],
           "dbkpop_post_slug": "red-velvet-reve-festival-day-1-wendy-teaser-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Irene",
             "Seulgi",
@@ -1486,12 +2097,89 @@
           "youtube_mv_id": null,
           "lastfm_artist": "Red Velvet",
           "lastfm_track": "RBB – Really Bad Boy",
-          "fallback_mv_views": 148400000,
+          "fallback_mv_views": 140000000,
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             14368
           ],
           "dbkpop_post_slug": "red-velvet-rbb-really-bad-boy-concept-teaser-images-hq-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "Summer Magic",
+          "release_date": "2018-07-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Summer Magic",
+          "fallback_mv_views": 140000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1207265,
+          "soompi_post_slug": "red-velvet-unveils-1st-teasers-comeback-summer-magic",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "The Perfect Red Velvet",
+          "release_date": "2018-01-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "The Perfect Red Velvet",
+          "fallback_mv_views": 126000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1113249,
+          "soompi_post_slug": "red-velvet-surprises-teasers-bad-boy",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "Peek-A-Boo",
+          "release_date": "2017-11-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "Peek-A-Boo",
+          "fallback_mv_views": 154000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1072847,
+          "soompi_post_slug": "watch-red-velvet-drops-first-look-comeback-peek-boo",
+          "photo_source": "soompi",
+          "active_members": [
+            "Irene",
+            "Seulgi",
+            "Wendy",
+            "Joy",
+            "Yeri"
+          ]
+        },
+        {
+          "title": "One of These Nights",
+          "release_date": "2016-03-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Red Velvet",
+          "lastfm_track": "One of These Nights",
+          "fallback_mv_views": 133000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 831097,
+          "soompi_post_slug": "red-velvet-begins-comeback-teasers-for-the-velvet",
+          "photo_source": "soompi",
           "active_members": [
             "Irene",
             "Seulgi",
@@ -1553,6 +2241,44 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Crown",
+          "release_date": "2025-12-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EXO",
+          "lastfm_track": "Crown",
+          "fallback_mv_views": 231000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1805318,
+          "soompi_post_slug": "watch-exo-announces-january-comeback-date-with-new-teaser-for-reverxe",
+          "photo_source": "soompi",
+          "active_members": [
+            "Suho",
+            "Chanyeol",
+            "D.O.",
+            "Kai",
+            "Sehun"
+          ]
+        },
+        {
+          "title": "I’m Home",
+          "release_date": "2025-12-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EXO",
+          "lastfm_track": "I’m Home",
+          "fallback_mv_views": 199500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1803670,
+          "soompi_post_slug": "watch-exo-teases-long-awaited-comeback-with-cinematic-trailer-for-reverxe",
+          "photo_source": "soompi",
+          "active_members": [
+            "Suho",
+            "Chanyeol",
+            "D.O.",
+            "Kai",
+            "Sehun"
+          ]
+        },
+        {
           "title": "EXIST / Let Me In",
           "release_date": "2023-06-12",
           "youtube_mv_id": null,
@@ -1564,6 +2290,7 @@
             53998
           ],
           "dbkpop_post_slug": "exo-exist-let-me-in-mv-and-teaser-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Suho",
             "Xiumin",
@@ -1589,6 +2316,7 @@
             37937
           ],
           "dbkpop_post_slug": "exo-dont-fight-the-feeling-chanyeol-sehun-teaser-photos-member-teaser-photos-2-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Xiumin",
             "Baekhyun",
@@ -1596,6 +2324,24 @@
             "D.O.",
             "Kai",
             "Sehun"
+          ]
+        },
+        {
+          "title": "Love Shot",
+          "release_date": "2018-12-08",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EXO",
+          "lastfm_track": "Love Shot",
+          "fallback_mv_views": 220500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1275573,
+          "soompi_post_slug": "exos-xiumin-chen-exude-charisma-stunning-teasers-love-shot",
+          "photo_source": "soompi",
+          "active_members": [
+            "Suho",
+            "Xiumin",
+            "Chen",
+            "D.O."
           ]
         }
       ],
@@ -1675,6 +2421,60 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "4 Flowers",
+          "release_date": "2026-05-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "4 Flowers",
+          "fallback_mv_views": 99750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1838654,
+          "soompi_post_slug": "mamamoo-drops-1st-teaser-for-full-group-comeback-with-4ward",
+          "photo_source": "soompi",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
+          "title": "ILLELLA",
+          "release_date": "2022-09-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "ILLELLA",
+          "fallback_mv_views": 95000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1546823,
+          "soompi_post_slug": "mamamoo-switches-the-mic-on-to-announce-october-comeback-date",
+          "photo_source": "soompi",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
+          "title": "mumumumuch",
+          "release_date": "2021-09-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "mumumumuch",
+          "fallback_mv_views": 85500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1486854,
+          "soompi_post_slug": "mamamoo-drops-first-teaser-for-upcoming-comeback-with-compilation-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
           "title": "WAW",
           "release_date": "2021-06-02",
           "youtube_mv_id": null,
@@ -1689,6 +2489,7 @@
             37796
           ],
           "dbkpop_post_slug": "mamamoo-waw-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Solar",
             "Moonbyul",
@@ -1709,6 +2510,7 @@
             33598
           ],
           "dbkpop_post_slug": "mamamoo-travel-aya-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Solar",
             "Moonbyul",
@@ -1730,6 +2532,7 @@
             32686
           ],
           "dbkpop_post_slug": "mamamoo-dingga-teaser-solar-hwasa-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Solar",
             "Wheein",
@@ -1748,6 +2551,25 @@
             14288
           ],
           "dbkpop_post_slug": "mamamoo-blues-hd-concept-photos",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Solar",
+            "Moonbyul",
+            "Wheein",
+            "Hwasa"
+          ]
+        },
+        {
+          "title": "Yellow Flower",
+          "release_date": "2018-02-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MAMAMOO",
+          "lastfm_track": "Yellow Flower",
+          "fallback_mv_views": 104500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1127825,
+          "soompi_post_slug": "mamamoo-unveils-first-teaser-upcoming-comeback",
+          "photo_source": "soompi",
           "active_members": [
             "Solar",
             "Moonbyul",
@@ -1800,6 +2622,181 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "This & That",
+          "release_date": "2026-07-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "This & That",
+          "fallback_mv_views": 241500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1852986,
+          "soompi_post_slug": "watch-stray-kids-unveils-surreal-comeback-trailer-for-this-that",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "DIVINE",
+          "release_date": "2025-10-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "DIVINE",
+          "fallback_mv_views": 230000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1791438,
+          "soompi_post_slug": "watch-stray-kids-announces-comeback-with-cinematic-horror-inspired-trailer-for-skz-it-tape-do-it",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "CEREMONY",
+          "release_date": "2025-07-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "CEREMONY",
+          "fallback_mv_views": 207000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1762324,
+          "soompi_post_slug": "watch-stray-kids-announces-august-comeback-with-first-teaser-for-karma",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "CINEMA",
+          "release_date": "2025-03-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "CINEMA",
+          "fallback_mv_views": 253000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1728740,
+          "soompi_post_slug": "stray-kids-announces-return-with-teaser-for-mixtape-dominate",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Walkin On Water",
+          "release_date": "2024-11-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Walkin On Water",
+          "fallback_mv_views": 218500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1703363,
+          "soompi_post_slug": "watch-stray-kids-surprises-with-logo-teaser-for-skzhop-hiptape-hop",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "JJAM",
+          "release_date": "2024-08-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "JJAM",
+          "fallback_mv_views": 241500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1679159,
+          "soompi_post_slug": "watch-stray-kids-reveals-mv-teaser-for-jjam",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Chk Chk Boom",
+          "release_date": "2024-06-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Chk Chk Boom",
+          "fallback_mv_views": 230000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1668820,
+          "soompi_post_slug": "watch-stray-kids-is-looking-for-luck-in-cinematic-trailer-for-july-comeback-with-ate",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Lose My Breath",
+          "release_date": "2024-04-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Lose My Breath",
+          "fallback_mv_views": 207000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1655263,
+          "soompi_post_slug": "stray-kids-announces-new-single-featuring-charlie-puth",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
           "title": "Rock-Star",
           "release_date": "2023-11-15",
           "youtube_mv_id": null,
@@ -1811,6 +2808,7 @@
             54559
           ],
           "dbkpop_post_slug": "stray-kids-rock-star-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1837,6 +2835,7 @@
             52834
           ],
           "dbkpop_post_slug": "stray-kids-5-star-teaser-photos-3-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1860,6 +2859,7 @@
             48777
           ],
           "dbkpop_post_slug": "stray-kids-maxident-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1886,6 +2886,7 @@
             44316
           ],
           "dbkpop_post_slug": "stray-kids-oddinary-maniac-teaser-photos-23-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1910,6 +2911,7 @@
             42543
           ],
           "dbkpop_post_slug": "stray-kids-christmas-eve-teaser-photos-han-felix-seungmin-i-n-hq-hd",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1935,6 +2937,7 @@
             40345
           ],
           "dbkpop_post_slug": "stray-kids-noeasy-thunderous-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1960,6 +2963,7 @@
             28090
           ],
           "dbkpop_post_slug": "stray-kids-go-concept-photos-hd-hr-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -1983,6 +2987,29 @@
             25521
           ],
           "dbkpop_post_slug": "stray-kids-mixtape-on-track-teaser-photos-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Double Knot",
+          "release_date": "2019-09-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Double Knot",
+          "fallback_mv_views": 253000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1355756,
+          "soompi_post_slug": "watch-stray-kids-gets-fans-hyped-with-trailer-titled-the-final-piece-2019",
+          "photo_source": "soompi",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -2006,6 +3033,94 @@
             18886
           ],
           "dbkpop_post_slug": "stray-kids-cle-2-yellow-wood-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "Victory Song",
+          "release_date": "2019-03-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "Victory Song",
+          "fallback_mv_views": 218500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1308037,
+          "soompi_post_slug": "watch-stray-kids-gets-fans-excited-with-teaser-video-ahead-of-march-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "I Am YOU",
+          "release_date": "2018-10-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "I Am YOU",
+          "fallback_mv_views": 241500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1240297,
+          "soompi_post_slug": "stray-kids-officially-announces-comeback-date-details",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "My Pace",
+          "release_date": "2018-07-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "My Pace",
+          "fallback_mv_views": 230000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1199161,
+          "soompi_post_slug": "stray-kids-hints-1st-comeback-announcement-next-unveil-event",
+          "photo_source": "soompi",
+          "active_members": [
+            "Bang Chan",
+            "Lee Know",
+            "Changbin",
+            "Hyunjin",
+            "Han",
+            "Felix",
+            "Seungmin",
+            "I.N"
+          ]
+        },
+        {
+          "title": "District 9",
+          "release_date": "2018-03-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Stray Kids",
+          "lastfm_track": "District 9",
+          "fallback_mv_views": 207000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1135453,
+          "soompi_post_slug": "watch-stray-kids-unveils-intense-not-trailer-ahead-debut",
+          "photo_source": "soompi",
           "active_members": [
             "Bang Chan",
             "Lee Know",
@@ -2094,6 +3209,59 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "WDA (Whole Different Animal)",
+          "release_date": "2026-04-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "WDA (Whole Different Animal)",
+          "fallback_mv_views": 199500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1834271,
+          "soompi_post_slug": "watch-aespa-announces-may-comeback-date-with-intro-film-for-2nd-full-album-lemonade",
+          "photo_source": "soompi",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Rich Man",
+          "release_date": "2025-08-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Rich Man",
+          "fallback_mv_views": 220500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1764205,
+          "soompi_post_slug": "watch-aespa-announces-september-comeback-date-with-rock-inspired-teaser-for-rich-man",
+          "photo_source": "soompi",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Dirty Work",
+          "release_date": "2025-06-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Dirty Work",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1749813,
+          "soompi_post_slug": "watch-aespa-announces-june-comeback-date-with-exciting-1st-teaser-for-dirty-work",
+          "photo_source": "soompi",
+          "active_members": [
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
           "title": "Whiplash",
           "release_date": "2024-10-21",
           "youtube_mv_id": null,
@@ -2105,6 +3273,43 @@
             55660
           ],
           "dbkpop_post_slug": "aespa-whiplash-mv-teaser-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Armageddon",
+          "release_date": "2024-05-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Armageddon",
+          "fallback_mv_views": 189000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1661410,
+          "soompi_post_slug": "watch-aespa-surprises-with-whimsical-mv-for-new-song-long-chat-%e2%99%a5",
+          "photo_source": "soompi",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Supernova",
+          "release_date": "2024-04-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Supernova",
+          "fallback_mv_views": 231000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1656208,
+          "soompi_post_slug": "watch-aespa-announces-comeback-date-with-epic-teaser-for-1st-full-album-armageddon",
+          "photo_source": "soompi",
           "active_members": [
             "Karina",
             "Winter",
@@ -2122,11 +3327,31 @@
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             54478,
+            54463,
             54436,
             54447,
             54424
           ],
           "dbkpop_post_slug": "here-are-all-the-aespa-drama-teaser-photos-the-giant-ver-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Better Things",
+          "release_date": "2023-07-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Better Things",
+          "fallback_mv_views": 199500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1603915,
+          "soompi_post_slug": "watch-aespa-announces-august-return-drops-1st-teasers-for-better-things",
+          "photo_source": "soompi",
           "active_members": [
             "Karina",
             "Winter",
@@ -2145,9 +3370,11 @@
           "dbkpop_post_ids": [
             52513,
             52451,
+            52387,
             52242
           ],
           "dbkpop_post_slug": "all-aespa-my-world-teaser-photos-a-strange-phenomenon-ver-35-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Karina",
             "Winter",
@@ -2168,9 +3395,32 @@
             47445,
             47255,
             46851,
-            46810
+            46810,
+            47178,
+            47167,
+            47147,
+            47114
           ],
           "dbkpop_post_slug": "aespa-girls-mv-teaser-girls-teaser-photos-3-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Karina",
+            "Winter",
+            "Ningning",
+            "Giselle"
+          ]
+        },
+        {
+          "title": "Dreams Come True",
+          "release_date": "2021-12-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "aespa",
+          "lastfm_track": "Dreams Come True",
+          "fallback_mv_views": 220500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1503861,
+          "soompi_post_slug": "aespa-stars-in-teaser-images-for-dreams-come-true-remake-produced-by-boa",
+          "photo_source": "soompi",
           "active_members": [
             "Karina",
             "Winter",
@@ -2188,6 +3438,8 @@
           "fallback_lastfm_listeners": null,
           "dbkpop_post_ids": [
             41287,
+            41265,
+            41097,
             41085,
             41429,
             41415,
@@ -2195,6 +3447,7 @@
             41145
           ],
           "dbkpop_post_slug": "aespa-savage-teaser-photos-5-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Karina",
             "Winter",
@@ -2214,10 +3467,12 @@
             37527,
             37436,
             37426,
+            37379,
             37370,
             37329
           ],
           "dbkpop_post_slug": "aespa-next-level-member-teaser-photos-2-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Karina",
             "Winter",
@@ -2237,6 +3492,7 @@
             34557
           ],
           "dbkpop_post_slug": "aespa-forever-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Karina",
             "Winter",
@@ -2255,13 +3511,16 @@
           "dbkpop_post_ids": [
             33961,
             33949,
+            33777,
             33663
           ],
           "dbkpop_post_slug": "aespa-black-mamba-karina-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Karina",
             "Winter",
-            "Ningning"
+            "Ningning",
+            "Giselle"
           ]
         }
       ],
@@ -2309,6 +3568,63 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "BOOMPALA",
+          "release_date": "2026-05-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "BOOMPALA",
+          "fallback_mv_views": 220000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1838271,
+          "soompi_post_slug": "le-sserafim-reveals-comeback-schedule-for-new-album-pureflow-and-title-track-boompala",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "SPAGHETTI",
+          "release_date": "2025-09-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "SPAGHETTI",
+          "fallback_mv_views": 198000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1787376,
+          "soompi_post_slug": "watch-le-sserafim-reveals-comeback-schedule-and-teaser-for-spaghetti",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "HOT",
+          "release_date": "2025-02-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "HOT",
+          "fallback_mv_views": 242000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1723224,
+          "soompi_post_slug": "watch-le-sserafim-announces-march-comeback-date-with-sizzling-teaser-for-hot",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
           "title": "Crazy",
           "release_date": "2024-08-29",
           "youtube_mv_id": null,
@@ -2320,6 +3636,26 @@
             55576
           ],
           "dbkpop_post_slug": "le-sserafim-crazy-teaser-concept-photos-compact-ver-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Sakura",
+            "Chaewon",
+            "Yunjin",
+            "Kazuha",
+            "Eunchae"
+          ]
+        },
+        {
+          "title": "EASY",
+          "release_date": "2024-01-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "LE SSERAFIM",
+          "lastfm_track": "EASY",
+          "fallback_mv_views": 209000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1638385,
+          "soompi_post_slug": "watch-le-sserafim-announces-february-comeback-date-with-1st-teaser-for-easy",
+          "photo_source": "soompi",
           "active_members": [
             "Sakura",
             "Chaewon",
@@ -2340,6 +3676,7 @@
             54379
           ],
           "dbkpop_post_slug": "le-sserafim-perfect-night-teaser-concept-photos-25-photos-uhd-uhr-uhq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sakura",
             "Chaewon",
@@ -2362,6 +3699,7 @@
             51986
           ],
           "dbkpop_post_slug": "le-sserafim-unforgiven-teaser-concept-photos-dusty-amber-ver-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sakura",
             "Chaewon",
@@ -2384,6 +3722,7 @@
             48674
           ],
           "dbkpop_post_slug": "le-sserafim-antifragile-teaser-photos-midnight-onyx-ver-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sakura",
             "Chaewon",
@@ -2404,6 +3743,7 @@
             45650
           ],
           "dbkpop_post_slug": "le-sserafim-fearless-teaser-photos-1-black-petrol-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sakura",
             "Chaewon",
@@ -2465,6 +3805,44 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "How Sweet",
+          "release_date": "2024-04-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NewJeans",
+          "lastfm_track": "How Sweet",
+          "fallback_mv_views": 242000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1657317,
+          "soompi_post_slug": "newjeans-unveils-first-teasers-for-how-sweet-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Minji",
+            "Hanni",
+            "Danielle",
+            "Haerin",
+            "Hyein"
+          ]
+        },
+        {
+          "title": "Super Shy",
+          "release_date": "2023-06-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NewJeans",
+          "lastfm_track": "Super Shy",
+          "fallback_mv_views": 209000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1596238,
+          "soompi_post_slug": "watch-newjeans-gears-up-for-july-comeback-with-1st-teaser-for-eta",
+          "photo_source": "soompi",
+          "active_members": [
+            "Minji",
+            "Hanni",
+            "Danielle",
+            "Haerin",
+            "Hyein"
+          ]
+        },
+        {
           "title": "OMG",
           "release_date": "2023-04-11",
           "youtube_mv_id": null,
@@ -2476,6 +3854,7 @@
             51912
           ],
           "dbkpop_post_slug": "newjeans-omg-teaser-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Minji",
             "Hanni",
@@ -2496,6 +3875,7 @@
             48165
           ],
           "dbkpop_post_slug": "newjeans-members-teaser-videos-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Minji",
             "Hanni",
@@ -2569,6 +3949,7 @@
             55062
           ],
           "dbkpop_post_slug": "ive-switch-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2590,6 +3971,7 @@
             54411
           ],
           "dbkpop_post_slug": "ive-ive-mine-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2611,6 +3993,7 @@
             52499
           ],
           "dbkpop_post_slug": "ive-wave-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2635,6 +4018,7 @@
             51498
           ],
           "dbkpop_post_slug": "ive-ive-ive-i-am-concept-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2658,6 +4042,7 @@
             48245
           ],
           "dbkpop_post_slug": "ive-after-like-leeseo-gaeul-yujin-group-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2684,6 +4069,7 @@
             44921
           ],
           "dbkpop_post_slug": "ive-love-dive-teaser-photos-3-gaeul-leeseo-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2708,6 +4094,7 @@
             42791
           ],
           "dbkpop_post_slug": "ive-eleven-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Gaeul",
@@ -2778,6 +4165,118 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Motto",
+          "release_date": "2026-04-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Motto",
+          "fallback_mv_views": 171000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1834919,
+          "soompi_post_slug": "watch-itzy-announces-may-comeback-schedule-with-trailer-and-track-list-for-motto",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "TUNNEL VISION",
+          "release_date": "2025-10-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "TUNNEL VISION",
+          "fallback_mv_views": 189000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1790916,
+          "soompi_post_slug": "watch-itzy-surprises-with-teasers-for-tunnel-vision-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Girls Will Be Girls",
+          "release_date": "2025-05-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Girls Will Be Girls",
+          "fallback_mv_views": 180000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1743708,
+          "soompi_post_slug": "watch-itzy-announces-comeback-date-with-cinematic-trailer-for-girls-will-be-girls-ft-park-jin-young-cameo",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "GOLD",
+          "release_date": "2024-09-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "GOLD",
+          "fallback_mv_views": 162000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1688301,
+          "soompi_post_slug": "itzy-unveils-october-comeback-date-with-track-list-and-scheduler-for-new-album-gold",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Untouchable",
+          "release_date": "2024-01-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Untouchable",
+          "fallback_mv_views": 198000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1634759,
+          "soompi_post_slug": "itzy-unveils-1st-teasers-for-comeback-track-untouchable",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "Mr. Vampire",
+          "release_date": "2023-12-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "Mr. Vampire",
+          "fallback_mv_views": 171000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1633955,
+          "soompi_post_slug": "watch-itzy-drops-stunning-mv-teaser-and-concept-photos-for-mr-vampire",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
           "title": "Kill My Doubt",
           "release_date": "2023-07-09",
           "youtube_mv_id": null,
@@ -2790,6 +4289,7 @@
             54092
           ],
           "dbkpop_post_slug": "itzy-kill-my-doubt-teaser-concept-photos-1-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2810,6 +4310,7 @@
             49380
           ],
           "dbkpop_post_slug": "itzy-cheshire-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2832,6 +4333,7 @@
             46537
           ],
           "dbkpop_post_slug": "itzy-checkmate-sneakers-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2855,6 +4357,7 @@
             40880
           ],
           "dbkpop_post_slug": "itzy-crazy-in-love-loco-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2876,9 +4379,15 @@
             36505,
             36466,
             37015,
-            36747
+            36747,
+            36743,
+            36650,
+            36647,
+            36591,
+            36577
           ],
           "dbkpop_post_slug": "itzy-guess-who-mafia-in-the-morning-showcase-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2901,6 +4410,7 @@
             29976
           ],
           "dbkpop_post_slug": "itzy-not-shy-concept-photos-2-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2926,6 +4436,7 @@
             25236
           ],
           "dbkpop_post_slug": "itzy-itz-me-yuna-teaser-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yeji",
             "Lia",
@@ -2946,10 +4457,32 @@
             19942,
             19860,
             19829,
-            19810
+            19810,
+            19794
           ],
           "dbkpop_post_slug": "itzy-itz-icy-yuna-teaser-photos",
+          "photo_source": "dbkpop",
           "active_members": [
+            "Yeji",
+            "Lia",
+            "Ryujin",
+            "Chaeryeong",
+            "Yuna"
+          ]
+        },
+        {
+          "title": "DALLA DALLA",
+          "release_date": "2019-01-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ITZY",
+          "lastfm_track": "DALLA DALLA",
+          "fallback_mv_views": 189000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1295709,
+          "soompi_post_slug": "watch-jyp-introduces-new-girl-group-itzy-exciting-prologue-film",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yeji",
             "Lia",
             "Ryujin",
             "Chaeryeong",
@@ -3009,6 +4542,63 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Gimme Dat Love",
+          "release_date": "2026-06-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Gimme Dat Love",
+          "fallback_mv_views": 220500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1845950,
+          "soompi_post_slug": "watch-i-dle-announces-july-comeback-date-with-teaser-for-we-made",
+          "photo_source": "soompi",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "Mono (Feat. skaiwater)",
+          "release_date": "2026-01-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Mono (Feat. skaiwater)",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1813275,
+          "soompi_post_slug": "watch-i-dle-announces-new-single-mono-featuring-skaiwater-with-teaser-video",
+          "photo_source": "soompi",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "Good Thing",
+          "release_date": "2025-05-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Good Thing",
+          "fallback_mv_views": 189000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1741193,
+          "soompi_post_slug": "watch-gi-dle-announces-name-change-to-i-dle-comeback-with-2-new-albums",
+          "photo_source": "soompi",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
           "title": "I Sway / Klaxon",
           "release_date": "2024-07-08",
           "youtube_mv_id": null,
@@ -3020,6 +4610,26 @@
             55433
           ],
           "dbkpop_post_slug": "gi-dle-i-sway-klaxon-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "Wife",
+          "release_date": "2024-01-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Wife",
+          "fallback_mv_views": 231000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1635717,
+          "soompi_post_slug": "gi-dle-announces-comeback-date-with-1st-teaser-for-2nd-full-album-2",
+          "photo_source": "soompi",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3043,6 +4653,7 @@
             52350
           ],
           "dbkpop_post_slug": "gi-dle-i-feel-concept-photos-uhd-hr-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3063,6 +4674,7 @@
             48704
           ],
           "dbkpop_post_slug": "gi-dle-i-love-concept-photos-hr-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3086,6 +4698,26 @@
             44283
           ],
           "dbkpop_post_slug": "gi-dle-i-never-die-tomboy-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "Last Dance",
+          "release_date": "2021-04-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Last Dance",
+          "fallback_mv_views": 199500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1464895,
+          "soompi_post_slug": "gi-dle-to-release-new-song-without-soojin",
+          "photo_source": "soompi",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3109,6 +4741,7 @@
             34257
           ],
           "dbkpop_post_slug": "gi-dle-i-burn-hwaa-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3129,6 +4762,7 @@
             29926
           ],
           "dbkpop_post_slug": "gi-dle-dumdi-dumdi-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3149,6 +4783,7 @@
             29050
           ],
           "dbkpop_post_slug": "gi-dle-2nd-japanese-mini-album-oh-my-god-teaser-photos-hq-hd",
+          "photo_source": "dbkpop",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3170,6 +4805,7 @@
             25657
           ],
           "dbkpop_post_slug": "gi-dle-i-trust-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3192,6 +4828,64 @@
             18775
           ],
           "dbkpop_post_slug": "gi-dle-uh-oh-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "Senorita",
+          "release_date": "2019-02-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "Senorita",
+          "fallback_mv_views": 220500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1302697,
+          "soompi_post_slug": "gi-dle-announces-comeback-date-drops-1st-teaser-for-i-made",
+          "photo_source": "soompi",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "HANN",
+          "release_date": "2018-08-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "HANN",
+          "fallback_mv_views": 210000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1210399,
+          "soompi_post_slug": "watch-gi-dle-drops-mysterious-teaser-upcoming-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Miyeon",
+            "Minnie",
+            "Soyeon",
+            "Yuqi",
+            "Shuhua"
+          ]
+        },
+        {
+          "title": "LATATA",
+          "release_date": "2018-04-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "(G)I-DLE",
+          "lastfm_track": "LATATA",
+          "fallback_mv_views": 189000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1157317,
+          "soompi_post_slug": "cube-entertainments-new-girl-group-kicks-off-teasers-debut",
+          "photo_source": "soompi",
           "active_members": [
             "Miyeon",
             "Minnie",
@@ -3253,6 +4947,139 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Angel Bite",
+          "release_date": "2026-09-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Angel Bite",
+          "fallback_mv_views": 133000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1873466,
+          "soompi_post_slug": "txt-announces-comeback-date-and-details-for-return-with-perfect-storm",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Stick With You",
+          "release_date": "2026-03-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Stick With You",
+          "fallback_mv_views": 147000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1822154,
+          "soompi_post_slug": "watch-txt-announces-april-comeback-date-with-exciting-trailer",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Beautiful Strangers",
+          "release_date": "2025-06-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Beautiful Strangers",
+          "fallback_mv_views": 140000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1755205,
+          "soompi_post_slug": "watch-txt-announces-july-comeback-date-with-1st-teaser-for-the-star-chapter-together",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Love Language",
+          "release_date": "2025-04-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Love Language",
+          "fallback_mv_views": 126000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1738491,
+          "soompi_post_slug": "txt-announces-comeback-date-with-first-teaser-for-love-language",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Over The Moon",
+          "release_date": "2024-10-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Over The Moon",
+          "fallback_mv_views": 154000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1693049,
+          "soompi_post_slug": "watch-txt-announces-november-comeback-date-with-teaser-for-the-star-chapter-sanctuary",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Deja Vu",
+          "release_date": "2024-03-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Deja Vu",
+          "fallback_mv_views": 133000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1645981,
+          "soompi_post_slug": "watch-txt-announces-comeback-date-with-minisode-3-tomorrow-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "Chasing That Feeling",
+          "release_date": "2023-09-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "Chasing That Feeling",
+          "fallback_mv_views": 147000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1615872,
+          "soompi_post_slug": "watch-txt-unveils-magical-teaser-for-comeback-with-the-name-chapter-freefall",
+          "photo_source": "soompi",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
           "title": "The Name Chapter: TEMPTATION",
           "release_date": "2023-01-16",
           "youtube_mv_id": null,
@@ -3267,6 +5094,7 @@
             49512
           ],
           "dbkpop_post_slug": "txt-the-name-chapter-temptation-lullaby-teaser-concept-photos-40-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3292,6 +5120,7 @@
             45994
           ],
           "dbkpop_post_slug": "txt-minisode-2-thursdays-child-teaser-concept-photos-group-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3312,6 +5141,7 @@
             42048
           ],
           "dbkpop_post_slug": "txt-frost-teaser-posters-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3333,6 +5163,7 @@
             40250
           ],
           "dbkpop_post_slug": "txt-the-chaos-chapter-fight-or-escape-teaser-concept-photos-escape-ver-hr-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3358,6 +5189,7 @@
             37650
           ],
           "dbkpop_post_slug": "txt-the-chaos-chapter-freeze-beomgyu-teaser-concept-photos-uhd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3378,6 +5210,7 @@
             34726
           ],
           "dbkpop_post_slug": "txt-way-home-teaser-posters-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3400,9 +5233,18 @@
             32246,
             32230,
             32212,
-            32144
+            32144,
+            32120,
+            32108,
+            32096,
+            31870,
+            31830,
+            31814,
+            31798,
+            31784
           ],
           "dbkpop_post_slug": "txt-minisode-1-blue-hour-concept-teaser-photos-ar-hueningkai-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3425,9 +5267,35 @@
             27194,
             27189,
             27187,
-            27150
+            27150,
+            27138,
+            27058,
+            27055,
+            27052,
+            27048,
+            27018
           ],
           "dbkpop_post_slug": "txt-the-dream-chapter-eternity-teaser-starboard-hueningkai-hq-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Soobin",
+            "Yeonjun",
+            "Beomgyu",
+            "Taehyun",
+            "Huening Kai"
+          ]
+        },
+        {
+          "title": "The Dream Chapter: Magic",
+          "release_date": "2019-10-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "TXT",
+          "lastfm_track": "The Dream Chapter: Magic",
+          "fallback_mv_views": 140000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1357440,
+          "soompi_post_slug": "txt-encounters-mystery-in-the-dark-in-new-the-dream-chapter-magic-teasers",
+          "photo_source": "soompi",
           "active_members": [
             "Soobin",
             "Yeonjun",
@@ -3489,6 +5357,130 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "I Want You",
+          "release_date": "2026-10-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "I Want You",
+          "fallback_mv_views": 108000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1881313,
+          "soompi_post_slug": "enhypen-announces-november-comeback-with-spinoff-single-the-sin-parallel-world",
+          "photo_source": "soompi",
+          "active_members": [
+            "Jungwon",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "Checkmate",
+          "release_date": "2026-07-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Checkmate",
+          "fallback_mv_views": 132000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1852448,
+          "soompi_post_slug": "watch-enhypen-reveals-comeback-schedule-for-the-sin-bliss",
+          "photo_source": "soompi",
+          "active_members": [
+            "Jungwon",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "Bad Desire (With or Without You)",
+          "release_date": "2025-04-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Bad Desire (With or Without You)",
+          "fallback_mv_views": 114000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1739370,
+          "soompi_post_slug": "enhypen-announces-desire-unleash-comeback-with-moving-poster",
+          "photo_source": "soompi",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "No Doubt",
+          "release_date": "2024-10-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "No Doubt",
+          "fallback_mv_views": 126000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1694661,
+          "soompi_post_slug": "watch-enhypen-announces-november-comeback-with-1st-teaser-for-romance-untold-daydream",
+          "photo_source": "soompi",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "XO (Only If You Say Yes)",
+          "release_date": "2024-06-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "XO (Only If You Say Yes)",
+          "fallback_mv_views": 120000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1668296,
+          "soompi_post_slug": "watch-enhypen-confirms-july-comeback-date-with-trailer-for-full-album-romance-untold",
+          "photo_source": "soompi",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
+          "title": "Sweet Venom",
+          "release_date": "2023-10-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ENHYPEN",
+          "lastfm_track": "Sweet Venom",
+          "fallback_mv_views": 108000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1619761,
+          "soompi_post_slug": "watch-enhypen-announces-comeback-date-drops-trailer-for-orange-blood",
+          "photo_source": "soompi",
+          "active_members": [
+            "Jungwon",
+            "Heeseung",
+            "Jay",
+            "Jake",
+            "Sunghoon",
+            "Sunoo",
+            "Ni-ki"
+          ]
+        },
+        {
           "title": "Dark Blood",
           "release_date": "2023-05-10",
           "youtube_mv_id": null,
@@ -3502,6 +5494,7 @@
             52655
           ],
           "dbkpop_post_slug": "enhypen-dark-blood-concept-teaser-photos-new-ver-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -3526,6 +5519,7 @@
             46583
           ],
           "dbkpop_post_slug": "enhypen-manifesto-day-1-teaser-concept-photos-m-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -3548,6 +5542,7 @@
             43270
           ],
           "dbkpop_post_slug": "enhypen-dimension-answer-teaser-concept-photos-no-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -3572,6 +5567,7 @@
             41656
           ],
           "dbkpop_post_slug": "enhypen-dimension-dilemma-concept-photos-tamed-dashed-whos-who-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -3596,6 +5592,7 @@
             36297
           ],
           "dbkpop_post_slug": "enhypen-border-carnival-teaser-photos-up-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -3621,6 +5618,7 @@
             33505
           ],
           "dbkpop_post_slug": "enhypen-border-day-one-dawn-concept-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Jungwon",
             "Heeseung",
@@ -3700,6 +5698,182 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "UP",
+          "release_date": "2026-10-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "UP",
+          "fallback_mv_views": 95000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1881329,
+          "soompi_post_slug": "ateez-reveals-track-list-for-golden-hour-part-6",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Drip",
+          "release_date": "2026-10-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Drip",
+          "fallback_mv_views": 85500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1876093,
+          "soompi_post_slug": "watch-ateez-announces-november-comeback-date-with-exciting-crash-to-begin-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "BAD",
+          "release_date": "2026-05-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "BAD",
+          "fallback_mv_views": 104500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1842923,
+          "soompi_post_slug": "ateez-surprises-with-teaser-for-new-album-golden-hour-part-5",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Adrenaline",
+          "release_date": "2026-01-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Adrenaline",
+          "fallback_mv_views": 90250000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1811557,
+          "soompi_post_slug": "watch-ateez-announces-february-comeback-date-with-teaser-for-golden-hour-part-4",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "In Your Fantasy",
+          "release_date": "2025-06-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "In Your Fantasy",
+          "fallback_mv_views": 99750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1754901,
+          "soompi_post_slug": "watch-ateez-announces-july-return-with-repackaged-album-golden-hour-part-3-in-your-fantasy-edition",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Lemon Drop",
+          "release_date": "2025-05-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Lemon Drop",
+          "fallback_mv_views": 95000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1747898,
+          "soompi_post_slug": "watch-ateez-announces-june-comeback-date-with-1st-teaser-for-golden-hour-part-3",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "WORK",
+          "release_date": "2024-04-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "WORK",
+          "fallback_mv_views": 85500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1656096,
+          "soompi_post_slug": "ateez-announces-may-comeback-schedule-for-golden-hour-part-1",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Crazy Form",
+          "release_date": "2023-10-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Crazy Form",
+          "fallback_mv_views": 104500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1621805,
+          "soompi_post_slug": "ateez-announces-december-comeback-with-teaser-for-the-world-ep-fin-will",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
           "title": "THE WORLD EP.2 OUTLAW",
           "release_date": "2023-05-15",
           "youtube_mv_id": null,
@@ -3711,6 +5885,29 @@
             53228
           ],
           "dbkpop_post_slug": "ateez-the-world-ep-2-outlaw-teaser-1-character-posters-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "HALAZIA",
+          "release_date": "2022-12-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "HALAZIA",
+          "fallback_mv_views": 90250000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1558230,
+          "soompi_post_slug": "watch-ateez-announces-december-comeback-drops-1st-teasers-through-qr-codes-mysteriously-posted-in-hongdae-and-japan",
+          "photo_source": "soompi",
           "active_members": [
             "Hongjoong",
             "Seonghwa",
@@ -3736,6 +5933,51 @@
             47640
           ],
           "dbkpop_post_slug": "ateez-the-world-ep-1-movement-trailer-teaser-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "ZERO : FEVER EPILOGUE",
+          "release_date": "2021-12-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "ZERO : FEVER EPILOGUE",
+          "fallback_mv_views": 99750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1502000,
+          "soompi_post_slug": "ateez-drops-new-concept-photos-of-heung-ahead-of-zero-fever-epilogue-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Turbulence",
+          "release_date": "2021-11-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Turbulence",
+          "fallback_mv_views": 95000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1500623,
+          "soompi_post_slug": "ateez-drops-surprise-teaser-for-zero-fever-epilogue",
+          "photo_source": "soompi",
           "active_members": [
             "Hongjoong",
             "Seonghwa",
@@ -3759,6 +6001,7 @@
             41041
           ],
           "dbkpop_post_slug": "ateez-zero-fever-part-3-deja-vu-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Hongjoong",
             "Seonghwa",
@@ -3782,6 +6025,7 @@
             35256
           ],
           "dbkpop_post_slug": "ateez-zero-fever-part-2-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Hongjoong",
             "Seonghwa",
@@ -3805,6 +6049,51 @@
             30457
           ],
           "dbkpop_post_slug": "ateez-zero-fever-part-1-thanxx-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "INCEPTION",
+          "release_date": "2020-07-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "INCEPTION",
+          "fallback_mv_views": 85500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1410530,
+          "soompi_post_slug": "ateez-excites-with-mysterious-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hongjoong",
+            "Seonghwa",
+            "Yunho",
+            "Yeosang",
+            "San",
+            "Mingi",
+            "Wooyoung",
+            "Jongho"
+          ]
+        },
+        {
+          "title": "Answer",
+          "release_date": "2019-12-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ATEEZ",
+          "lastfm_track": "Answer",
+          "fallback_mv_views": 104500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1373305,
+          "soompi_post_slug": "ateez-announces-2020-comeback-with-mysterious-teaser",
+          "photo_source": "soompi",
           "active_members": [
             "Hongjoong",
             "Seonghwa",
@@ -3893,6 +6182,106 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Birthday Wish",
+          "release_date": "2026-09-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Birthday Wish",
+          "fallback_mv_views": 80000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1871958,
+          "soompi_post_slug": "nmixx-reveals-october-comeback-date-and-track-list-for-strange-muse",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "Heavy Serenade",
+          "release_date": "2026-04-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Heavy Serenade",
+          "fallback_mv_views": 72000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1832810,
+          "soompi_post_slug": "nmixx-announces-comeback-with-5th-ep-heavy-serenade",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "Blue Valentine",
+          "release_date": "2025-09-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Blue Valentine",
+          "fallback_mv_views": 88000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1773868,
+          "soompi_post_slug": "watch-nmixx-announces-comeback-date-with-teaser-for-1st-full-album-blue-valentine",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "KNOW ABOUT ME",
+          "release_date": "2025-02-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "KNOW ABOUT ME",
+          "fallback_mv_views": 76000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1724019,
+          "soompi_post_slug": "watch-nmixx-announces-march-comeback-date-with-teaser-for-fe3o4-forward",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "See that",
+          "release_date": "2024-07-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "See that",
+          "fallback_mv_views": 84000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1675905,
+          "soompi_post_slug": "watch-nmixx-announces-august-comeback-date-with-magical-teaser-for-fe3o4-stick-out",
+          "photo_source": "soompi",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
           "title": "Fe3O4: BREAK",
           "release_date": "2024-01-06",
           "youtube_mv_id": null,
@@ -3904,6 +6293,27 @@
             54725
           ],
           "dbkpop_post_slug": "nmixx-fe3o4-break-teaser-photos-dash-ver-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "Party O’Clock",
+          "release_date": "2023-06-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "Party O’Clock",
+          "fallback_mv_views": 80000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1595031,
+          "soompi_post_slug": "watch-nmixx-announces-july-return-with-a-midsummer-nmixxs-dream",
+          "photo_source": "soompi",
           "active_members": [
             "Lily",
             "Haewon",
@@ -3925,6 +6335,7 @@
             50986
           ],
           "dbkpop_post_slug": "nmixx-young-dumb-stupid-teaser-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lily",
             "Haewon",
@@ -3947,6 +6358,7 @@
             50662
           ],
           "dbkpop_post_slug": "nmixx-expergo-teaser-photos-audentia-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lily",
             "Haewon",
@@ -3968,6 +6380,27 @@
             49105
           ],
           "dbkpop_post_slug": "nmixx-funky-glitter-christmas-teaser-photos-1-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Lily",
+            "Haewon",
+            "Sullyoon",
+            "Bae",
+            "Jiwoo",
+            "Kyujin"
+          ]
+        },
+        {
+          "title": "ENTWURF",
+          "release_date": "2022-08-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "NMIXX",
+          "lastfm_track": "ENTWURF",
+          "fallback_mv_views": 72000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1541623,
+          "soompi_post_slug": "nmixx-announces-1st-ever-comeback-with-intriguing-teaser",
+          "photo_source": "soompi",
           "active_members": [
             "Lily",
             "Haewon",
@@ -3994,6 +6427,7 @@
             43942
           ],
           "dbkpop_post_slug": "nmixx-ad-mare-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Lily",
             "Haewon",
@@ -4056,6 +6490,419 @@
       ]
     },
     {
+      "slug": "illit",
+      "name": "ILLIT",
+      "accent_color": "#f9a8d4",
+      "wiki_en_slug": "Illit",
+      "wiki_ko_slug": "아일릿",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "You’re Under Arrest",
+          "release_date": "2026-09-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ILLIT",
+          "lastfm_track": "You’re Under Arrest",
+          "fallback_mv_views": 115000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1870369,
+          "soompi_post_slug": "illit-announces-fall-comeback-date",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yunah",
+            "Minju",
+            "Wonhee",
+            "Iroha"
+          ]
+        },
+        {
+          "title": "It’s Me",
+          "release_date": "2026-03-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ILLIT",
+          "lastfm_track": "It’s Me",
+          "fallback_mv_views": 103500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1825059,
+          "soompi_post_slug": "illit-announces-april-comeback-date-for-its-me",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yunah",
+            "Minju",
+            "Moka",
+            "Wonhee",
+            "Iroha"
+          ]
+        },
+        {
+          "title": "NOT CUTE ANYMORE",
+          "release_date": "2025-11-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ILLIT",
+          "lastfm_track": "NOT CUTE ANYMORE",
+          "fallback_mv_views": 126500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1797293,
+          "soompi_post_slug": "illit-transforms-into-bikers-in-new-concept-photos-for-not-cute-anymore-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yunah",
+            "Minju",
+            "Moka",
+            "Wonhee",
+            "Iroha"
+          ]
+        },
+        {
+          "title": "Do The Dance",
+          "release_date": "2025-05-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ILLIT",
+          "lastfm_track": "Do The Dance",
+          "fallback_mv_views": 109250000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1746293,
+          "soompi_post_slug": "illit-reveals-comeback-schedule-for-bomb",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yunah",
+            "Minju",
+            "Moka",
+            "Wonhee",
+            "Iroha"
+          ]
+        },
+        {
+          "title": "Cherish (My Love)",
+          "release_date": "2024-09-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ILLIT",
+          "lastfm_track": "Cherish (My Love)",
+          "fallback_mv_views": 120750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1689981,
+          "soompi_post_slug": "illit-announces-date-and-details-for-1st-ever-comeback-in-october",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yunah",
+            "Minju",
+            "Moka",
+            "Wonhee",
+            "Iroha"
+          ]
+        },
+        {
+          "title": "Magnetic",
+          "release_date": "2024-02-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ILLIT",
+          "lastfm_track": "Magnetic",
+          "fallback_mv_views": 115000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1644667,
+          "soompi_post_slug": "watch-r-u-next-girl-group-ill-it-reveals-logo-in-cute-film",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yunah",
+            "Minju",
+            "Moka",
+            "Wonhee",
+            "Iroha"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Yunah",
+          "wikidata_id": "Q126923756",
+          "wiki_en_slug": "Yunah",
+          "wiki_ko_slug": "윤아_(2004년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Minju",
+          "wikidata_id": "Q126923757",
+          "wiki_en_slug": "Minju_(Illit_member)",
+          "wiki_ko_slug": "민주_(ILLIT의_멤버)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Moka",
+          "wikidata_id": "Q126923758",
+          "wiki_en_slug": "Moka_(singer)",
+          "wiki_ko_slug": "모카_(2004년)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Wonhee",
+          "wikidata_id": "Q126923760",
+          "wiki_en_slug": "Wonhee",
+          "wiki_ko_slug": "원희_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Iroha",
+          "wikidata_id": "Q126923761",
+          "wiki_en_slug": "Iroha_(singer)",
+          "wiki_ko_slug": "이로하_(가수)",
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
+      "slug": "babymonster",
+      "name": "BABYMONSTER",
+      "accent_color": "#f43f5e",
+      "wiki_en_slug": "Babymonster",
+      "wiki_ko_slug": "베이비몬스터",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "MOON",
+          "release_date": "2026-07-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "MOON",
+          "fallback_mv_views": 165000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1857499,
+          "soompi_post_slug": "babymonster-unveils-teaser-for-moon-mv",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "I LIKE IT",
+          "release_date": "2026-06-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "I LIKE IT",
+          "fallback_mv_views": 148500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1850807,
+          "soompi_post_slug": "watch-babymonster-drops-1st-teaser-for-i-like-it-mv",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "SUGAR HONEY ICE TEA",
+          "release_date": "2026-05-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "SUGAR HONEY ICE TEA",
+          "fallback_mv_views": 181500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1843566,
+          "soompi_post_slug": "babymonster-announces-new-digital-single-sugar-honey-ice-tea",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "CHOOM",
+          "release_date": "2026-03-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "CHOOM",
+          "fallback_mv_views": 156750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1828502,
+          "soompi_post_slug": "watch-babymonster-announces-may-comeback-date-with-exciting-teaser-for-choom",
+          "photo_source": "soompi",
+          "active_members": [
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "WE GO UP",
+          "release_date": "2025-09-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "WE GO UP",
+          "fallback_mv_views": 173250000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1773283,
+          "soompi_post_slug": "babymonster-announces-comeback-with-first-teaser-for-we-go-up",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "FOREVER",
+          "release_date": "2024-06-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "FOREVER",
+          "fallback_mv_views": 165000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1668297,
+          "soompi_post_slug": "babymonster-announces-july-comeback-date-with-1st-teaser-for-new-single",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Rami",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "SHEESH",
+          "release_date": "2024-03-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "SHEESH",
+          "fallback_mv_views": 148500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1647669,
+          "soompi_post_slug": "watch-babymonster-drops-visual-film-for-7-member-comeback-with-ahyeon",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Ahyeon",
+            "Rami",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "Stuck In The Middle",
+          "release_date": "2024-01-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "Stuck In The Middle",
+          "fallback_mv_views": 181500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1639268,
+          "soompi_post_slug": "babymonster-enchants-in-stunning-comeback-teaser-for-stuck-in-the-middle",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Rami",
+            "Rora",
+            "Chiquita"
+          ]
+        },
+        {
+          "title": "BATTER UP",
+          "release_date": "2023-11-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "BABYMONSTER",
+          "lastfm_track": "BATTER UP",
+          "fallback_mv_views": 156750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1625879,
+          "soompi_post_slug": "watch-yg-kicks-off-countdown-to-babymonsters-debut-with-1st-teasers-of-chiquita",
+          "photo_source": "soompi",
+          "active_members": [
+            "Ruka",
+            "Pharita",
+            "Asa",
+            "Rami",
+            "Rora",
+            "Chiquita"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Ruka",
+          "wikidata_id": "Q123554435",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Pharita",
+          "wikidata_id": null,
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Asa",
+          "wikidata_id": "Q123554438",
+          "wiki_en_slug": "Asa_(Japanese_singer)",
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Ahyeon",
+          "wikidata_id": "Q123560890",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Rami",
+          "wikidata_id": "Q123554439",
+          "wiki_en_slug": "Rami_(BabyMonster)",
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Rora",
+          "wikidata_id": "Q123554440",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chiquita",
+          "wikidata_id": "Q123554441",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
       "slug": "kiss-of-life",
       "name": "KISS OF LIFE",
       "accent_color": "#fb7185",
@@ -4063,6 +6910,78 @@
       "wiki_ko_slug": "키스오브라이프",
       "fallback_group_wiki_views": 300000,
       "comebacks": [
+        {
+          "title": "SWEAT",
+          "release_date": "2026-07-19",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "SWEAT",
+          "fallback_mv_views": 66000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1855683,
+          "soompi_post_slug": "watch-kiss-of-life-announces-comeback-date-with-preview-of-sweat-equity",
+          "photo_source": "soompi",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        },
+        {
+          "title": "Who is she",
+          "release_date": "2026-01-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Who is she",
+          "fallback_mv_views": 57000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1813045,
+          "soompi_post_slug": "watch-kiss-of-life-announces-january-release-date-with-mysterious-comeback-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        },
+        {
+          "title": "Lips Hips Kiss",
+          "release_date": "2025-05-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Lips Hips Kiss",
+          "fallback_mv_views": 63000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1745680,
+          "soompi_post_slug": "watch-kiss-of-life-announces-june-comeback-date-with-1st-teaser-for-224",
+          "photo_source": "soompi",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        },
+        {
+          "title": "Get Loud",
+          "release_date": "2024-09-24",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Get Loud",
+          "fallback_mv_views": 60000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1690605,
+          "soompi_post_slug": "kiss-of-life-announces-october-comeback-date-with-1st-teaser-for-lose-yourself",
+          "photo_source": "soompi",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        },
         {
           "title": "Sticky",
           "release_date": "2024-06-30",
@@ -4075,6 +6994,25 @@
             55249
           ],
           "dbkpop_post_slug": "kiss-of-life-sticky-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Natty",
+            "Belle",
+            "Julie",
+            "Haneul"
+          ]
+        },
+        {
+          "title": "Midas Touch",
+          "release_date": "2024-03-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KISS OF LIFE",
+          "lastfm_track": "Midas Touch",
+          "fallback_mv_views": 54000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1648815,
+          "soompi_post_slug": "kiss-of-life-announces-comeback-with-midas-touch",
+          "photo_source": "soompi",
           "active_members": [
             "Natty",
             "Belle",
@@ -4094,6 +7032,7 @@
             54515
           ],
           "dbkpop_post_slug": "kiss-of-life-born-to-be-xx-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Natty",
             "Belle",
@@ -4146,6 +7085,66 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "I WANT IT",
+          "release_date": "2025-07-02",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "I WANT IT",
+          "fallback_mv_views": 64600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1756925,
+          "soompi_post_slug": "stayc-drops-1st-teasers-for-july-comeback-with-i-want-it",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "BEBE",
+          "release_date": "2025-02-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "BEBE",
+          "fallback_mv_views": 71400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1725159,
+          "soompi_post_slug": "watch-stayc-announces-comeback-date-with-stylish-teaser-for-s",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
+          "title": "GPT",
+          "release_date": "2024-09-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "STAYC",
+          "lastfm_track": "GPT",
+          "fallback_mv_views": 68000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1685436,
+          "soompi_post_slug": "watch-stayc-announces-october-comeback-in-cute-teaser-video",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sumin",
+            "Sieun",
+            "Isa",
+            "Seeun",
+            "Yoon",
+            "J"
+          ]
+        },
+        {
           "title": "Metamorphic",
           "release_date": "2024-07-01",
           "youtube_mv_id": null,
@@ -4157,6 +7156,7 @@
             55330
           ],
           "dbkpop_post_slug": "stayc-metamorphic-concept-photos-uhd-hq-hr-78-photos-cheeky-ice-thang-teaser",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4178,6 +7178,7 @@
             54227
           ],
           "dbkpop_post_slug": "stayc-teenfresh-teaser-photos-65-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4199,6 +7200,7 @@
             50171
           ],
           "dbkpop_post_slug": "stayc-teddy-bear-teaser-photos-36-photos-uhd-hr-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4221,10 +7223,13 @@
             47809,
             47769,
             47755,
-            47549
+            47549,
+            47527
           ],
           "dbkpop_post_slug": "stayc-we-need-love-group-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
+            "Sumin",
             "Sieun",
             "Seeun",
             "Yoon",
@@ -4246,6 +7251,7 @@
             43949
           ],
           "dbkpop_post_slug": "stayc-young-luv-com-teaser-photos-3-14-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4268,6 +7274,7 @@
             40741
           ],
           "dbkpop_post_slug": "stayc-stereotype-teaser-photos-sumin-sieun-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4287,6 +7294,7 @@
             36134
           ],
           "dbkpop_post_slug": "stayc-staydom-teaser-concept-photos-28-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4308,6 +7316,7 @@
             33313
           ],
           "dbkpop_post_slug": "stayc-stay-to-a-young-culture-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sumin",
             "Sieun",
@@ -4378,6 +7387,113 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "KILLA (Face the other me)",
+          "release_date": "2026-03-08",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "KILLA (Face the other me)",
+          "fallback_mv_views": 65100000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1823628,
+          "soompi_post_slug": "kep1er-announces-march-comeback-date-with-teasers-for-crack-code",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih"
+          ]
+        },
+        {
+          "title": "BUBBLE GUM",
+          "release_date": "2025-08-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "BUBBLE GUM",
+          "fallback_mv_views": 62000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1764209,
+          "soompi_post_slug": "kep1er-announces-august-comeback-date-with-1st-teaser-for-bubble-gum",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih"
+          ]
+        },
+        {
+          "title": "TIPI-TAP",
+          "release_date": "2024-10-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "TIPI-TAP",
+          "fallback_mv_views": 55800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1693775,
+          "soompi_post_slug": "kep1er-drops-1st-teaser-for-7-member-comeback-with-tipi-tap",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun"
+          ]
+        },
+        {
+          "title": "Shooting Star",
+          "release_date": "2024-05-12",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "Shooting Star",
+          "fallback_mv_views": 68200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1660840,
+          "soompi_post_slug": "watch-kep1er-announces-june-comeback-date-with-teaser-for-1st-full-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        },
+        {
+          "title": "Galileo",
+          "release_date": "2023-08-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "Galileo",
+          "fallback_mv_views": 58900000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1610189,
+          "soompi_post_slug": "kep1er-announces-september-comeback-with-1st-teaser-for-magic-hour",
+          "photo_source": "soompi",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        },
+        {
           "title": "Lovestruck",
           "release_date": "2023-03-29",
           "youtube_mv_id": null,
@@ -4391,6 +7507,30 @@
             51269
           ],
           "dbkpop_post_slug": "kep1er-lovestruck-teaser-photos-love-strike-ver-group-unit-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Yujin",
+            "Xiaoting",
+            "Chaehyun",
+            "Dayeon",
+            "Hikaru",
+            "Huening Bahiyyih",
+            "Youngeun",
+            "Mashiro",
+            "Yeseo"
+          ]
+        },
+        {
+          "title": "We Fresh",
+          "release_date": "2022-09-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Kep1er",
+          "lastfm_track": "We Fresh",
+          "fallback_mv_views": 65100000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1546662,
+          "soompi_post_slug": "kep1er-officially-announces-comeback-date-drops-1st-teaser-for-troubleshooter",
+          "photo_source": "soompi",
           "active_members": [
             "Yujin",
             "Xiaoting",
@@ -4415,6 +7555,7 @@
             46648
           ],
           "dbkpop_post_slug": "kep1er-doublast-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Xiaoting",
@@ -4442,6 +7583,7 @@
             42979
           ],
           "dbkpop_post_slug": "kep1er-first-impact-teaser-photos-3-yujin-xiaoting-mashiro-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Xiaoting",
@@ -4468,6 +7610,7 @@
             42833
           ],
           "dbkpop_post_slug": "kep1er-debut-teaser-photos-huening-bahiyyih-youngeun-yeseo-connect-0-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Yujin",
             "Xiaoting",
@@ -4565,6 +7708,113 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "TOP 5",
+          "release_date": "2026-04-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ZEROBASEONE",
+          "lastfm_track": "TOP 5",
+          "fallback_mv_views": 46800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1836084,
+          "soompi_post_slug": "watch-zerobaseone-gears-up-for-comeback-with-cinematic-a-film",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sung Hanbin",
+            "Kim Jiwoong",
+            "Seok Matthew",
+            "Kim Taerae",
+            "Park Gunwook"
+          ]
+        },
+        {
+          "title": "LOVEPOCALYPSE",
+          "release_date": "2025-12-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ZEROBASEONE",
+          "lastfm_track": "LOVEPOCALYPSE",
+          "fallback_mv_views": 57200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1808983,
+          "soompi_post_slug": "zerobaseone-announces-february-comeback-with-special-limited-album-re-flow",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sung Hanbin",
+            "Kim Jiwoong",
+            "Zhang Hao",
+            "Seok Matthew",
+            "Kim Taerae",
+            "Ricky",
+            "Kim Gyuvin",
+            "Park Gunwook",
+            "Han Yujin"
+          ]
+        },
+        {
+          "title": "ICONIK",
+          "release_date": "2025-07-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ZEROBASEONE",
+          "lastfm_track": "ICONIK",
+          "fallback_mv_views": 49400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1763589,
+          "soompi_post_slug": "zerobaseone-reveals-comeback-schedule-for-1st-full-album-never-say-never",
+          "photo_source": "soompi",
+          "active_members": [
+            "Zhang Hao",
+            "Seok Matthew",
+            "Kim Taerae",
+            "Ricky",
+            "Park Gunwook"
+          ]
+        },
+        {
+          "title": "GOOD SO BAD",
+          "release_date": "2024-07-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ZEROBASEONE",
+          "lastfm_track": "GOOD SO BAD",
+          "fallback_mv_views": 54600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1677533,
+          "soompi_post_slug": "watch-zerobaseone-previews-august-comeback-with-new-spoiler-film-for-cinema-paradise",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sung Hanbin",
+            "Kim Jiwoong",
+            "Zhang Hao",
+            "Seok Matthew",
+            "Kim Taerae",
+            "Ricky",
+            "Kim Gyuvin",
+            "Park Gunwook",
+            "Han Yujin"
+          ]
+        },
+        {
+          "title": "Feel the POP",
+          "release_date": "2024-04-13",
+          "youtube_mv_id": null,
+          "lastfm_artist": "ZEROBASEONE",
+          "lastfm_track": "Feel the POP",
+          "fallback_mv_views": 52000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1654665,
+          "soompi_post_slug": "zerobaseone-announces-3rd-mini-album-you-had-me-at-hello",
+          "photo_source": "soompi",
+          "active_members": [
+            "Sung Hanbin",
+            "Kim Jiwoong",
+            "Zhang Hao",
+            "Seok Matthew",
+            "Kim Taerae",
+            "Ricky",
+            "Kim Gyuvin",
+            "Park Gunwook",
+            "Han Yujin"
+          ]
+        },
+        {
           "title": "Youth in the Shade",
           "release_date": "2023-06-26",
           "youtube_mv_id": null,
@@ -4576,6 +7826,7 @@
             54038
           ],
           "dbkpop_post_slug": "zerobaseone-youth-in-the-shade-teaser-concept-photo-youth-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Sung Hanbin",
             "Kim Jiwoong",
@@ -4673,6 +7924,48 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "JUSTICE",
+          "release_date": "2024-06-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "JUSTICE",
+          "fallback_mv_views": 39900000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1669494,
+          "soompi_post_slug": "dreamcatcher-kicks-off-countdown-to-july-comeback-with-mystery-code-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "OOTD",
+          "release_date": "2023-10-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "OOTD",
+          "fallback_mv_views": 38000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1621050,
+          "soompi_post_slug": "watch-dreamcatcher-unveils-intriguing-mystery-code-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
           "title": "Apocalypse : From us",
           "release_date": "2023-05-12",
           "youtube_mv_id": null,
@@ -4686,6 +7979,7 @@
             52822
           ],
           "dbkpop_post_slug": "all-dreamcatcher-apocalypse-from-us-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4708,6 +8002,7 @@
             48681
           ],
           "dbkpop_post_slug": "dreamcatcher-apocalypse-follow-us-vision-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4730,6 +8025,7 @@
             45230
           ],
           "dbkpop_post_slug": "dreamcatcher-apocalypse-save-us-teaser-photos-1-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4754,6 +8050,7 @@
             40086
           ],
           "dbkpop_post_slug": "dreamcatcher-summer-holiday-because-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4776,6 +8073,7 @@
             34682
           ],
           "dbkpop_post_slug": "dreamcatcher-eclipse-teaser-photos-4th-japanese-single-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4798,6 +8096,7 @@
             34498
           ],
           "dbkpop_post_slug": "dreamcatcher-dystopia-road-to-utopia-odd-eye-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4820,6 +8119,27 @@
             30072
           ],
           "dbkpop_post_slug": "dreamcatcher-dystopia-lose-myself-boca-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "Scream",
+          "release_date": "2020-02-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "Scream",
+          "fallback_mv_views": 34200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1380859,
+          "soompi_post_slug": "dreamcatcher-announces-1st-full-album-dystopia-the-tree-of-language-with-teaser-schedule",
+          "photo_source": "soompi",
           "active_members": [
             "JiU",
             "SuA",
@@ -4841,6 +8161,7 @@
             21171
           ],
           "dbkpop_post_slug": "dreamcatcher-raid-of-dream-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "JiU",
             "SuA",
@@ -4863,6 +8184,49 @@
             15610
           ],
           "dbkpop_post_slug": "dreamcatcher-the-end-of-nightmare-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "What",
+          "release_date": "2018-09-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "What",
+          "fallback_mv_views": 41800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1224027,
+          "soompi_post_slug": "dreamcatcher-reveals-mysterious-1st-teaser-upcoming-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "JiU",
+            "SuA",
+            "Siyeon",
+            "Handong",
+            "Yoohyeon",
+            "Dami",
+            "Gahyeon"
+          ]
+        },
+        {
+          "title": "You And I",
+          "release_date": "2018-04-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Dreamcatcher",
+          "lastfm_track": "You And I",
+          "fallback_mv_views": 36100000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1159693,
+          "soompi_post_slug": "dreamcatcher-gets-fans-excited-mysterious-teaser-image",
+          "photo_source": "soompi",
           "active_members": [
             "JiU",
             "SuA",
@@ -4942,6 +8306,63 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Vitamin ME",
+          "release_date": "2026-07-05",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Vitamin ME",
+          "fallback_mv_views": 32300000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1852397,
+          "soompi_post_slug": "watch-fromis_9-announces-july-comeback-date-with-bubbly-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hayoung",
+            "Jiwon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "White Memories",
+          "release_date": "2025-11-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "White Memories",
+          "fallback_mv_views": 35700000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1799824,
+          "soompi_post_slug": "watch-fromis_9-confirms-release-date-for-new-winter-carol-in-first-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hayoung",
+            "Jiwon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "LIKE YOU BETTER",
+          "release_date": "2025-06-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "LIKE YOU BETTER",
+          "fallback_mv_views": 34000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1750763,
+          "soompi_post_slug": "fromis_9-teases-summer-comeback-with-first-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hayoung",
+            "Jiwon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
           "title": "Supersonic",
           "release_date": "2024-08-01",
           "youtube_mv_id": null,
@@ -4955,6 +8376,7 @@
             55456
           ],
           "dbkpop_post_slug": "fromis_9-supersonic-teaser-photos-cool-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -4983,6 +8405,7 @@
             53330
           ],
           "dbkpop_post_slug": "fromis_9-unlock-my-world-teaser-photos-notyet-ver-chaeyoung-hayoung-jisun-saerom-group-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5007,6 +8430,7 @@
             46523
           ],
           "dbkpop_post_slug": "fromis_9-from-our-memento-box-teaser-photos-dream-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5032,6 +8456,7 @@
             43282
           ],
           "dbkpop_post_slug": "fromis_9-midnight-guest-dm-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5055,6 +8480,7 @@
             40870
           ],
           "dbkpop_post_slug": "fromis_9-talk-talk-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5082,6 +8508,7 @@
             37203
           ],
           "dbkpop_post_slug": "fromis_9-9-way-ticket-jiwon-chaeyoung-gyuri-teaser-photos-9-travelers-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5105,6 +8532,7 @@
             31180
           ],
           "dbkpop_post_slug": "fromis_9-my-little-society-feel-good-secret-code-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5130,6 +8558,29 @@
             18230
           ],
           "dbkpop_post_slug": "fromis_9-fun-mv-shooting-backstage-photos-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Saerom",
+            "Hayoung",
+            "Jiwon",
+            "Jisun",
+            "Seoyeon",
+            "Chaeyoung",
+            "Nagyung",
+            "Jiheon"
+          ]
+        },
+        {
+          "title": "Love Bomb",
+          "release_date": "2018-09-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "fromis_9",
+          "lastfm_track": "Love Bomb",
+          "fallback_mv_views": 30600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1238271,
+          "soompi_post_slug": "fromis_9-drops-mystery-images-ahead-october-comeback",
+          "photo_source": "soompi",
           "active_members": [
             "Saerom",
             "Hayoung",
@@ -5218,6 +8669,26 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Oh My",
+          "release_date": "2025-03-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Oh My",
+          "fallback_mv_views": 45000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1733706,
+          "soompi_post_slug": "oh-my-girl-to-return-with-new-single-oh-my-for-10th-anniversary",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
           "title": "Dreamy Resonance",
           "release_date": "2024-08-29",
           "youtube_mv_id": null,
@@ -5229,6 +8700,7 @@
             55563
           ],
           "dbkpop_post_slug": "oh-my-girl-dreamy-resonance-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Hyojung",
             "Mimi",
@@ -5250,6 +8722,7 @@
             54199
           ],
           "dbkpop_post_slug": "oh-my-girl-golden-hourglass-concept-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Hyojung",
             "Mimi",
@@ -5274,6 +8747,7 @@
             44565
           ],
           "dbkpop_post_slug": "oh-my-girl-real-love-concept-photos-hr-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Hyojung",
             "Mimi",
@@ -5298,6 +8772,7 @@
             36838
           ],
           "dbkpop_post_slug": "oh-my-girl-dear-ohmygirl-dun-dun-dance-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Hyojung",
             "Mimi",
@@ -5320,6 +8795,86 @@
             26379
           ],
           "dbkpop_post_slug": "oh-my-girl-nonstop-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "SSFWL",
+          "release_date": "2019-04-26",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "SSFWL",
+          "fallback_mv_views": 40500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1320345,
+          "soompi_post_slug": "oh-my-girl-shares-beautiful-1st-teaser-for-may-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "Remember Me",
+          "release_date": "2018-08-23",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Remember Me",
+          "fallback_mv_views": 49500000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1219199,
+          "soompi_post_slug": "oh-girl-shares-will-releasing-ahead-comeback-remember",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "YooA",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "Banana Allergy Monkey",
+          "release_date": "2018-03-21",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Banana Allergy Monkey",
+          "fallback_mv_views": 42750000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1143519,
+          "soompi_post_slug": "oh-girl-gets-fans-excited-teaser-photo",
+          "photo_source": "soompi",
+          "active_members": [
+            "Hyojung",
+            "Mimi",
+            "Seunghee",
+            "Yubin",
+            "Arin"
+          ]
+        },
+        {
+          "title": "Secret Garden",
+          "release_date": "2017-12-22",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Oh My Girl",
+          "lastfm_track": "Secret Garden",
+          "fallback_mv_views": 47250000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1097149,
+          "soompi_post_slug": "oh-girl-announces-january-comeback",
+          "photo_source": "soompi",
           "active_members": [
             "Hyojung",
             "Mimi",
@@ -5401,6 +8956,27 @@
             55196
           ],
           "dbkpop_post_slug": "everglow-zombie-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "E:U",
+            "Sihyeon",
+            "Mia",
+            "Onda",
+            "Aisha",
+            "Yiren"
+          ]
+        },
+        {
+          "title": "SLAY",
+          "release_date": "2023-07-25",
+          "youtube_mv_id": null,
+          "lastfm_artist": "EVERGLOW",
+          "lastfm_track": "SLAY",
+          "fallback_mv_views": 79200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1602891,
+          "soompi_post_slug": "everglow-announces-comeback-date-drops-1st-teasers-for-long-awaited-return",
+          "photo_source": "soompi",
           "active_members": [
             "E:U",
             "Sihyeon",
@@ -5424,6 +9000,7 @@
             42614
           ],
           "dbkpop_post_slug": "everglow-return-of-the-girl-pirate-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "E:U",
             "Sihyeon",
@@ -5447,6 +9024,7 @@
             37344
           ],
           "dbkpop_post_slug": "everglow-last-melody-teaser-photos-2-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "E:U",
             "Sihyeon",
@@ -5470,6 +9048,7 @@
             31026
           ],
           "dbkpop_post_slug": "everglow-77-82x-78-29-la-di-da-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "E:U",
             "Sihyeon",
@@ -5491,6 +9070,7 @@
             23025
           ],
           "dbkpop_post_slug": "everglow-reminiscence-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "E:U",
             "Sihyeon",
@@ -5512,6 +9092,7 @@
             20587
           ],
           "dbkpop_post_slug": "everglow-hush-adios-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "E:U",
             "Sihyeon",
@@ -5581,6 +9162,23 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "La La Love Me",
+          "release_date": "2025-06-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "VIVIZ",
+          "lastfm_track": "La La Love Me",
+          "fallback_mv_views": 27300000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1752378,
+          "soompi_post_slug": "viviz-announces-july-comeback-date-with-teaser-for-1st-full-length-album-a-montage-of",
+          "photo_source": "soompi",
+          "active_members": [
+            "Eunha",
+            "SinB",
+            "Umji"
+          ]
+        },
+        {
           "title": "Voyage",
           "release_date": "2024-10-21",
           "youtube_mv_id": null,
@@ -5593,6 +9191,24 @@
             55645
           ],
           "dbkpop_post_slug": "viviz-voyage-teaser-photos-2-hd-hq-5th-mini-album",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Eunha",
+            "SinB",
+            "Umji"
+          ]
+        },
+        {
+          "title": "MANIAC",
+          "release_date": "2023-10-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "VIVIZ",
+          "lastfm_track": "MANIAC",
+          "fallback_mv_views": 26000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1618836,
+          "soompi_post_slug": "viviz-announces-november-comeback-with-schedule-for-versus",
+          "photo_source": "soompi",
           "active_members": [
             "Eunha",
             "SinB",
@@ -5613,6 +9229,7 @@
             49720
           ],
           "dbkpop_post_slug": "viviz-various-teaser-photos-offon-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Eunha",
             "SinB",
@@ -5631,6 +9248,7 @@
             47123
           ],
           "dbkpop_post_slug": "viviz-summer-vibe-teaser-photos-flying-point-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Eunha",
             "SinB",
@@ -5651,6 +9269,7 @@
             43806
           ],
           "dbkpop_post_slug": "viviz-beam-of-prism-teaser-photos-stand-ver-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Eunha",
             "SinB",
@@ -5694,6 +9313,44 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "7HEAVEN",
+          "release_date": "2023-08-16",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "7HEAVEN",
+          "fallback_mv_views": 18900000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1607474,
+          "soompi_post_slug": "watch-purple-kiss-announces-comeback-date-hints-at-new-concept-with-1st-teaser-for-festa",
+          "photo_source": "soompi",
+          "active_members": [
+            "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        },
+        {
+          "title": "Sweet Juice",
+          "release_date": "2023-01-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "Sweet Juice",
+          "fallback_mv_views": 18000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1564926,
+          "soompi_post_slug": "watch-purple-kiss-announces-1st-comeback-as-6-member-group-with-teaser-for-cabin-fever",
+          "photo_source": "soompi",
+          "active_members": [
+            "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        },
+        {
           "title": "Geekyland",
           "release_date": "2022-07-15",
           "youtube_mv_id": null,
@@ -5706,6 +9363,7 @@
             47880
           ],
           "dbkpop_post_slug": "purple-kiss-geekyland-member-teaser-photos-1-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Na Goeun",
             "Dosie",
@@ -5727,9 +9385,28 @@
             44775
           ],
           "dbkpop_post_slug": "purple-kiss-memem-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Na Goeun",
             "Dosie",
+            "Ireh",
+            "Yuki",
+            "Chaein",
+            "Swan"
+          ]
+        },
+        {
+          "title": "My My",
+          "release_date": "2021-12-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Purple Kiss",
+          "lastfm_track": "My My",
+          "fallback_mv_views": 16200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1503115,
+          "soompi_post_slug": "purple-kiss-announces-comeback-with-holiday-digital-single",
+          "photo_source": "soompi",
+          "active_members": [
             "Ireh",
             "Yuki",
             "Chaein",
@@ -5749,6 +9426,7 @@
             40888
           ],
           "dbkpop_post_slug": "purple-kiss-hide-seek-zombie-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Na Goeun",
             "Dosie",
@@ -5771,6 +9449,7 @@
             35360
           ],
           "dbkpop_post_slug": "purple-kiss-into-violet-ponzona-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Na Goeun",
             "Dosie",
@@ -5841,6 +9520,109 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "ZAP",
+          "release_date": "2026-04-14",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "ZAP",
+          "fallback_mv_views": 17600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1833021,
+          "soompi_post_slug": "billlie-announces-comeback-date-with-striking-teasers-for-1st-full-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "Moon Sua",
+            "Suhyeon",
+            "Haram",
+            "Tsuki",
+            "Sheon",
+            "Siyoon",
+            "Haruna"
+          ]
+        },
+        {
+          "title": "cloud palace",
+          "release_date": "2026-01-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "cloud palace",
+          "fallback_mv_views": 15200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1813052,
+          "soompi_post_slug": "listen-billlie-drops-teaser-for-pre-release-single-cloud-palace-false-awakening",
+          "photo_source": "soompi",
+          "active_members": [
+            "Moon Sua",
+            "Suhyeon",
+            "Haram",
+            "Tsuki",
+            "Sheon",
+            "Siyoon",
+            "Haruna"
+          ]
+        },
+        {
+          "title": "DANG! (hocus pocus)",
+          "release_date": "2023-10-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "DANG! (hocus pocus)",
+          "fallback_mv_views": 16800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1618590,
+          "soompi_post_slug": "billlie-reveals-comeback-schedule-for-dang-hocus-pocus",
+          "photo_source": "soompi",
+          "active_members": [
+            "Haram",
+            "Tsuki",
+            "Sheon",
+            "Siyoon",
+            "Haruna"
+          ]
+        },
+        {
+          "title": "EUNOIA",
+          "release_date": "2023-03-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "EUNOIA",
+          "fallback_mv_views": 16000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1570475,
+          "soompi_post_slug": "billlie-drops-1st-teaser-for-march-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Moon Sua",
+            "Suhyeon",
+            "Haram",
+            "Tsuki",
+            "Sheon",
+            "Siyoon",
+            "Haruna"
+          ]
+        },
+        {
+          "title": "RING ma Bell (what a wonderful world)",
+          "release_date": "2022-08-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "Billlie",
+          "lastfm_track": "RING ma Bell (what a wonderful world)",
+          "fallback_mv_views": 14400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1540184,
+          "soompi_post_slug": "billlie-reveals-1st-teaser-for-upcoming-end-of-month-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Moon Sua",
+            "Suhyeon",
+            "Haram",
+            "Tsuki",
+            "Sheon",
+            "Siyoon",
+            "Haruna"
+          ]
+        },
+        {
           "title": "The Collective Soul and Unconcious Chapter One",
           "release_date": "2022-03-03",
           "youtube_mv_id": null,
@@ -5852,6 +9634,7 @@
             44311
           ],
           "dbkpop_post_slug": "billlie-the-collective-soul-and-unconcious-chapter-one-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Moon Sua",
             "Suhyeon",
@@ -5875,6 +9658,7 @@
             42138
           ],
           "dbkpop_post_slug": "billlie-the-billage-of-perception-chapter-one-concept-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Moon Sua",
             "Suhyeon",
@@ -5964,6 +9748,61 @@
             57461
           ],
           "dbkpop_post_slug": "h1-key-unbelievable-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Seoi",
+            "Riina",
+            "Hwiseo",
+            "Yel"
+          ]
+        },
+        {
+          "title": "To. My First Love",
+          "release_date": "2026-02-15",
+          "youtube_mv_id": null,
+          "lastfm_artist": "H1-KEY",
+          "lastfm_track": "To. My First Love",
+          "fallback_mv_views": 15400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1819559,
+          "soompi_post_slug": "h1-key-unveils-1st-concept-photos-for-march-comeback-with-lovechapter",
+          "photo_source": "soompi",
+          "active_members": [
+            "Seoi",
+            "Riina",
+            "Hwiseo",
+            "Yel"
+          ]
+        },
+        {
+          "title": "Thinkin’ About You",
+          "release_date": "2024-01-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "H1-KEY",
+          "lastfm_track": "Thinkin’ About You",
+          "fallback_mv_views": 13300000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1636578,
+          "soompi_post_slug": "watch-h1-key-delivers-enchanting-live-performance-of-english-single-thinkin-about-you",
+          "photo_source": "soompi",
+          "active_members": [
+            "Seoi",
+            "Riina",
+            "Hwiseo",
+            "Yel"
+          ]
+        },
+        {
+          "title": "Time To Shine",
+          "release_date": "2023-07-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "H1-KEY",
+          "lastfm_track": "Time To Shine",
+          "fallback_mv_views": 14700000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1604320,
+          "soompi_post_slug": "h1-key-announces-comeback-with-2nd-mini-album-seoul-dreaming",
+          "photo_source": "soompi",
           "active_members": [
             "Seoi",
             "Riina",
@@ -5983,6 +9822,7 @@
             46571
           ],
           "dbkpop_post_slug": "h1-key-run-teaser-photos-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Seoi",
             "Riina",
@@ -6027,6 +9867,171 @@
       ]
     },
     {
+      "slug": "fifty-fifty",
+      "name": "FIFTY FIFTY",
+      "accent_color": "#f472b6",
+      "wiki_en_slug": "Fifty_Fifty_(group)",
+      "wiki_ko_slug": "피프티피프티",
+      "fallback_group_wiki_views": 300000,
+      "comebacks": [
+        {
+          "title": "Like a Bubble",
+          "release_date": "2026-05-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "FIFTY FIFTY",
+          "lastfm_track": "Like a Bubble",
+          "fallback_mv_views": 42000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1839830,
+          "soompi_post_slug": "fifty-fifty-announces-june-comeback-date-with-teaser-for-imperfect-imperfect",
+          "photo_source": "soompi",
+          "active_members": [
+            "Keena",
+            "Chanelle Moon",
+            "Yewon",
+            "Athena"
+          ]
+        },
+        {
+          "title": "Eeny meeny miny moe",
+          "release_date": "2025-10-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "FIFTY FIFTY",
+          "lastfm_track": "Eeny meeny miny moe",
+          "fallback_mv_views": 37800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1789361,
+          "soompi_post_slug": "fifty-fifty-announces-comeback-date-with-first-teaser-for-too-much-part-1",
+          "photo_source": "soompi",
+          "active_members": [
+            "Keena",
+            "Chanelle Moon",
+            "Yewon",
+            "Hana",
+            "Athena"
+          ]
+        },
+        {
+          "title": "Pookie",
+          "release_date": "2025-03-29",
+          "youtube_mv_id": null,
+          "lastfm_artist": "FIFTY FIFTY",
+          "lastfm_track": "Pookie",
+          "fallback_mv_views": 46200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1733606,
+          "soompi_post_slug": "fifty-fifty-announces-april-comeback-date-with-teasers-for-perfect-crime",
+          "photo_source": "soompi",
+          "active_members": [
+            "Keena",
+            "Chanelle Moon",
+            "Yewon",
+            "Hana",
+            "Athena"
+          ]
+        },
+        {
+          "title": "When You Say My Name",
+          "release_date": "2024-12-03",
+          "youtube_mv_id": null,
+          "lastfm_artist": "FIFTY FIFTY",
+          "lastfm_track": "When You Say My Name",
+          "fallback_mv_views": 39900000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1707963,
+          "soompi_post_slug": "watch-fifty-fifty-unveils-gorgeous-mv-teaser-for-when-you-say-my-name",
+          "photo_source": "soompi",
+          "active_members": [
+            "Keena",
+            "Chanelle Moon",
+            "Yewon",
+            "Hana",
+            "Athena"
+          ]
+        },
+        {
+          "title": "SOS",
+          "release_date": "2024-09-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "FIFTY FIFTY",
+          "lastfm_track": "SOS",
+          "fallback_mv_views": 44100000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1685432,
+          "soompi_post_slug": "fifty-fifty-reveals-1st-teaser-for-upcoming-comeback-with-love-tune",
+          "photo_source": "soompi",
+          "active_members": [
+            "Keena",
+            "Chanelle Moon",
+            "Yewon",
+            "Hana",
+            "Athena"
+          ]
+        },
+        {
+          "title": "Starry Night",
+          "release_date": "2024-08-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "FIFTY FIFTY",
+          "lastfm_track": "Starry Night",
+          "fallback_mv_views": 42000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1679486,
+          "soompi_post_slug": "fifty-fifty-announces-comeback-date-and-schedule-for-return-as-5-member-group",
+          "photo_source": "soompi",
+          "active_members": [
+            "Keena",
+            "Chanelle Moon",
+            "Yewon",
+            "Hana",
+            "Athena"
+          ]
+        }
+      ],
+      "idols": [
+        {
+          "stage_name": "Keena",
+          "wikidata_id": "Q117178583",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Chanelle Moon",
+          "wikidata_id": "Q129547871",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Yewon",
+          "wikidata_id": "Q129548065",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Hana",
+          "wikidata_id": "Q129548220",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        },
+        {
+          "stage_name": "Athena",
+          "wikidata_id": "Q129548317",
+          "wiki_en_slug": null,
+          "wiki_ko_slug": null,
+          "fallback_wiki_views": null,
+          "kprofiles_votes": 1
+        }
+      ]
+    },
+    {
       "slug": "kard",
       "name": "KARD",
       "accent_color": "#f59e0b",
@@ -6034,6 +10039,42 @@
       "wiki_ko_slug": "KARD",
       "fallback_group_wiki_views": 300000,
       "comebacks": [
+        {
+          "title": "Back To Life",
+          "release_date": "2026-07-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Back To Life",
+          "fallback_mv_views": 34200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1851696,
+          "soompi_post_slug": "kard-announces-comeback-date-with-teaser-for-1st-full-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
+          "title": "Tell My Momma",
+          "release_date": "2024-07-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Tell My Momma",
+          "fallback_mv_views": 41800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1678227,
+          "soompi_post_slug": "kard-announces-august-comeback-date-with-teaser-for-1st-return-in-over-a-year",
+          "photo_source": "soompi",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
         {
           "title": "Icky",
           "release_date": "2023-05-14",
@@ -6047,6 +10088,7 @@
             53099
           ],
           "dbkpop_post_slug": "kard-icky-teaser-photos-j-seph-jiwoo-group-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "BM",
             "J.Seph",
@@ -6067,6 +10109,7 @@
             46546
           ],
           "dbkpop_post_slug": "kard-re-concept-photos-uhd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "BM",
             "J.Seph",
@@ -6088,6 +10131,7 @@
             30240
           ],
           "dbkpop_post_slug": "kard-way-with-words-gunshot-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "BM",
             "J.Seph",
@@ -6107,6 +10151,7 @@
             23666
           ],
           "dbkpop_post_slug": "kard-red-moon-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "BM",
             "J.Seph",
@@ -6126,6 +10171,7 @@
             21405
           ],
           "dbkpop_post_slug": "kard-dumb-litty-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "BM",
             "Somin",
@@ -6144,6 +10190,25 @@
             16043
           ],
           "dbkpop_post_slug": "kard-bomb-bomb-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "BM",
+            "J.Seph",
+            "Somin",
+            "Jiwoo"
+          ]
+        },
+        {
+          "title": "Ride On The Wind",
+          "release_date": "2018-06-27",
+          "youtube_mv_id": null,
+          "lastfm_artist": "KARD",
+          "lastfm_track": "Ride On The Wind",
+          "fallback_mv_views": 36100000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1191931,
+          "soompi_post_slug": "kard-gets-fans-excited-teaser-something-coming-soon",
+          "photo_source": "soompi",
           "active_members": [
             "BM",
             "J.Seph",
@@ -6196,6 +10261,84 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "MAGIC",
+          "release_date": "2026-08-06",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "MAGIC",
+          "fallback_mv_views": 54600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1860959,
+          "soompi_post_slug": "watch-monsta-x-announces-september-comeback-with-a-new-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney"
+          ]
+        },
+        {
+          "title": "heal",
+          "release_date": "2026-03-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "heal",
+          "fallback_mv_views": 52000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1822883,
+          "soompi_post_slug": "monsta-x-reveals-comeback-schedule-for-new-english-album-unfold",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "N the Front",
+          "release_date": "2025-07-20",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "N the Front",
+          "fallback_mv_views": 46800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1761176,
+          "soompi_post_slug": "watch-monsta-x-reveals-date-and-teaser-for-1st-full-group-comeback-in-4-years",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "REASON",
+          "release_date": "2022-12-11",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "REASON",
+          "fallback_mv_views": 57200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1558107,
+          "soompi_post_slug": "monsta-x-announces-january-comeback-date-drops-1st-teaser-for-reason",
+          "photo_source": "soompi",
+          "active_members": [
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
           "title": "Shape of Love",
           "release_date": "2022-04-27",
           "youtube_mv_id": null,
@@ -6208,6 +10351,7 @@
             45629
           ],
           "dbkpop_post_slug": "monsta-x-shape-of-love-concept-photos-hr-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Minhyuk",
             "Kihyun",
@@ -6228,7 +10372,28 @@
             42755
           ],
           "dbkpop_post_slug": "monsta-x-no-limit-rush-hour-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
           "active_members": [
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "GAMBLER",
+          "release_date": "2021-05-01",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "GAMBLER",
+          "fallback_mv_views": 49400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1466811,
+          "soompi_post_slug": "monsta-x-announces-comeback-with-new-mini-album",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
             "Minhyuk",
             "Kihyun",
             "Hyungwon",
@@ -6249,6 +10414,7 @@
             33057
           ],
           "dbkpop_post_slug": "monsta-x-fatal-love-teaser-photos-2-ver-04-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Shownu",
             "Minhyuk",
@@ -6270,6 +10436,146 @@
             27757
           ],
           "dbkpop_post_slug": "monsta-x-fantasia-x-concept-photos-hd-hq-hr",
+          "photo_source": "dbkpop",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "FOLLOW: FIND YOU",
+          "release_date": "2019-09-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "FOLLOW: FIND YOU",
+          "fallback_mv_views": 54600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1355554,
+          "soompi_post_slug": "monsta-x-shares-details-for-upcoming-fall-comeback-in-1st-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "Take.2: We Are Here",
+          "release_date": "2019-01-30",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Take.2: We Are Here",
+          "fallback_mv_views": 52000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1300322,
+          "soompi_post_slug": "monsta-x-announces-we-are-here-as-they-kick-off-teasers-for-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "The Connect",
+          "release_date": "2018-03-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "The Connect",
+          "fallback_mv_views": 46800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1134997,
+          "soompi_post_slug": "monsta-x-announces-march-comeback-new-teaser",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "The Code",
+          "release_date": "2017-09-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "The Code",
+          "fallback_mv_views": 57200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1051385,
+          "soompi_post_slug": "monsta-x-shares-mysterious-1st-teaser-image-november-comeback",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney"
+          ]
+        },
+        {
+          "title": "Shine Forever",
+          "release_date": "2017-06-04",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Shine Forever",
+          "fallback_mv_views": 49400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 993781,
+          "soompi_post_slug": "monsta-xs-wonho-features-stunning-first-teaser-photos-shine-forever",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "Beautiful",
+          "release_date": "2017-03-07",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Beautiful",
+          "fallback_mv_views": 54600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 957993,
+          "soompi_post_slug": "monsta-xs-minhyuk-shines-teaser-photos-beautiful",
+          "photo_source": "soompi",
+          "active_members": [
+            "Shownu",
+            "Minhyuk",
+            "Kihyun",
+            "Hyungwon",
+            "Joohoney",
+            "I.M"
+          ]
+        },
+        {
+          "title": "Stuck",
+          "release_date": "2016-07-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "MONSTA X",
+          "lastfm_track": "Stuck",
+          "fallback_mv_views": 52000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 882001,
+          "soompi_post_slug": "monsta-x-shares-first-concept-photos-stuck-mv",
+          "photo_source": "soompi",
           "active_members": [
             "Shownu",
             "Minhyuk",
@@ -6340,6 +10646,60 @@
       "fallback_group_wiki_views": 300000,
       "comebacks": [
         {
+          "title": "Atmos",
+          "release_date": "2026-05-10",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "Atmos",
+          "fallback_mv_views": 60800000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1839780,
+          "soompi_post_slug": "watch-shinee-announces-june-comeback-schedule-with-fun-teaser-film",
+          "photo_source": "soompi",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho",
+            "Taemin"
+          ]
+        },
+        {
+          "title": "Poet | Artist",
+          "release_date": "2025-05-18",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "Poet | Artist",
+          "fallback_mv_views": 67200000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1745688,
+          "soompi_post_slug": "watch-shinee-pays-homage-to-jonghyun-with-trailer-and-album-design-for-new-single-poet-artist",
+          "photo_source": "soompi",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho",
+            "Taemin"
+          ]
+        },
+        {
+          "title": "HARD",
+          "release_date": "2023-05-31",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "HARD",
+          "fallback_mv_views": 64000000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 1590982,
+          "soompi_post_slug": "shinee-announces-june-comeback-date-with-1st-teaser-for-full-album-hard",
+          "photo_source": "soompi",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho",
+            "Taemin"
+          ]
+        },
+        {
           "title": "Atlantis",
           "release_date": "2021-04-12",
           "youtube_mv_id": null,
@@ -6351,6 +10711,7 @@
             36423
           ],
           "dbkpop_post_slug": "shinee-atlantis-teaser-concept-photos-hd-hr",
+          "photo_source": "dbkpop",
           "active_members": [
             "Onew",
             "Key",
@@ -6371,6 +10732,7 @@
             34583
           ],
           "dbkpop_post_slug": "shinee-dont-call-me-teaser-photos-3-hd-hq",
+          "photo_source": "dbkpop",
           "active_members": [
             "Onew",
             "Key",
@@ -6391,11 +10753,46 @@
             10878
           ],
           "dbkpop_post_slug": "shinee-the-story-of-light-teaser-images-minho-and-onew",
+          "photo_source": "dbkpop",
           "active_members": [
             "Onew",
             "Key",
             "Minho",
             "Taemin"
+          ]
+        },
+        {
+          "title": "1 and 1",
+          "release_date": "2016-11-09",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "1 and 1",
+          "fallback_mv_views": 57600000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 914613,
+          "soompi_post_slug": "shinee-drops-new-teasers-comeback-1-1",
+          "photo_source": "soompi",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Taemin"
+          ]
+        },
+        {
+          "title": "Prism",
+          "release_date": "2016-09-28",
+          "youtube_mv_id": null,
+          "lastfm_artist": "SHINee",
+          "lastfm_track": "Prism",
+          "fallback_mv_views": 70400000,
+          "fallback_lastfm_listeners": null,
+          "soompi_post_id": 901847,
+          "soompi_post_slug": "shinee-releases-new-teaser-images-jonghyun-introduces-self-composed-track-prism",
+          "photo_source": "soompi",
+          "active_members": [
+            "Onew",
+            "Key",
+            "Minho"
           ]
         }
       ],

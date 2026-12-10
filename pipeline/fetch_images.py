@@ -31,6 +31,7 @@ if str(PIPELINE_ROOT) not in sys.path:
 
 from selka_pipeline.clients.cache import FileCache
 from selka_pipeline.clients.dbkpop import DbkpopClient
+from selka_pipeline.clients.soompi import SoompiClient
 from selka_pipeline.config import (
     DEFAULT_DATA_FILE,
     DEFAULT_OUTPUT_DIR,
@@ -105,6 +106,10 @@ def main() -> int:
         user_agent=env.wikimedia_user_agent,
         cache=FileCache("dbkpop", enabled=not args.no_cache),
     )
+    soompi_client = SoompiClient(
+        user_agent=env.wikimedia_user_agent,
+        cache=FileCache("soompi", enabled=not args.no_cache),
+    )
 
     manifest_entries: list[dict[str, Any]] = []
     download_queue: list[tuple[dict[str, Any], str, Path]] = []
@@ -136,16 +141,25 @@ def main() -> int:
             cb_title = cb["title"]
             cb_slug = slugify(cb_title)
             active_members = cb.get("active_members") or all_members
+            photo_source = cb.get("photo_source") or (
+                "soompi" if cb.get("soompi_post_id") else "dbkpop"
+            )
 
             try:
-                by_member = client.find_comeback_photos_by_member(
-                    group_name=g_name,
-                    comeback_title=cb_title,
-                    release_date=cb["release_date"],
-                    active_members=active_members,
-                    album_hint=cb.get("dbkpop_album_hint"),
-                    pinned_post_ids=cb.get("dbkpop_post_ids"),
-                )
+                if photo_source == "soompi" and cb.get("soompi_post_id"):
+                    by_member = soompi_client.find_comeback_photos_by_member(
+                        soompi_post_id=int(cb["soompi_post_id"]),
+                        active_members=active_members,
+                    )
+                else:
+                    by_member = client.find_comeback_photos_by_member(
+                        group_name=g_name,
+                        comeback_title=cb_title,
+                        release_date=cb["release_date"],
+                        active_members=active_members,
+                        album_hint=cb.get("dbkpop_album_hint"),
+                        pinned_post_ids=cb.get("dbkpop_post_ids"),
+                    )
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 print(f"[ERR] {g_name} · {cb_title}: {exc}")
                 stats["error"] += len(active_members)
@@ -181,7 +195,7 @@ def main() -> int:
                     "stage_name": stage_name,
                     "image_key": image_key,
                     "status": "existing" if (existing and not args.force) else "queued",
-                    "source": "dbkpop",
+                    "source": photo_source,
                     "raw_path": str((existing or dest).relative_to(REPO_ROOT)),
                     "selected": {
                         "url": best.url,

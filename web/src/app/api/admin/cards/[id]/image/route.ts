@@ -34,11 +34,20 @@ const ALLOWED_ANIMATED_MIME: Record<
 function isAllowedDbkpopUrl(rawUrl: string): boolean {
   try {
     const parsed = new URL(rawUrl);
-    return (
-      parsed.protocol === "https:" &&
+    if (parsed.protocol !== "https:") return false;
+    if (
       parsed.hostname === "dbkpop.com" &&
       parsed.pathname.startsWith("/wp-content/uploads/")
-    );
+    ) {
+      return true;
+    }
+    if (
+      /^\d+\.soompi\.io$/.test(parsed.hostname) &&
+      parsed.pathname.startsWith("/wp-content/uploads/")
+    ) {
+      return true;
+    }
+    return false;
   } catch {
     return false;
   }

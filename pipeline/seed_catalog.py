@@ -42,6 +42,7 @@ from selka_pipeline.clients.dbkpop import (
     _matches_member,
     _tokens,
 )
+from selka_pipeline.clients.soompi import SoompiClient
 from selka_pipeline.config import get_pipeline_env
 
 DEFAULT_SEED_FILE = PIPELINE_ROOT / "data" / "v1_groups_seed.json"
@@ -64,14 +65,14 @@ NON_COMEBACK_POST_KEYWORDS = (
     "pictorial",
     "photoshoot",
     "vogue",
-    "elle-",
+    "elle",
     "bazaar",
     "cosmopolitan",
     "marie-claire",
     "w-korea",
     "dazed",
     "esquire",
-    "gq-",
+    "gq",
     "allure",
     "arena-homme",
     "season-s-greetings",
@@ -125,6 +126,15 @@ NON_COMEBACK_POST_KEYWORDS = (
     "june-2020-pre-release",
     "photocards",
 )
+
+
+def _slug_has_excluded_keyword(slug: str) -> bool:
+    """Word/hyphen boundary check so 'elle' never matches 'giselle' or 'belle'."""
+    for kw in NON_COMEBACK_POST_KEYWORDS:
+        kw_clean = kw.strip("-")
+        if re.search(rf"(?:^|-){re.escape(kw_clean)}(?:$|-)", slug):
+            return True
+    return False
 
 TITLE_STRIP_PATTERNS = [
     r"\b(?:teaser|concept|mv|title|promotional|promo|individual|group|special|remix)\b.*$",
@@ -332,7 +342,7 @@ def discover_verified_eras_for_group(
     candidates: list[dict[str, Any]] = []
     for p in posts:
         slug = str(p.get("slug", "")).lower()
-        if any(bad in slug for bad in NON_COMEBACK_POST_KEYWORDS):
+        if _slug_has_excluded_keyword(slug):
             continue
         if not any(
             good in slug
@@ -445,11 +455,11 @@ def discover_verified_eras_for_group(
             target_bucket["title"] = era_title
 
     # Rank stubs inside each bucket so full-group concept galleries come first,
-    # keeping up to 6 posts per era (covers split member teaser batches!)
+    # keeping up to 14 posts per era (covers groups up to 13 members with solo teaser posts!)
     post_ids_to_fetch: list[int] = []
     for bucket in era_buckets:
         bucket["stubs"].sort(key=_post_priority, reverse=True)
-        selected_stubs = bucket["stubs"][:6]
+        selected_stubs = bucket["stubs"][:14]
         bucket["selected_post_ids"] = [int(s["id"]) for s in selected_stubs]
         for pid in bucket["selected_post_ids"]:
             post_ids_to_fetch.append(pid)
@@ -524,11 +534,116 @@ def discover_verified_eras_for_group(
                 "fallback_lastfm_listeners": None,
                 "dbkpop_post_ids": used_post_ids,
                 "dbkpop_post_slug": bucket["post_slug"],
+                "photo_source": "dbkpop",
                 "active_members": covered,
             }
         )
 
     return chosen_eras
+
+
+def discover_soompi_eras_for_group(
+    soompi: SoompiClient,
+    group: dict[str, Any],
+    existing_eras: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Complements dbkpop with official 2022-2026 comeback eras from Soompi (category mvteaser).
+    Strictly deduplicates against existing_eras by normalized title or <=55-day release proximity.
+    """
+    from datetime import date as _date
+
+    group_name = group["name"]
+    all_members: list[str] = list(group["active_members"])
+    min_required = (
+        max(3, len(all_members) - 1)
+        if len(all_members) <= 5
+        else max(4, int(len(all_members) * 0.6))
+    )
+
+    tag_id = soompi.find_group_tag_id(group_name)
+    if not tag_id:
+        return []
+
+    posts = soompi.list_group_mvteaser_posts(tag_id, max_pages=3)
+    if not posts:
+        return []
+
+    def _days_apart(d1: str, d2: str) -> int:
+        try:
+            return abs((_date.fromisoformat(d1[:10]) - _date.fromisoformat(d2[:10])).days)
+        except ValueError:
+            return 999
+
+    def _is_duplicate_of_existing(era_key: str, rel_date: str, all_known: list[dict[str, Any]]) -> bool:
+        for ex in all_known:
+            ex_key = _norm_key(ex["title"])
+            if era_key == ex_key:
+                return True
+            if len(era_key) >= 4 and len(ex_key) >= 4 and (era_key in ex_key or ex_key in era_key):
+                return True
+            # Same comeback window (e.g. Soompi titles single "Spicy" while dbkpop titled album "My World")
+            if _days_apart(rel_date, ex["release_date"]) <= 45:
+                # Allow genuinely distinct pre-release vs album (e.g. Supernova 2024-04-21 vs Armageddon 2024-05-14 -> 23d)
+                # ONLY deduplicate across sources when comparing against dbkpop!
+                if ex.get("photo_source") == "dbkpop":
+                    return True
+        return False
+
+    # Ensure group name appears in the Soompi post title (prevents multi-group/solo-idol crossover posts)
+    g_toks = _tokens(group_name)
+    added: list[dict[str, Any]] = []
+    combined_known = list(existing_eras)
+
+    for post in posts:
+        raw_title = html.unescape(str(post.get("title", {}).get("rendered", "")))
+        title_toks = _tokens(raw_title)
+        # Check group name presence (allow "(G)I-DLE" / "i-dle" variation)
+        has_group = (
+            all(t in title_toks for t in g_toks)
+            or (group["slug"] == "gi-dle" and ("idle" in "".join(title_toks) or "i" in title_toks and "dle" in title_toks))
+        )
+        if not has_group:
+            continue
+
+        # Reject solo-member-only debuts/comebacks (e.g. "Watch: BLACKPINK's Jennie...")
+        if re.search(rf"{re.escape(group_name)}['’]s\s+", raw_title, flags=re.IGNORECASE):
+            continue
+
+        era_title = soompi.extract_era_title(raw_title)
+        if not era_title:
+            continue
+        era_key = _norm_key(era_title)
+        if not era_key or len(era_key) < 2:
+            continue
+
+        rel_date = str(post.get("date", "2024-01-01"))[:10]
+        if _is_duplicate_of_existing(era_key, rel_date, combined_known):
+            continue
+
+        by_member = soompi.match_solo_photos_in_post(post, all_members)
+        covered = [m for m in all_members if len(by_member.get(m, [])) > 0]
+        if len(covered) < min_required:
+            continue
+
+        era_index = len(combined_known)
+        mv_mult = [1.0, 0.9, 1.1, 0.95, 1.05][era_index % 5]
+        entry = {
+            "title": era_title,
+            "release_date": rel_date,
+            "youtube_mv_id": None,
+            "lastfm_artist": group_name,
+            "lastfm_track": era_title,
+            "fallback_mv_views": int(group["default_mv_views"] * mv_mult),
+            "fallback_lastfm_listeners": None,
+            "soompi_post_id": int(post["id"]),
+            "soompi_post_slug": str(post.get("slug", "")),
+            "photo_source": "soompi",
+            "active_members": covered,
+        }
+        added.append(entry)
+        combined_known.append(entry)
+
+    return added
 
 
 def parse_args() -> argparse.Namespace:
@@ -543,6 +658,11 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Découvre TOUTES les eras/comebacks disponibles sur dbkpop pour chaque groupe (sans limite).",
     )
+    parser.add_argument(
+        "--with-soompi",
+        action="store_true",
+        help="Complète automatiquement avec les eras 2022-2026 depuis Soompi (mvteaser).",
+    )
     parser.add_argument("--no-cache", action="store_true")
     return parser.parse_args()
 
@@ -556,6 +676,10 @@ def main() -> int:
     dbkpop = DbkpopClient(
         user_agent=env.wikimedia_user_agent,
         cache=FileCache("dbkpop", enabled=use_cache),
+    )
+    soompi = SoompiClient(
+        user_agent=env.wikimedia_user_agent,
+        cache=FileCache("soompi", enabled=use_cache),
     )
     wd_cache = FileCache("wikidata", enabled=use_cache)
 
@@ -577,8 +701,16 @@ def main() -> int:
             g["wiki_en_slug"], env.wikimedia_user_agent, wd_cache
         )
         eras = discover_verified_eras_for_group(dbkpop, g, all_eras=args.all_eras)
+        if args.with_soompi:
+            soompi_eras = discover_soompi_eras_for_group(soompi, g, eras)
+            if soompi_eras:
+                eras = sorted(
+                    eras + soompi_eras,
+                    key=lambda e: str(e.get("release_date", "")),
+                    reverse=True,
+                )
         if not eras:
-            print(f"   [SKIP] Aucune galerie complète trouvée sur dbkpop pour {name}")
+            print(f"   [SKIP] Aucune galerie complète trouvée pour {name}")
             continue
 
         idols_out: list[dict[str, Any]] = []
