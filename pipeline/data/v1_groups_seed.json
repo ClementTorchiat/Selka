@@ -1,5 +1,5 @@
 {
-  "description": "Roster V1 Selka — 36 groupes K-pop couvrant tous les paliers (Titans 3e gén -> Top Tier 4e gén -> Mid-tier & Rookies 5e gén)",
+  "description": "Roster Selka — 141 groupes K-pop (Vagues 1 + 2 + 3 + Keyveatz)",
   "reference_date": "2026-12-09",
   "groups": [
     {
@@ -11,7 +11,12 @@
       "wiki_ko_slug": "블랙핑크",
       "default_mv_views": 750000000,
       "max_eras": 3,
-      "active_members": ["Lisa", "Jennie", "Rosé", "Jisoo"]
+      "active_members": [
+        "Lisa",
+        "Jennie",
+        "Rosé",
+        "Jisoo"
+      ]
     },
     {
       "slug": "bts",
@@ -22,7 +27,15 @@
       "wiki_ko_slug": "방탄소년단",
       "default_mv_views": 950000000,
       "max_eras": 3,
-      "active_members": ["Jungkook", "V", "Jimin", "Suga", "Jin", "RM", "J-Hope"]
+      "active_members": [
+        "Jungkook",
+        "V",
+        "Jimin",
+        "Suga",
+        "Jin",
+        "RM",
+        "J-Hope"
+      ]
     },
     {
       "slug": "twice",
@@ -33,7 +46,17 @@
       "wiki_ko_slug": "트와이스",
       "default_mv_views": 240000000,
       "max_eras": 3,
-      "active_members": ["Nayeon", "Jeongyeon", "Momo", "Sana", "Jihyo", "Mina", "Dahyun", "Chaeyoung", "Tzuyu"]
+      "active_members": [
+        "Nayeon",
+        "Jeongyeon",
+        "Momo",
+        "Sana",
+        "Jihyo",
+        "Mina",
+        "Dahyun",
+        "Chaeyoung",
+        "Tzuyu"
+      ]
     },
     {
       "slug": "seventeen",
@@ -44,7 +67,21 @@
       "wiki_ko_slug": "세븐틴_(음악_그룹)",
       "default_mv_views": 130000000,
       "max_eras": 2,
-      "active_members": ["S.Coups", "Jeonghan", "Joshua", "Jun", "Hoshi", "Wonwoo", "Woozi", "DK", "Mingyu", "The8", "Seungkwan", "Vernon", "Dino"]
+      "active_members": [
+        "S.Coups",
+        "Jeonghan",
+        "Joshua",
+        "Jun",
+        "Hoshi",
+        "Wonwoo",
+        "Woozi",
+        "DK",
+        "Mingyu",
+        "The8",
+        "Seungkwan",
+        "Vernon",
+        "Dino"
+      ]
     },
     {
       "slug": "red-velvet",
@@ -55,7 +92,13 @@
       "wiki_ko_slug": "레드벨벳_(음악_그룹)",
       "default_mv_views": 140000000,
       "max_eras": 3,
-      "active_members": ["Irene", "Seulgi", "Wendy", "Joy", "Yeri"]
+      "active_members": [
+        "Irene",
+        "Seulgi",
+        "Wendy",
+        "Joy",
+        "Yeri"
+      ]
     },
     {
       "slug": "exo",
@@ -66,7 +109,16 @@
       "wiki_ko_slug": "EXO",
       "default_mv_views": 210000000,
       "max_eras": 2,
-      "active_members": ["Suho", "Xiumin", "Baekhyun", "Chen", "Chanyeol", "D.O.", "Kai", "Sehun"]
+      "active_members": [
+        "Suho",
+        "Xiumin",
+        "Baekhyun",
+        "Chen",
+        "Chanyeol",
+        "D.O.",
+        "Kai",
+        "Sehun"
+      ]
     },
     {
       "slug": "mamamoo",
@@ -77,7 +129,12 @@
       "wiki_ko_slug": "마마무",
       "default_mv_views": 95000000,
       "max_eras": 3,
-      "active_members": ["Solar", "Moonbyul", "Wheein", "Hwasa"]
+      "active_members": [
+        "Solar",
+        "Moonbyul",
+        "Wheein",
+        "Hwasa"
+      ]
     },
     {
       "slug": "stray-kids",
@@ -88,7 +145,16 @@
       "wiki_ko_slug": "스트레이_키즈",
       "default_mv_views": 230000000,
       "max_eras": 3,
-      "active_members": ["Bang Chan", "Lee Know", "Changbin", "Hyunjin", "Han", "Felix", "Seungmin", "I.N"]
+      "active_members": [
+        "Bang Chan",
+        "Lee Know",
+        "Changbin",
+        "Hyunjin",
+        "Han",
+        "Felix",
+        "Seungmin",
+        "I.N"
+      ]
     },
     {
       "slug": "aespa",
@@ -99,7 +165,12 @@
       "wiki_ko_slug": "에스파",
       "default_mv_views": 210000000,
       "max_eras": 3,
-      "active_members": ["Karina", "Winter", "Ningning", "Giselle"]
+      "active_members": [
+        "Karina",
+        "Winter",
+        "Ningning",
+        "Giselle"
+      ]
     },
     {
       "slug": "le-sserafim",
@@ -110,7 +181,13 @@
       "wiki_ko_slug": "르세라핌",
       "default_mv_views": 220000000,
       "max_eras": 3,
-      "active_members": ["Sakura", "Chaewon", "Yunjin", "Kazuha", "Eunchae"]
+      "active_members": [
+        "Sakura",
+        "Chaewon",
+        "Yunjin",
+        "Kazuha",
+        "Eunchae"
+      ]
     },
     {
       "slug": "newjeans",
@@ -121,7 +198,13 @@
       "wiki_ko_slug": "뉴진스",
       "default_mv_views": 220000000,
       "max_eras": 3,
-      "active_members": ["Minji", "Hanni", "Danielle", "Haerin", "Hyein"]
+      "active_members": [
+        "Minji",
+        "Hanni",
+        "Danielle",
+        "Haerin",
+        "Hyein"
+      ]
     },
     {
       "slug": "ive",
@@ -132,7 +215,14 @@
       "wiki_ko_slug": "아이브_(음악_그룹)",
       "default_mv_views": 210000000,
       "max_eras": 3,
-      "active_members": ["Yujin", "Gaeul", "Rei", "Wonyoung", "Liz", "Leeseo"]
+      "active_members": [
+        "Yujin",
+        "Gaeul",
+        "Rei",
+        "Wonyoung",
+        "Liz",
+        "Leeseo"
+      ]
     },
     {
       "slug": "itzy",
@@ -143,7 +233,13 @@
       "wiki_ko_slug": "ITZY",
       "default_mv_views": 180000000,
       "max_eras": 3,
-      "active_members": ["Yeji", "Lia", "Ryujin", "Chaeryeong", "Yuna"]
+      "active_members": [
+        "Yeji",
+        "Lia",
+        "Ryujin",
+        "Chaeryeong",
+        "Yuna"
+      ]
     },
     {
       "slug": "gi-dle",
@@ -154,7 +250,13 @@
       "wiki_ko_slug": "(여자)아이들",
       "default_mv_views": 210000000,
       "max_eras": 3,
-      "active_members": ["Miyeon", "Minnie", "Soyeon", "Yuqi", "Shuhua"]
+      "active_members": [
+        "Miyeon",
+        "Minnie",
+        "Soyeon",
+        "Yuqi",
+        "Shuhua"
+      ]
     },
     {
       "slug": "txt",
@@ -165,7 +267,13 @@
       "wiki_ko_slug": "투모로우바이투게더",
       "default_mv_views": 140000000,
       "max_eras": 3,
-      "active_members": ["Soobin", "Yeonjun", "Beomgyu", "Taehyun", "Huening Kai"]
+      "active_members": [
+        "Soobin",
+        "Yeonjun",
+        "Beomgyu",
+        "Taehyun",
+        "Huening Kai"
+      ]
     },
     {
       "slug": "enhypen",
@@ -176,7 +284,15 @@
       "wiki_ko_slug": "엔하이픈",
       "default_mv_views": 120000000,
       "max_eras": 3,
-      "active_members": ["Jungwon", "Heeseung", "Jay", "Jake", "Sunghoon", "Sunoo", "Ni-ki"]
+      "active_members": [
+        "Jungwon",
+        "Heeseung",
+        "Jay",
+        "Jake",
+        "Sunghoon",
+        "Sunoo",
+        "Ni-ki"
+      ]
     },
     {
       "slug": "ateez",
@@ -187,7 +303,16 @@
       "wiki_ko_slug": "에이티즈",
       "default_mv_views": 95000000,
       "max_eras": 3,
-      "active_members": ["Hongjoong", "Seonghwa", "Yunho", "Yeosang", "San", "Mingi", "Wooyoung", "Jongho"]
+      "active_members": [
+        "Hongjoong",
+        "Seonghwa",
+        "Yunho",
+        "Yeosang",
+        "San",
+        "Mingi",
+        "Wooyoung",
+        "Jongho"
+      ]
     },
     {
       "slug": "nmixx",
@@ -198,7 +323,14 @@
       "wiki_ko_slug": "엔믹스",
       "default_mv_views": 80000000,
       "max_eras": 3,
-      "active_members": ["Lily", "Haewon", "Sullyoon", "Bae", "Jiwoo", "Kyujin"]
+      "active_members": [
+        "Lily",
+        "Haewon",
+        "Sullyoon",
+        "Bae",
+        "Jiwoo",
+        "Kyujin"
+      ]
     },
     {
       "slug": "illit",
@@ -209,7 +341,13 @@
       "wiki_ko_slug": "아일릿",
       "default_mv_views": 115000000,
       "max_eras": 3,
-      "active_members": ["Yunah", "Minju", "Moka", "Wonhee", "Iroha"]
+      "active_members": [
+        "Yunah",
+        "Minju",
+        "Moka",
+        "Wonhee",
+        "Iroha"
+      ]
     },
     {
       "slug": "babymonster",
@@ -220,7 +358,15 @@
       "wiki_ko_slug": "베이비몬스터",
       "default_mv_views": 165000000,
       "max_eras": 2,
-      "active_members": ["Ruka", "Pharita", "Asa", "Ahyeon", "Rami", "Rora", "Chiquita"]
+      "active_members": [
+        "Ruka",
+        "Pharita",
+        "Asa",
+        "Ahyeon",
+        "Rami",
+        "Rora",
+        "Chiquita"
+      ]
     },
     {
       "slug": "kiss-of-life",
@@ -231,7 +377,12 @@
       "wiki_ko_slug": "키스오브라이프",
       "default_mv_views": 60000000,
       "max_eras": 3,
-      "active_members": ["Natty", "Belle", "Julie", "Haneul"]
+      "active_members": [
+        "Natty",
+        "Belle",
+        "Julie",
+        "Haneul"
+      ]
     },
     {
       "slug": "stayc",
@@ -242,7 +393,14 @@
       "wiki_ko_slug": "스테이씨",
       "default_mv_views": 68000000,
       "max_eras": 3,
-      "active_members": ["Sumin", "Sieun", "Isa", "Seeun", "Yoon", "J"]
+      "active_members": [
+        "Sumin",
+        "Sieun",
+        "Isa",
+        "Seeun",
+        "Yoon",
+        "J"
+      ]
     },
     {
       "slug": "kep1er",
@@ -253,7 +411,17 @@
       "wiki_ko_slug": "케플러_(음악_그룹)",
       "default_mv_views": 62000000,
       "max_eras": 2,
-      "active_members": ["Yujin", "Xiaoting", "Chaehyun", "Dayeon", "Hikaru", "Huening Bahiyyih", "Youngeun", "Mashiro", "Yeseo"]
+      "active_members": [
+        "Yujin",
+        "Xiaoting",
+        "Chaehyun",
+        "Dayeon",
+        "Hikaru",
+        "Huening Bahiyyih",
+        "Youngeun",
+        "Mashiro",
+        "Yeseo"
+      ]
     },
     {
       "slug": "zerobaseone",
@@ -264,7 +432,17 @@
       "wiki_ko_slug": "제로베이스원",
       "default_mv_views": 52000000,
       "max_eras": 2,
-      "active_members": ["Sung Hanbin", "Kim Jiwoong", "Zhang Hao", "Seok Matthew", "Kim Taerae", "Ricky", "Kim Gyuvin", "Park Gunwook", "Han Yujin"]
+      "active_members": [
+        "Sung Hanbin",
+        "Kim Jiwoong",
+        "Zhang Hao",
+        "Seok Matthew",
+        "Kim Taerae",
+        "Ricky",
+        "Kim Gyuvin",
+        "Park Gunwook",
+        "Han Yujin"
+      ]
     },
     {
       "slug": "dreamcatcher",
@@ -275,7 +453,15 @@
       "wiki_ko_slug": "드림캐쳐",
       "default_mv_views": 38000000,
       "max_eras": 3,
-      "active_members": ["JiU", "SuA", "Siyeon", "Handong", "Yoohyeon", "Dami", "Gahyeon"]
+      "active_members": [
+        "JiU",
+        "SuA",
+        "Siyeon",
+        "Handong",
+        "Yoohyeon",
+        "Dami",
+        "Gahyeon"
+      ]
     },
     {
       "slug": "fromis-9",
@@ -286,7 +472,16 @@
       "wiki_ko_slug": "프로미스나인",
       "default_mv_views": 34000000,
       "max_eras": 3,
-      "active_members": ["Saerom", "Hayoung", "Jiwon", "Jisun", "Seoyeon", "Chaeyoung", "Nagyung", "Jiheon"]
+      "active_members": [
+        "Saerom",
+        "Hayoung",
+        "Jiwon",
+        "Jisun",
+        "Seoyeon",
+        "Chaeyoung",
+        "Nagyung",
+        "Jiheon"
+      ]
     },
     {
       "slug": "oh-my-girl",
@@ -297,7 +492,14 @@
       "wiki_ko_slug": "오마이걸",
       "default_mv_views": 45000000,
       "max_eras": 3,
-      "active_members": ["Hyojung", "Mimi", "YooA", "Seunghee", "Yubin", "Arin"]
+      "active_members": [
+        "Hyojung",
+        "Mimi",
+        "YooA",
+        "Seunghee",
+        "Yubin",
+        "Arin"
+      ]
     },
     {
       "slug": "everglow",
@@ -308,7 +510,14 @@
       "wiki_ko_slug": "에버글로우",
       "default_mv_views": 88000000,
       "max_eras": 3,
-      "active_members": ["E:U", "Sihyeon", "Mia", "Onda", "Aisha", "Yiren"]
+      "active_members": [
+        "E:U",
+        "Sihyeon",
+        "Mia",
+        "Onda",
+        "Aisha",
+        "Yiren"
+      ]
     },
     {
       "slug": "viviz",
@@ -319,7 +528,11 @@
       "wiki_ko_slug": "비비지",
       "default_mv_views": 26000000,
       "max_eras": 3,
-      "active_members": ["Eunha", "SinB", "Umji"]
+      "active_members": [
+        "Eunha",
+        "SinB",
+        "Umji"
+      ]
     },
     {
       "slug": "purple-kiss",
@@ -330,7 +543,14 @@
       "wiki_ko_slug": "퍼플키스",
       "default_mv_views": 18000000,
       "max_eras": 3,
-      "active_members": ["Na Goeun", "Dosie", "Ireh", "Yuki", "Chaein", "Swan"]
+      "active_members": [
+        "Na Goeun",
+        "Dosie",
+        "Ireh",
+        "Yuki",
+        "Chaein",
+        "Swan"
+      ]
     },
     {
       "slug": "billlie",
@@ -341,7 +561,15 @@
       "wiki_ko_slug": "빌리_(음악_그룹)",
       "default_mv_views": 16000000,
       "max_eras": 2,
-      "active_members": ["Moon Sua", "Suhyeon", "Haram", "Tsuki", "Sheon", "Siyoon", "Haruna"]
+      "active_members": [
+        "Moon Sua",
+        "Suhyeon",
+        "Haram",
+        "Tsuki",
+        "Sheon",
+        "Siyoon",
+        "Haruna"
+      ]
     },
     {
       "slug": "h1-key",
@@ -352,7 +580,12 @@
       "wiki_ko_slug": "하이키",
       "default_mv_views": 14000000,
       "max_eras": 3,
-      "active_members": ["Seoi", "Riina", "Hwiseo", "Yel"]
+      "active_members": [
+        "Seoi",
+        "Riina",
+        "Hwiseo",
+        "Yel"
+      ]
     },
     {
       "slug": "fifty-fifty",
@@ -363,7 +596,13 @@
       "wiki_ko_slug": "피프티피프티",
       "default_mv_views": 42000000,
       "max_eras": 2,
-      "active_members": ["Keena", "Chanelle Moon", "Yewon", "Hana", "Athena"]
+      "active_members": [
+        "Keena",
+        "Chanelle Moon",
+        "Yewon",
+        "Hana",
+        "Athena"
+      ]
     },
     {
       "slug": "kard",
@@ -374,7 +613,12 @@
       "wiki_ko_slug": "KARD",
       "default_mv_views": 38000000,
       "max_eras": 3,
-      "active_members": ["BM", "J.Seph", "Somin", "Jiwoo"]
+      "active_members": [
+        "BM",
+        "J.Seph",
+        "Somin",
+        "Jiwoo"
+      ]
     },
     {
       "slug": "monsta-x",
@@ -385,7 +629,14 @@
       "wiki_ko_slug": "몬스타엑스",
       "default_mv_views": 52000000,
       "max_eras": 2,
-      "active_members": ["Shownu", "Minhyuk", "Kihyun", "Hyungwon", "Joohoney", "I.M"]
+      "active_members": [
+        "Shownu",
+        "Minhyuk",
+        "Kihyun",
+        "Hyungwon",
+        "Joohoney",
+        "I.M"
+      ]
     },
     {
       "slug": "shinee",
@@ -396,7 +647,12 @@
       "wiki_ko_slug": "샤이니",
       "default_mv_views": 64000000,
       "max_eras": 3,
-      "active_members": ["Onew", "Key", "Minho", "Taemin"]
+      "active_members": [
+        "Onew",
+        "Key",
+        "Minho",
+        "Taemin"
+      ]
     },
     {
       "slug": "nct-127",
@@ -407,7 +663,16 @@
       "wiki_ko_slug": "NCT_127",
       "default_mv_views": 115000000,
       "max_eras": 3,
-      "active_members": ["Taeyong", "Johnny", "Yuta", "Doyoung", "Jaehyun", "Jungwoo", "Mark", "Haechan"]
+      "active_members": [
+        "Taeyong",
+        "Johnny",
+        "Yuta",
+        "Doyoung",
+        "Jaehyun",
+        "Jungwoo",
+        "Mark",
+        "Haechan"
+      ]
     },
     {
       "slug": "nct-dream",
@@ -418,7 +683,15 @@
       "wiki_ko_slug": "NCT_DREAM",
       "default_mv_views": 120000000,
       "max_eras": 3,
-      "active_members": ["Mark", "Renjun", "Jeno", "Haechan", "Jaemin", "Chenle", "Jisung"]
+      "active_members": [
+        "Mark",
+        "Renjun",
+        "Jeno",
+        "Haechan",
+        "Jaemin",
+        "Chenle",
+        "Jisung"
+      ]
     },
     {
       "slug": "wayv",
@@ -429,7 +702,14 @@
       "wiki_ko_slug": "WayV",
       "default_mv_views": 48000000,
       "max_eras": 3,
-      "active_members": ["Kun", "Ten", "Winwin", "Xiaojun", "Hendery", "Yangyang"]
+      "active_members": [
+        "Kun",
+        "Ten",
+        "Winwin",
+        "Xiaojun",
+        "Hendery",
+        "Yangyang"
+      ]
     },
     {
       "slug": "got7",
@@ -440,7 +720,15 @@
       "wiki_ko_slug": "GOT7",
       "default_mv_views": 135000000,
       "max_eras": 3,
-      "active_members": ["Jay B", "Mark", "Jackson", "Jinyoung", "Youngjae", "BamBam", "Yugyeom"]
+      "active_members": [
+        "Jay B",
+        "Mark",
+        "Jackson",
+        "Jinyoung",
+        "Youngjae",
+        "BamBam",
+        "Yugyeom"
+      ]
     },
     {
       "slug": "the-boyz",
@@ -451,7 +739,19 @@
       "wiki_ko_slug": "더보이즈",
       "default_mv_views": 55000000,
       "max_eras": 3,
-      "active_members": ["Sangyeon", "Jacob", "Younghoon", "Hyunjae", "Juyeon", "Kevin", "New", "Q", "Haknyeon", "Sunwoo", "Eric"]
+      "active_members": [
+        "Sangyeon",
+        "Jacob",
+        "Younghoon",
+        "Hyunjae",
+        "Juyeon",
+        "Kevin",
+        "New",
+        "Q",
+        "Haknyeon",
+        "Sunwoo",
+        "Eric"
+      ]
     },
     {
       "slug": "treasure",
@@ -462,7 +762,18 @@
       "wiki_ko_slug": "트레저_(음악_그룹)",
       "default_mv_views": 88000000,
       "max_eras": 3,
-      "active_members": ["Hyunsuk", "Jihoon", "Yoshi", "Junkyu", "Jaehyuk", "Asahi", "Doyoung", "Haruto", "Jeongwoo", "Junghwan"]
+      "active_members": [
+        "Hyunsuk",
+        "Jihoon",
+        "Yoshi",
+        "Junkyu",
+        "Jaehyuk",
+        "Asahi",
+        "Doyoung",
+        "Haruto",
+        "Jeongwoo",
+        "Junghwan"
+      ]
     },
     {
       "slug": "day6",
@@ -473,7 +784,12 @@
       "wiki_ko_slug": "DAY6",
       "default_mv_views": 65000000,
       "max_eras": 3,
-      "active_members": ["Sungjin", "Young K", "Wonpil", "Dowoon"]
+      "active_members": [
+        "Sungjin",
+        "Young K",
+        "Wonpil",
+        "Dowoon"
+      ]
     },
     {
       "slug": "p1harmony",
@@ -484,7 +800,14 @@
       "wiki_ko_slug": "P1Harmony",
       "default_mv_views": 36000000,
       "max_eras": 3,
-      "active_members": ["Keeho", "Theo", "Jiung", "Intak", "Soul", "Jongseob"]
+      "active_members": [
+        "Keeho",
+        "Theo",
+        "Jiung",
+        "Intak",
+        "Soul",
+        "Jongseob"
+      ]
     },
     {
       "slug": "oneus",
@@ -495,7 +818,13 @@
       "wiki_ko_slug": "원어스",
       "default_mv_views": 32000000,
       "max_eras": 3,
-      "active_members": ["Seoho", "Leedo", "Keonhee", "Hwanwoong", "Xion"]
+      "active_members": [
+        "Seoho",
+        "Leedo",
+        "Keonhee",
+        "Hwanwoong",
+        "Xion"
+      ]
     },
     {
       "slug": "cravity",
@@ -506,7 +835,17 @@
       "wiki_ko_slug": "크래비티",
       "default_mv_views": 26000000,
       "max_eras": 3,
-      "active_members": ["Serim", "Allen", "Jungmo", "Woobin", "Wonjin", "Minhee", "Hyeongjun", "Taeyoung", "Seongmin"]
+      "active_members": [
+        "Serim",
+        "Allen",
+        "Jungmo",
+        "Woobin",
+        "Wonjin",
+        "Minhee",
+        "Hyeongjun",
+        "Taeyoung",
+        "Seongmin"
+      ]
     },
     {
       "slug": "iz-one",
@@ -517,7 +856,20 @@
       "wiki_ko_slug": "아이즈원",
       "default_mv_views": 110000000,
       "max_eras": 3,
-      "active_members": ["Eunbi", "Sakura", "Hyewon", "Yena", "Chaeyeon", "Chaewon", "Minju", "Nako", "Hitomi", "Yuri", "Yujin", "Wonyoung"]
+      "active_members": [
+        "Eunbi",
+        "Sakura",
+        "Hyewon",
+        "Yena",
+        "Chaeyeon",
+        "Chaewon",
+        "Minju",
+        "Nako",
+        "Hitomi",
+        "Yuri",
+        "Yujin",
+        "Wonyoung"
+      ]
     },
     {
       "slug": "loona",
@@ -528,7 +880,20 @@
       "wiki_ko_slug": "이달의_소녀",
       "default_mv_views": 48000000,
       "max_eras": 3,
-      "active_members": ["Heejin", "Hyunjin", "Haseul", "Yeojin", "ViVi", "Kim Lip", "JinSoul", "Choerry", "Yves", "Chuu", "Go Won", "Olivia Hye"]
+      "active_members": [
+        "Heejin",
+        "Hyunjin",
+        "Haseul",
+        "Yeojin",
+        "ViVi",
+        "Kim Lip",
+        "JinSoul",
+        "Choerry",
+        "Yves",
+        "Chuu",
+        "Go Won",
+        "Olivia Hye"
+      ]
     },
     {
       "slug": "riize",
@@ -539,7 +904,14 @@
       "wiki_ko_slug": "라이즈_(음악_그룹)",
       "default_mv_views": 58000000,
       "max_eras": 3,
-      "active_members": ["Shotaro", "Eunseok", "Sungchan", "Wonbin", "Sohee", "Anton"]
+      "active_members": [
+        "Shotaro",
+        "Eunseok",
+        "Sungchan",
+        "Wonbin",
+        "Sohee",
+        "Anton"
+      ]
     },
     {
       "slug": "boynextdoor",
@@ -550,7 +922,14 @@
       "wiki_ko_slug": "보이넥스트도어",
       "default_mv_views": 46000000,
       "max_eras": 3,
-      "active_members": ["Sungho", "Riwoo", "Jaehyun", "Taesan", "Leehan", "Woonhak"]
+      "active_members": [
+        "Sungho",
+        "Riwoo",
+        "Jaehyun",
+        "Taesan",
+        "Leehan",
+        "Woonhak"
+      ]
     },
     {
       "slug": "tws",
@@ -561,7 +940,14 @@
       "wiki_ko_slug": "TWS",
       "default_mv_views": 42000000,
       "max_eras": 3,
-      "active_members": ["Shinyu", "Dohoon", "Youngjae", "Hanjin", "Jihoon", "Kyungmin"]
+      "active_members": [
+        "Shinyu",
+        "Dohoon",
+        "Youngjae",
+        "Hanjin",
+        "Jihoon",
+        "Kyungmin"
+      ]
     },
     {
       "slug": "nct-wish",
@@ -572,7 +958,14 @@
       "wiki_ko_slug": "NCT_WISH",
       "default_mv_views": 30000000,
       "max_eras": 3,
-      "active_members": ["Sion", "Riku", "Yushi", "Jaehee", "Ryo", "Sakuya"]
+      "active_members": [
+        "Sion",
+        "Riku",
+        "Yushi",
+        "Jaehee",
+        "Ryo",
+        "Sakuya"
+      ]
     },
     {
       "slug": "andteam",
@@ -583,7 +976,17 @@
       "wiki_ko_slug": "&TEAM",
       "default_mv_views": 28000000,
       "max_eras": 3,
-      "active_members": ["K", "Fuma", "Nicholas", "EJ", "Yuma", "Jo", "Harua", "Taki", "Maki"]
+      "active_members": [
+        "K",
+        "Fuma",
+        "Nicholas",
+        "EJ",
+        "Yuma",
+        "Jo",
+        "Harua",
+        "Taki",
+        "Maki"
+      ]
     },
     {
       "slug": "xg",
@@ -594,7 +997,15 @@
       "wiki_ko_slug": "XG_(음악_그룹)",
       "default_mv_views": 68000000,
       "max_eras": 3,
-      "active_members": ["Jurin", "Chisa", "Hinata", "Harvey", "Juria", "Maya", "Cocona"]
+      "active_members": [
+        "Jurin",
+        "Chisa",
+        "Hinata",
+        "Harvey",
+        "Juria",
+        "Maya",
+        "Cocona"
+      ]
     },
     {
       "slug": "katseye",
@@ -605,7 +1016,14 @@
       "wiki_ko_slug": "캣츠아이",
       "default_mv_views": 90000000,
       "max_eras": 3,
-      "active_members": ["Daniela", "Lara", "Manon", "Megan", "Sophia", "Yoonchae"]
+      "active_members": [
+        "Daniela",
+        "Lara",
+        "Manon",
+        "Megan",
+        "Sophia",
+        "Yoonchae"
+      ]
     },
     {
       "slug": "meovv",
@@ -616,7 +1034,13 @@
       "wiki_ko_slug": "미야오_(음악_그룹)",
       "default_mv_views": 45000000,
       "max_eras": 3,
-      "active_members": ["Sooin", "Gawon", "Anna", "Narin", "Ella"]
+      "active_members": [
+        "Sooin",
+        "Gawon",
+        "Anna",
+        "Narin",
+        "Ella"
+      ]
     },
     {
       "slug": "izna",
@@ -627,7 +1051,15 @@
       "wiki_ko_slug": "이즈나_(음악_그룹)",
       "default_mv_views": 32000000,
       "max_eras": 3,
-      "active_members": ["Mai", "Jeemin", "Jiyoon", "Koko", "Sarang", "Jungeun", "Saebi"]
+      "active_members": [
+        "Mai",
+        "Jeemin",
+        "Jiyoon",
+        "Koko",
+        "Sarang",
+        "Jungeun",
+        "Saebi"
+      ]
     },
     {
       "slug": "hearts2hearts",
@@ -638,7 +1070,16 @@
       "wiki_ko_slug": "하츠투하츠",
       "default_mv_views": 38000000,
       "max_eras": 3,
-      "active_members": ["Jiwoo", "Carmen", "Yuha", "Stella", "Juun", "A-na", "Ian", "Ye-on"]
+      "active_members": [
+        "Jiwoo",
+        "Carmen",
+        "Yuha",
+        "Stella",
+        "Juun",
+        "A-na",
+        "Ian",
+        "Ye-on"
+      ]
     },
     {
       "slug": "kiiikiii",
@@ -649,7 +1090,13 @@
       "wiki_ko_slug": "키키_(음악_그룹)",
       "default_mv_views": 26000000,
       "max_eras": 3,
-      "active_members": ["Jiyu", "Leesol", "Sui", "Haum", "Kya"]
+      "active_members": [
+        "Jiyu",
+        "Leesol",
+        "Sui",
+        "Haum",
+        "Kya"
+      ]
     },
     {
       "slug": "girls-generation",
@@ -660,7 +1107,16 @@
       "wiki_ko_slug": "소녀시대",
       "default_mv_views": 180000000,
       "max_eras": 3,
-      "active_members": ["Taeyeon", "Sunny", "Tiffany", "Hyoyeon", "Yuri", "Sooyoung", "Yoona", "Seohyun"]
+      "active_members": [
+        "Taeyeon",
+        "Sunny",
+        "Tiffany",
+        "Hyoyeon",
+        "Yuri",
+        "Sooyoung",
+        "Yoona",
+        "Seohyun"
+      ]
     },
     {
       "slug": "gfriend",
@@ -671,7 +1127,14 @@
       "wiki_ko_slug": "여자친구_(음악_그룹)",
       "default_mv_views": 72000000,
       "max_eras": 3,
-      "active_members": ["Sowon", "Yerin", "Eunha", "Yuju", "SinB", "Umji"]
+      "active_members": [
+        "Sowon",
+        "Yerin",
+        "Eunha",
+        "Yuju",
+        "SinB",
+        "Umji"
+      ]
     },
     {
       "slug": "wjsn",
@@ -682,7 +1145,18 @@
       "wiki_ko_slug": "우주소녀",
       "default_mv_views": 35000000,
       "max_eras": 3,
-      "active_members": ["Seola", "Bona", "Exy", "Soobin", "Luda", "Dawon", "Eunseo", "Yeoreum", "Dayoung", "Yeonjung"]
+      "active_members": [
+        "Seola",
+        "Bona",
+        "Exy",
+        "Soobin",
+        "Luda",
+        "Dawon",
+        "Eunseo",
+        "Yeoreum",
+        "Dayoung",
+        "Yeonjung"
+      ]
     },
     {
       "slug": "apink",
@@ -693,7 +1167,13 @@
       "wiki_ko_slug": "에이핑크",
       "default_mv_views": 62000000,
       "max_eras": 3,
-      "active_members": ["Chorong", "Bomi", "Eunji", "Namjoo", "Hayoung"]
+      "active_members": [
+        "Chorong",
+        "Bomi",
+        "Eunji",
+        "Namjoo",
+        "Hayoung"
+      ]
     },
     {
       "slug": "winner",
@@ -704,7 +1184,12 @@
       "wiki_ko_slug": "위너_(음악_그룹)",
       "default_mv_views": 110000000,
       "max_eras": 3,
-      "active_members": ["Yoon", "Jinu", "Hoony", "Mino"]
+      "active_members": [
+        "Yoon",
+        "Jinu",
+        "Hoony",
+        "Mino"
+      ]
     },
     {
       "slug": "ikon",
@@ -715,7 +1200,14 @@
       "wiki_ko_slug": "아이콘_(음악_그룹)",
       "default_mv_views": 130000000,
       "max_eras": 3,
-      "active_members": ["Jay", "Song", "Bobby", "DK", "Ju-ne", "Chan"]
+      "active_members": [
+        "Jay",
+        "Song",
+        "Bobby",
+        "DK",
+        "Ju-ne",
+        "Chan"
+      ]
     },
     {
       "slug": "triples",
@@ -727,7 +1219,32 @@
       "default_mv_views": 34000000,
       "max_eras": 3,
       "min_members": 4,
-      "active_members": ["SeoYeon", "HyeRin", "JiWoo", "ChaeYeon", "YooYeon", "SooMin", "NaKyoung", "YuBin", "Kaede", "DaHyun", "Kotone", "YeonJi", "Nien", "SoHyun", "Xinyu", "Mayu", "Lynn", "JooBin", "HaYeon", "ShiOn", "ChaeWon", "Sullin", "SeoAh", "JiYeon"]
+      "active_members": [
+        "SeoYeon",
+        "HyeRin",
+        "JiWoo",
+        "ChaeYeon",
+        "YooYeon",
+        "SooMin",
+        "NaKyoung",
+        "YuBin",
+        "Kaede",
+        "DaHyun",
+        "Kotone",
+        "YeonJi",
+        "Nien",
+        "SoHyun",
+        "Xinyu",
+        "Mayu",
+        "Lynn",
+        "JooBin",
+        "HaYeon",
+        "ShiOn",
+        "ChaeWon",
+        "Sullin",
+        "SeoAh",
+        "JiYeon"
+      ]
     },
     {
       "slug": "rescene",
@@ -738,7 +1255,13 @@
       "wiki_ko_slug": "리센느",
       "default_mv_views": 14000000,
       "max_eras": 3,
-      "active_members": ["Woni", "Liv", "Minami", "May", "Zena"]
+      "active_members": [
+        "Woni",
+        "Liv",
+        "Minami",
+        "May",
+        "Zena"
+      ]
     },
     {
       "slug": "wooah",
@@ -749,7 +1272,1367 @@
       "wiki_ko_slug": "우아_(음악_그룹)",
       "default_mv_views": 18000000,
       "max_eras": 3,
-      "active_members": ["Nana", "Wooyeon", "Sora", "Lucy", "Minseo"]
+      "active_members": [
+        "Nana",
+        "Wooyeon",
+        "Sora",
+        "Lucy",
+        "Minseo"
+      ]
+    },
+    {
+      "slug": "bigbang",
+      "name": "BIGBANG",
+      "accent_color": "#eab308",
+      "dbkpop_tag_id": 34,
+      "wiki_en_slug": "BigBang_(band)",
+      "wiki_ko_slug": "빅뱅_(음악_그룹)",
+      "default_mv_views": 250000000,
+      "max_eras": 3,
+      "active_members": [
+        "G-Dragon",
+        "Taeyang",
+        "Daesung",
+        "T.O.P"
+      ]
+    },
+    {
+      "slug": "2ne1",
+      "name": "2NE1",
+      "accent_color": "#ec4899",
+      "dbkpop_tag_id": 57,
+      "wiki_en_slug": "2NE1",
+      "wiki_ko_slug": "2NE1",
+      "default_mv_views": 180000000,
+      "max_eras": 3,
+      "active_members": [
+        "CL",
+        "Bom",
+        "Dara",
+        "Minzy"
+      ]
+    },
+    {
+      "slug": "super-junior",
+      "name": "Super Junior",
+      "accent_color": "#3b82f6",
+      "dbkpop_tag_id": 102,
+      "wiki_en_slug": "Super_Junior",
+      "wiki_ko_slug": "슈퍼주니어",
+      "default_mv_views": 95000000,
+      "max_eras": 3,
+      "active_members": [
+        "Leeteuk",
+        "Heechul",
+        "Yesung",
+        "Shindong",
+        "Eunhyuk",
+        "Donghae",
+        "Siwon",
+        "Ryeowook",
+        "Kyuhyun"
+      ]
+    },
+    {
+      "slug": "tvxq",
+      "name": "TVXQ!",
+      "accent_color": "#dc2626",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "TVXQ",
+      "wiki_ko_slug": "동방신기",
+      "default_mv_views": 70000000,
+      "max_eras": 3,
+      "min_members": 2,
+      "active_members": [
+        "Yunho",
+        "Changmin"
+      ]
+    },
+    {
+      "slug": "infinite",
+      "name": "INFINITE",
+      "accent_color": "#eab308",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Infinite_(band)",
+      "wiki_ko_slug": "인피니트",
+      "default_mv_views": 45000000,
+      "max_eras": 3,
+      "active_members": [
+        "Sungkyu",
+        "Dongwoo",
+        "Woohyun",
+        "Sungyeol",
+        "L",
+        "Sungjong"
+      ]
+    },
+    {
+      "slug": "vixx",
+      "name": "VIXX",
+      "accent_color": "#1e3a8a",
+      "dbkpop_tag_id": 20,
+      "wiki_en_slug": "VIXX",
+      "wiki_ko_slug": "빅스",
+      "default_mv_views": 40000000,
+      "max_eras": 3,
+      "active_members": [
+        "N",
+        "Leo",
+        "Ken",
+        "Ravi",
+        "Hongbin",
+        "Hyuk"
+      ]
+    },
+    {
+      "slug": "btob",
+      "name": "BTOB",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": 71,
+      "wiki_en_slug": "BtoB",
+      "wiki_ko_slug": "비투비",
+      "default_mv_views": 48000000,
+      "max_eras": 3,
+      "active_members": [
+        "Eunkwang",
+        "Minhyuk",
+        "Changsub",
+        "Hyunsik",
+        "Peniel",
+        "Sungjae"
+      ]
+    },
+    {
+      "slug": "sf9",
+      "name": "SF9",
+      "accent_color": "#64748b",
+      "dbkpop_tag_id": 63,
+      "wiki_en_slug": "SF9",
+      "wiki_ko_slug": "SF9",
+      "default_mv_views": 35000000,
+      "max_eras": 3,
+      "active_members": [
+        "Youngbin",
+        "Inseong",
+        "Jaeyoon",
+        "Dawon",
+        "Zuho",
+        "Rowoon",
+        "Taeyang",
+        "Hwiyoung",
+        "Chani"
+      ]
+    },
+    {
+      "slug": "pentagon",
+      "name": "PENTAGON",
+      "accent_color": "#2563eb",
+      "dbkpop_tag_id": 37,
+      "wiki_en_slug": "Pentagon_(South_Korean_band)",
+      "wiki_ko_slug": "펜타곤_(음악_그룹)",
+      "default_mv_views": 65000000,
+      "max_eras": 3,
+      "active_members": [
+        "Jinho",
+        "Hui",
+        "Hongseok",
+        "Shinwon",
+        "Yeo One",
+        "Yan An",
+        "Yuto",
+        "Kino",
+        "Wooseok"
+      ]
+    },
+    {
+      "slug": "astro",
+      "name": "ASTRO",
+      "accent_color": "#7c3aed",
+      "dbkpop_tag_id": 270,
+      "wiki_en_slug": "Astro_(South_Korean_band)",
+      "wiki_ko_slug": "아스트로_(음악_그룹)",
+      "default_mv_views": 52000000,
+      "max_eras": 3,
+      "active_members": [
+        "MJ",
+        "JinJin",
+        "Cha Eunwoo",
+        "Moonbin",
+        "Rocky",
+        "Sanha"
+      ]
+    },
+    {
+      "slug": "nuest",
+      "name": "NU'EST",
+      "accent_color": "#f43f5e",
+      "dbkpop_tag_id": 171,
+      "wiki_en_slug": "NU'EST",
+      "wiki_ko_slug": "뉴이스트",
+      "default_mv_views": 42000000,
+      "max_eras": 3,
+      "active_members": [
+        "JR",
+        "Aron",
+        "Baekho",
+        "Minhyun",
+        "Ren"
+      ]
+    },
+    {
+      "slug": "exid",
+      "name": "EXID",
+      "accent_color": "#a855f7",
+      "dbkpop_tag_id": 101,
+      "wiki_en_slug": "EXID",
+      "wiki_ko_slug": "EXID",
+      "default_mv_views": 78000000,
+      "max_eras": 3,
+      "active_members": [
+        "Solji",
+        "LE",
+        "Hani",
+        "Hyelin",
+        "Jeonghwa"
+      ]
+    },
+    {
+      "slug": "aoa",
+      "name": "AOA",
+      "accent_color": "#f472b6",
+      "dbkpop_tag_id": 26,
+      "wiki_en_slug": "AOA_(group)",
+      "wiki_ko_slug": "AOA_(음악_그룹)",
+      "default_mv_views": 75000000,
+      "max_eras": 3,
+      "active_members": [
+        "Jimin",
+        "Yuna",
+        "Hyejeong",
+        "Seolhyun",
+        "Chanmi",
+        "Mina",
+        "Choa"
+      ]
+    },
+    {
+      "slug": "momoland",
+      "name": "MOMOLAND",
+      "accent_color": "#fb7185",
+      "dbkpop_tag_id": 27,
+      "wiki_en_slug": "Momoland",
+      "wiki_ko_slug": "모모랜드",
+      "default_mv_views": 120000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hyebin",
+        "Jane",
+        "Nayun",
+        "JooE",
+        "Ahin",
+        "Nancy",
+        "Yeonwoo",
+        "Daisy",
+        "Taeha"
+      ]
+    },
+    {
+      "slug": "clc",
+      "name": "CLC",
+      "accent_color": "#c084fc",
+      "dbkpop_tag_id": 53,
+      "wiki_en_slug": "CLC_(group)",
+      "wiki_ko_slug": "CLC",
+      "default_mv_views": 48000000,
+      "max_eras": 3,
+      "active_members": [
+        "Seunghee",
+        "Yujin",
+        "Seungyeon",
+        "Sorn",
+        "Yeeun",
+        "Elkie",
+        "Eunbin"
+      ]
+    },
+    {
+      "slug": "fx",
+      "name": "f(x)",
+      "accent_color": "#a78bfa",
+      "dbkpop_tag_id": 165,
+      "wiki_en_slug": "F(x)_(musical_group)",
+      "wiki_ko_slug": "f(x)",
+      "default_mv_views": 68000000,
+      "max_eras": 3,
+      "active_members": [
+        "Victoria",
+        "Amber",
+        "Luna",
+        "Krystal",
+        "Sulli"
+      ]
+    },
+    {
+      "slug": "kara",
+      "name": "KARA",
+      "accent_color": "#f472b6",
+      "dbkpop_tag_id": 36,
+      "wiki_en_slug": "Kara_(South_Korean_group)",
+      "wiki_ko_slug": "카라_(음악_그룹)",
+      "default_mv_views": 62000000,
+      "max_eras": 3,
+      "active_members": [
+        "Gyuri",
+        "Seungyeon",
+        "Nicole",
+        "Jiyoung",
+        "Youngji",
+        "Hara"
+      ]
+    },
+    {
+      "slug": "sistar",
+      "name": "SISTAR",
+      "accent_color": "#e879f9",
+      "dbkpop_tag_id": 284,
+      "wiki_en_slug": "Sistar",
+      "wiki_ko_slug": "씨스타",
+      "default_mv_views": 80000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hyolyn",
+        "Bora",
+        "Soyou",
+        "Dasom"
+      ]
+    },
+    {
+      "slug": "t-ara",
+      "name": "T-ARA",
+      "accent_color": "#f59e0b",
+      "dbkpop_tag_id": 14,
+      "wiki_en_slug": "T-ara",
+      "wiki_ko_slug": "티아라_(음악_그룹)",
+      "default_mv_views": 70000000,
+      "max_eras": 3,
+      "active_members": [
+        "Qri",
+        "Eunjung",
+        "Hyomin",
+        "Jiyeon",
+        "Boram",
+        "Soyeon"
+      ]
+    },
+    {
+      "slug": "b1a4",
+      "name": "B1A4",
+      "accent_color": "#84cc16",
+      "dbkpop_tag_id": 30,
+      "wiki_en_slug": "B1A4",
+      "wiki_ko_slug": "B1A4",
+      "default_mv_views": 30000000,
+      "max_eras": 3,
+      "active_members": [
+        "CNU",
+        "Sandeul",
+        "Gongchan",
+        "Jinyoung",
+        "Baro"
+      ]
+    },
+    {
+      "slug": "highlight",
+      "name": "Highlight",
+      "accent_color": "#64748b",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Highlight_(band)",
+      "wiki_ko_slug": "하이라이트_(음악_그룹)",
+      "default_mv_views": 38000000,
+      "max_eras": 3,
+      "active_members": [
+        "Doojoon",
+        "Yoseob",
+        "Gikwang",
+        "Dongwoon"
+      ]
+    },
+    {
+      "slug": "cnblue",
+      "name": "CNBLUE",
+      "accent_color": "#2563eb",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "CNBLUE",
+      "wiki_ko_slug": "씨엔블루",
+      "default_mv_views": 40000000,
+      "max_eras": 3,
+      "min_members": 3,
+      "active_members": [
+        "Yonghwa",
+        "Minhyuk",
+        "Jungshin"
+      ]
+    },
+    {
+      "slug": "ftisland",
+      "name": "FTISLAND",
+      "accent_color": "#eab308",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "F.T._Island",
+      "wiki_ko_slug": "FT아일랜드",
+      "default_mv_views": 32000000,
+      "max_eras": 3,
+      "min_members": 3,
+      "active_members": [
+        "Hongki",
+        "Jaejin",
+        "Minhwan"
+      ]
+    },
+    {
+      "slug": "xikers",
+      "name": "xikers",
+      "accent_color": "#f97316",
+      "dbkpop_tag_id": 426,
+      "wiki_en_slug": "Xikers",
+      "wiki_ko_slug": "싸이커스",
+      "default_mv_views": 26000000,
+      "max_eras": 3,
+      "active_members": [
+        "Minjae",
+        "Junmin",
+        "Sumin",
+        "Jinsik",
+        "Hyunwoo",
+        "Junghoon",
+        "Seeun",
+        "Yujun",
+        "Hunter",
+        "Yechan"
+      ]
+    },
+    {
+      "slug": "tempest",
+      "name": "TEMPEST",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": 411,
+      "wiki_en_slug": "Tempest_(South_Korean_band)",
+      "wiki_ko_slug": "템페스트_(음악_그룹)",
+      "default_mv_views": 22000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hanbin",
+        "Hyeongseop",
+        "Hyuk",
+        "Eunchan",
+        "Lew",
+        "Taerae"
+      ]
+    },
+    {
+      "slug": "ab6ix",
+      "name": "AB6IX",
+      "accent_color": "#ef4444",
+      "dbkpop_tag_id": 184,
+      "wiki_en_slug": "AB6IX",
+      "wiki_ko_slug": "AB6IX",
+      "default_mv_views": 28000000,
+      "max_eras": 3,
+      "active_members": [
+        "Woong",
+        "Donghyun",
+        "Woojin",
+        "Daehwi"
+      ]
+    },
+    {
+      "slug": "cix",
+      "name": "CIX",
+      "accent_color": "#94a3b8",
+      "dbkpop_tag_id": 194,
+      "wiki_en_slug": "CIX_(band)",
+      "wiki_ko_slug": "CIX",
+      "default_mv_views": 26000000,
+      "max_eras": 3,
+      "active_members": [
+        "BX",
+        "Seunghun",
+        "Yonghee",
+        "Hyunsuk",
+        "Bae Jinyoung"
+      ]
+    },
+    {
+      "slug": "verivery",
+      "name": "VERIVERY",
+      "accent_color": "#818cf8",
+      "dbkpop_tag_id": 150,
+      "wiki_en_slug": "Verivery",
+      "wiki_ko_slug": "베리베리",
+      "default_mv_views": 22000000,
+      "max_eras": 3,
+      "active_members": [
+        "Dongheon",
+        "Hoyoung",
+        "Minchan",
+        "Gyehyeon",
+        "Yeonho",
+        "Yongseung",
+        "Kangmin"
+      ]
+    },
+    {
+      "slug": "wei",
+      "name": "WEi",
+      "accent_color": "#60a5fa",
+      "dbkpop_tag_id": 283,
+      "wiki_en_slug": "WEi",
+      "wiki_ko_slug": "위아이",
+      "default_mv_views": 20000000,
+      "max_eras": 3,
+      "active_members": [
+        "Daehyeon",
+        "Donghan",
+        "Yongha",
+        "Yohan",
+        "Seokhwa",
+        "Junseo"
+      ]
+    },
+    {
+      "slug": "omega-x",
+      "name": "OMEGA X",
+      "accent_color": "#f43f5e",
+      "dbkpop_tag_id": 342,
+      "wiki_en_slug": "Omega_X",
+      "wiki_ko_slug": "오메가엑스",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Jaehan",
+        "Hwichan",
+        "Sebin",
+        "Hangyeom",
+        "Taedong",
+        "Xen",
+        "Jehyun",
+        "Kevin",
+        "Junghoon",
+        "Hyuk",
+        "Yechan"
+      ]
+    },
+    {
+      "slug": "epex",
+      "name": "EPEX",
+      "accent_color": "#2dd4bf",
+      "dbkpop_tag_id": 340,
+      "wiki_en_slug": "Epex",
+      "wiki_ko_slug": "이펙스",
+      "default_mv_views": 20000000,
+      "max_eras": 3,
+      "active_members": [
+        "Wish",
+        "Keum",
+        "MU",
+        "A-Min",
+        "Baekseung",
+        "Ayden",
+        "Yewang",
+        "Jeff"
+      ]
+    },
+    {
+      "slug": "drippin",
+      "name": "DRIPPIN",
+      "accent_color": "#c084fc",
+      "dbkpop_tag_id": 297,
+      "wiki_en_slug": "Drippin",
+      "wiki_ko_slug": "드리핀",
+      "default_mv_views": 16000000,
+      "max_eras": 3,
+      "active_members": [
+        "Yunseong",
+        "Hyeop",
+        "Changuk",
+        "Dongyun",
+        "Minseo",
+        "Junho"
+      ]
+    },
+    {
+      "slug": "evnne",
+      "name": "EVNNE",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Evnne",
+      "wiki_ko_slug": "이븐",
+      "default_mv_views": 22000000,
+      "max_eras": 3,
+      "active_members": [
+        "Keita",
+        "Hanbin",
+        "Jeonghyeon",
+        "Seungeon",
+        "Yunseo",
+        "Junghyun",
+        "Jihoo"
+      ]
+    },
+    {
+      "slug": "8turn",
+      "name": "8TURN",
+      "accent_color": "#f59e0b",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "8Turn",
+      "wiki_ko_slug": "에잇턴",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Jaeyun",
+        "Myungho",
+        "Minho",
+        "Yoonsung",
+        "Haemin",
+        "Kyungmin",
+        "Yungyu",
+        "Seungheon"
+      ]
+    },
+    {
+      "slug": "tnx",
+      "name": "TNX",
+      "accent_color": "#fb923c",
+      "dbkpop_tag_id": 382,
+      "wiki_en_slug": "TNX_(band)",
+      "wiki_ko_slug": "TNX",
+      "default_mv_views": 22000000,
+      "max_eras": 3,
+      "active_members": [
+        "Taehun",
+        "Kyungjun",
+        "Hyunsoo",
+        "Junhyeok",
+        "Hwi",
+        "Sungjun"
+      ]
+    },
+    {
+      "slug": "younite",
+      "name": "YOUNITE",
+      "accent_color": "#a855f7",
+      "dbkpop_tag_id": 379,
+      "wiki_en_slug": "Younite",
+      "wiki_ko_slug": "유나이트",
+      "default_mv_views": 16000000,
+      "max_eras": 3,
+      "active_members": [
+        "Eunho",
+        "Steve",
+        "Eunsang",
+        "Hyungseok",
+        "Woono",
+        "DEY",
+        "Kyungmun",
+        "Sion"
+      ]
+    },
+    {
+      "slug": "dkb",
+      "name": "DKB",
+      "accent_color": "#ef4444",
+      "dbkpop_tag_id": 239,
+      "wiki_en_slug": "DKB_(band)",
+      "wiki_ko_slug": "다크비",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "E-Chan",
+        "D1",
+        "GK",
+        "Heechan",
+        "Lune",
+        "Junseo",
+        "Yuku",
+        "Harry-June"
+      ]
+    },
+    {
+      "slug": "golden-child",
+      "name": "Golden Child",
+      "accent_color": "#facc15",
+      "dbkpop_tag_id": 73,
+      "wiki_en_slug": "Golden_Child_(band)",
+      "wiki_ko_slug": "골든차일드",
+      "default_mv_views": 24000000,
+      "max_eras": 3,
+      "active_members": [
+        "Daeyeol",
+        "Y",
+        "Jangjun",
+        "TAG",
+        "Seungmin",
+        "Jaehyun",
+        "Jibeom",
+        "Donghyun",
+        "Joochan",
+        "Bomin"
+      ]
+    },
+    {
+      "slug": "victon",
+      "name": "VICTON",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": 246,
+      "wiki_en_slug": "Victon",
+      "wiki_ko_slug": "빅톤",
+      "default_mv_views": 26000000,
+      "max_eras": 3,
+      "active_members": [
+        "Seungwoo",
+        "Seungsik",
+        "Chan",
+        "Sejun",
+        "Hanse",
+        "Byungchan",
+        "Subin"
+      ]
+    },
+    {
+      "slug": "onf",
+      "name": "ONF",
+      "accent_color": "#818cf8",
+      "dbkpop_tag_id": 232,
+      "wiki_en_slug": "ONF",
+      "wiki_ko_slug": "온앤오프",
+      "default_mv_views": 24000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hyojin",
+        "E-Tion",
+        "Seungjun",
+        "Wyatt",
+        "Minkyun",
+        "U"
+      ]
+    },
+    {
+      "slug": "ace",
+      "name": "A.C.E",
+      "accent_color": "#c084fc",
+      "dbkpop_tag_id": 344,
+      "wiki_en_slug": "A.C.E_(South_Korean_band)",
+      "wiki_ko_slug": "에이스_(음악_그룹)",
+      "default_mv_views": 24000000,
+      "max_eras": 3,
+      "active_members": [
+        "Junhee",
+        "Donghun",
+        "Wow",
+        "Byeongkwan",
+        "Yuchan"
+      ]
+    },
+    {
+      "slug": "xdinary-heroes",
+      "name": "Xdinary Heroes",
+      "accent_color": "#22c55e",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Xdinary_Heroes",
+      "wiki_ko_slug": "엑스디너리_히어로즈",
+      "default_mv_views": 28000000,
+      "max_eras": 3,
+      "active_members": [
+        "Gun-il",
+        "Jungsu",
+        "Gaon",
+        "O.de",
+        "Jun Han",
+        "Jooyeon"
+      ]
+    },
+    {
+      "slug": "nflying",
+      "name": "N.Flying",
+      "accent_color": "#fb923c",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "N.Flying",
+      "wiki_ko_slug": "엔플라잉",
+      "default_mv_views": 30000000,
+      "max_eras": 3,
+      "active_members": [
+        "Seunghyub",
+        "Hun",
+        "Jaehyun",
+        "Hwesung",
+        "Dongsung"
+      ]
+    },
+    {
+      "slug": "close-your-eyes",
+      "name": "CLOSE YOUR EYES",
+      "accent_color": "#a78bfa",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Close_Your_Eyes_(group)",
+      "wiki_ko_slug": "클로즈유어아이즈",
+      "default_mv_views": 24000000,
+      "max_eras": 3,
+      "active_members": [
+        "Minwook",
+        "Jingxiang",
+        "Yeojun",
+        "Sungmin",
+        "Seungho",
+        "Kenshin",
+        "Kyoungbae"
+      ]
+    },
+    {
+      "slug": "kickflip",
+      "name": "KickFlip",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "KickFlip",
+      "wiki_ko_slug": "킥플립",
+      "default_mv_views": 26000000,
+      "max_eras": 3,
+      "active_members": [
+        "Kyehoon",
+        "Amaru",
+        "Donghwa",
+        "Juwang",
+        "Minje",
+        "Keiju",
+        "Donghyeon"
+      ]
+    },
+    {
+      "slug": "ahof",
+      "name": "AHOF",
+      "accent_color": "#f472b6",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "AHOF",
+      "wiki_ko_slug": "아홉_(음악_그룹)",
+      "default_mv_views": 20000000,
+      "max_eras": 3,
+      "active_members": [
+        "Steven",
+        "Jeongwoo",
+        "Woongki",
+        "Shuaibo",
+        "Han",
+        "JL",
+        "Juwon",
+        "Chih En",
+        "Daisuke"
+      ]
+    },
+    {
+      "slug": "cortis",
+      "name": "CORTIS",
+      "accent_color": "#f43f5e",
+      "dbkpop_tag_id": 503,
+      "wiki_en_slug": "Cortis_(band)",
+      "wiki_ko_slug": "코르티스",
+      "default_mv_views": 32000000,
+      "max_eras": 3,
+      "active_members": [
+        "Martin",
+        "James",
+        "Juhoon",
+        "Seonghyeon",
+        "Keonho"
+      ]
+    },
+    {
+      "slug": "artms",
+      "name": "ARTMS",
+      "accent_color": "#a855f7",
+      "dbkpop_tag_id": 432,
+      "wiki_en_slug": "Artms",
+      "wiki_ko_slug": "아르테미스_(음악_그룹)",
+      "default_mv_views": 22000000,
+      "max_eras": 3,
+      "active_members": [
+        "Heejin",
+        "Haseul",
+        "Kim Lip",
+        "JinSoul",
+        "Choerry"
+      ]
+    },
+    {
+      "slug": "loossemble",
+      "name": "Loossemble",
+      "accent_color": "#c084fc",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Loossemble",
+      "wiki_ko_slug": "루셈블",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hyunjin",
+        "Yeojin",
+        "ViVi",
+        "Go Won",
+        "HyeJu"
+      ]
+    },
+    {
+      "slug": "weeekly",
+      "name": "Weeekly",
+      "accent_color": "#facc15",
+      "dbkpop_tag_id": 273,
+      "wiki_en_slug": "Weeekly",
+      "wiki_ko_slug": "위클리_(음악_그룹)",
+      "default_mv_views": 42000000,
+      "max_eras": 3,
+      "active_members": [
+        "Soojin",
+        "Monday",
+        "Soeun",
+        "Jaehee",
+        "Jihan",
+        "Zoa",
+        "Jiyoon"
+      ]
+    },
+    {
+      "slug": "lightsum",
+      "name": "LIGHTSUM",
+      "accent_color": "#fb7185",
+      "dbkpop_tag_id": 334,
+      "wiki_en_slug": "Lightsum",
+      "wiki_ko_slug": "라잇썸",
+      "default_mv_views": 22000000,
+      "max_eras": 3,
+      "active_members": [
+        "Sangah",
+        "Chowon",
+        "Nayoung",
+        "Hina",
+        "Juhyeon",
+        "Yujeong",
+        "Huiyeon",
+        "Jian"
+      ]
+    },
+    {
+      "slug": "rocket-punch",
+      "name": "Rocket Punch",
+      "accent_color": "#f472b6",
+      "dbkpop_tag_id": 207,
+      "wiki_en_slug": "Rocket_Punch",
+      "wiki_ko_slug": "로켓펀치",
+      "default_mv_views": 24000000,
+      "max_eras": 3,
+      "active_members": [
+        "Yeonhee",
+        "Juri",
+        "Suyun",
+        "Yunkyoung",
+        "Sohee",
+        "Dahyun"
+      ]
+    },
+    {
+      "slug": "cherry-bullet",
+      "name": "Cherry Bullet",
+      "accent_color": "#ef4444",
+      "dbkpop_tag_id": 145,
+      "wiki_en_slug": "Cherry_Bullet",
+      "wiki_ko_slug": "체리블렛",
+      "default_mv_views": 26000000,
+      "max_eras": 3,
+      "active_members": [
+        "Haeyoon",
+        "Yuju",
+        "Bora",
+        "Jiwon",
+        "Remi",
+        "Chaerin",
+        "May"
+      ]
+    },
+    {
+      "slug": "tribe",
+      "name": "TRI.BE",
+      "accent_color": "#ec4899",
+      "dbkpop_tag_id": 311,
+      "wiki_en_slug": "Tri.be",
+      "wiki_ko_slug": "트라이비",
+      "default_mv_views": 24000000,
+      "max_eras": 3,
+      "active_members": [
+        "Songsun",
+        "Kelly",
+        "Hyunbin",
+        "Jia",
+        "Soeun",
+        "Mire",
+        "Jinha"
+      ]
+    },
+    {
+      "slug": "csr",
+      "name": "CSR",
+      "accent_color": "#7dd3fc",
+      "dbkpop_tag_id": 412,
+      "wiki_en_slug": "CSR_(group)",
+      "wiki_ko_slug": "첫사랑_(음악_그룹)",
+      "default_mv_views": 14000000,
+      "max_eras": 3,
+      "active_members": [
+        "Sua",
+        "Geumhee",
+        "Sihyeon",
+        "Seoyeon",
+        "Yuna",
+        "Duna",
+        "Yeham"
+      ]
+    },
+    {
+      "slug": "classy",
+      "name": "CLASS:y",
+      "accent_color": "#f43f5e",
+      "dbkpop_tag_id": 392,
+      "wiki_en_slug": "Class:y",
+      "wiki_ko_slug": "클라씨",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hyungseo",
+        "Chaewon",
+        "Hyeju",
+        "Riwon",
+        "Jimin",
+        "Boeun",
+        "Seonyou"
+      ]
+    },
+    {
+      "slug": "unis",
+      "name": "UNIS",
+      "accent_color": "#f9a8d4",
+      "dbkpop_tag_id": 474,
+      "wiki_en_slug": "Unis_(group)",
+      "wiki_ko_slug": "유니스_(음악_그룹)",
+      "default_mv_views": 20000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hyeonju",
+        "Nana",
+        "Gehlee",
+        "Kotoko",
+        "Yunha",
+        "Elisia",
+        "Yoona",
+        "Seowon"
+      ]
+    },
+    {
+      "slug": "young-posse",
+      "name": "YOUNG POSSE",
+      "accent_color": "#84cc16",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Young_Posse",
+      "wiki_ko_slug": "영파씨",
+      "default_mv_views": 20000000,
+      "max_eras": 3,
+      "active_members": [
+        "Sunhye",
+        "Yeonjung",
+        "Jiana",
+        "Doeun",
+        "Jieun"
+      ]
+    },
+    {
+      "slug": "qwer",
+      "name": "QWER",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "QWER_(band)",
+      "wiki_ko_slug": "QWER",
+      "default_mv_views": 35000000,
+      "max_eras": 3,
+      "active_members": [
+        "Chodan",
+        "Magenta",
+        "Hina",
+        "Siyeon"
+      ]
+    },
+    {
+      "slug": "say-my-name",
+      "name": "SAY MY NAME",
+      "accent_color": "#c084fc",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Say_My_Name_(group)",
+      "wiki_ko_slug": "세이마이네임",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Hitomi",
+        "Shuie",
+        "Mei",
+        "Kanny",
+        "Soha",
+        "Dohee",
+        "Junhwi",
+        "Seungjoo"
+      ]
+    },
+    {
+      "slug": "badvillain",
+      "name": "BADVILLAIN",
+      "accent_color": "#dc2626",
+      "dbkpop_tag_id": 476,
+      "wiki_en_slug": "Badvillain",
+      "wiki_ko_slug": "배드빌런",
+      "default_mv_views": 34000000,
+      "max_eras": 3,
+      "active_members": [
+        "Chloe Young",
+        "Emma",
+        "HU'E",
+        "INA",
+        "YunSeo",
+        "Vin",
+        "Kelly"
+      ]
+    },
+    {
+      "slug": "madein",
+      "name": "MADEIN",
+      "accent_color": "#f472b6",
+      "dbkpop_tag_id": 478,
+      "wiki_en_slug": "Madein",
+      "wiki_ko_slug": "메이딘",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "min_members": 4,
+      "active_members": [
+        "Mashiro",
+        "MiU",
+        "Suhye",
+        "Yeseo",
+        "Gaeun",
+        "Serina",
+        "Nagomi"
+      ]
+    },
+    {
+      "slug": "cignature",
+      "name": "cignature",
+      "accent_color": "#fb923c",
+      "dbkpop_tag_id": 238,
+      "wiki_en_slug": "Cignature",
+      "wiki_ko_slug": "시그니처_(음악_그룹)",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Chaesol",
+        "Jeewon",
+        "Seline",
+        "Chloe",
+        "Belle",
+        "Semi",
+        "Dohee"
+      ]
+    },
+    {
+      "slug": "secret-number",
+      "name": "SECRET NUMBER",
+      "accent_color": "#f43f5e",
+      "dbkpop_tag_id": 271,
+      "wiki_en_slug": "Secret_Number",
+      "wiki_ko_slug": "시크릿넘버",
+      "default_mv_views": 36000000,
+      "max_eras": 3,
+      "active_members": [
+        "Léa",
+        "Dita",
+        "Jinny",
+        "Minji",
+        "Soodam",
+        "Zuu",
+        "Denise"
+      ]
+    },
+    {
+      "slug": "ichillin",
+      "name": "ICHILLIN'",
+      "accent_color": "#38bdf8",
+      "dbkpop_tag_id": 356,
+      "wiki_en_slug": "Ichillin'",
+      "wiki_ko_slug": "아이칠린",
+      "default_mv_views": 14000000,
+      "max_eras": 3,
+      "active_members": [
+        "E.JI",
+        "Jiyoon",
+        "Jackie",
+        "Joonie",
+        "Chaerin",
+        "Yeju",
+        "Chowon"
+      ]
+    },
+    {
+      "slug": "el7z-up",
+      "name": "EL7Z UP",
+      "accent_color": "#a78bfa",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "El7z_Up",
+      "wiki_ko_slug": "엘즈업",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Kei",
+        "Yeeun",
+        "Yeoreum",
+        "Yeonhee",
+        "Nana",
+        "Hwiseo",
+        "Yuki"
+      ]
+    },
+    {
+      "slug": "gwsn",
+      "name": "GWSN",
+      "accent_color": "#2dd4bf",
+      "dbkpop_tag_id": 195,
+      "wiki_en_slug": "GWSN",
+      "wiki_ko_slug": "공원소녀",
+      "default_mv_views": 20000000,
+      "max_eras": 3,
+      "active_members": [
+        "Miya",
+        "Seokyoung",
+        "Seoryoung",
+        "Anne",
+        "Minju",
+        "Soso",
+        "Lena"
+      ]
+    },
+    {
+      "slug": "bvndit",
+      "name": "BVNDIT",
+      "accent_color": "#f59e0b",
+      "dbkpop_tag_id": 163,
+      "wiki_en_slug": "Bvndit",
+      "wiki_ko_slug": "밴디트",
+      "default_mv_views": 16000000,
+      "max_eras": 3,
+      "active_members": [
+        "Yiyeon",
+        "Songhee",
+        "Jungwoo",
+        "Simyeong",
+        "Seungeun"
+      ]
+    },
+    {
+      "slug": "weki-meki",
+      "name": "Weki Meki",
+      "accent_color": "#ec4899",
+      "dbkpop_tag_id": 87,
+      "wiki_en_slug": "Weki_Meki",
+      "wiki_ko_slug": "위키미키",
+      "default_mv_views": 28000000,
+      "max_eras": 3,
+      "active_members": [
+        "Suyeon",
+        "Elly",
+        "Yoojung",
+        "Doyeon",
+        "Sei",
+        "Lua",
+        "Rina",
+        "Lucy"
+      ]
+    },
+    {
+      "slug": "pristin",
+      "name": "PRISTIN",
+      "accent_color": "#f472b6",
+      "dbkpop_tag_id": 47,
+      "wiki_en_slug": "Pristin",
+      "wiki_ko_slug": "프리스틴",
+      "default_mv_views": 32000000,
+      "max_eras": 3,
+      "active_members": [
+        "Nayoung",
+        "Roa",
+        "Yuha",
+        "Eunwoo",
+        "Rena",
+        "Kyulkyung",
+        "Yehana",
+        "Sungyeon",
+        "Xiyeon",
+        "Kyla"
+      ]
+    },
+    {
+      "slug": "ioi",
+      "name": "I.O.I",
+      "accent_color": "#f9a8d4",
+      "dbkpop_tag_id": 91,
+      "wiki_en_slug": "I.O.I",
+      "wiki_ko_slug": "아이오아이",
+      "default_mv_views": 65000000,
+      "max_eras": 3,
+      "active_members": [
+        "Nayoung",
+        "Chungha",
+        "Sejeong",
+        "Chaeyeon",
+        "Kyulkyung",
+        "Sohye",
+        "Yeonjung",
+        "Yoojung",
+        "Mina",
+        "Doyeon",
+        "Somi"
+      ]
+    },
+    {
+      "slug": "4minute",
+      "name": "4Minute",
+      "accent_color": "#a855f7",
+      "dbkpop_tag_id": 437,
+      "wiki_en_slug": "4Minute",
+      "wiki_ko_slug": "포미닛",
+      "default_mv_views": 95000000,
+      "max_eras": 3,
+      "active_members": [
+        "Jihyun",
+        "Gayoon",
+        "Jiyoon",
+        "HyunA",
+        "Sohyun"
+      ]
+    },
+    {
+      "slug": "keyveatz",
+      "name": "Keyveatz",
+      "accent_color": "#f97316",
+      "dbkpop_tag_id": null,
+      "wiki_en_slug": "Keyveatz",
+      "wiki_ko_slug": "키비츠",
+      "default_mv_views": 18000000,
+      "max_eras": 3,
+      "active_members": [
+        "Juone",
+        "Newy",
+        "Jione",
+        "Yuna",
+        "Yeseul"
+      ]
     }
   ]
 }
